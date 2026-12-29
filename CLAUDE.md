@@ -21,5 +21,5 @@ Repo PUBLICO: nada de rutas, IP, usuarios ni claves. Textos del codigo sin tilde
 - Datos en `localStorage`: `CL_D` (dinero y armas), `mhn.quality` (calidad).
 - Medido 28/12/2026, GTX 1060, 1280x720: alta 10 a 19 ms por cuadro; primera visita ~75 s, despues ~40. Memoria: ~1,4 GB de JS y ~0,8 GB de texturas. Antes de medir reiniciar el navegador.
 - Prioridad (dueno): Chromium. iPhone se ignora.
-- SIN probar en navegador (29/12/2026): `sw.js`, modelos por cercania, JS compacto, `PO`.
+- Probado 29/12/2026 en Chrome: `sw.js`, modelos por cercania (todos), JS compacto, `PO`.
 - SIN probar: celular real, voz, sonido escuchado, mando, 3 a 8 jugadores. iPhone 12: no abre (dueno), sospecha memoria.
