@@ -25,8 +25,8 @@ const rueda=(o,m,h)=>{
   const u=v.vx*f[0]+v.vy*f[1]+v.vz*f[2],l=v.vx*s[0]+v.vy*s[1]+v.vz*s[2],w=mo?w3[1]:w3[0]*U[0]+w3[1]*U[1]+w3[2]*U[2],au=abs(u),sg=u<0?-1:1,ca=min(1.15,N/(ma*GV));
   v.s=(v.s||0)+(CL(m.s||0,-1,1)-(v.s||0))*min(1,h*(7-min(3.6,au*.08)));if((v.tc=(v.tc||0)-h)<0){v.tc=.25;const q=M.cal.calle(v.x,v.z);v.tie=!(q&&q.d<2.6);}
   v.v=u;v.w=w;v.aire=N?0:1;let ax=0;
-  if(U[1]<.45&&hypot(v.vx,v.vy,v.vz)<4)v.vu=(v.vu||0)+h;else if(yo&&m.g&&au<.5&&o.n.some(x=>!x))v.vu=(v.vu||0)+h*.45;else if(U[1]>.7&&N)v.vu=0;
-  if(v.en>0){v.en-=h;const q=RW.hacia(o,cuat(v.yaw,0,0),h,min(1,h*7));rb.setAngvel(v3(CL(q[0],-4,4),CL(q[1],-4,4),CL(q[2],-4,4)),true);if(v.en>.75&&v.vy<2.6)rb.setLinvel(v3(v.vx,2.6,v.vz),true);if(U[1]>.97&&N)v.en=0;}
+  if(U[1]<.45&&hypot(v.vx,v.vy,v.vz)<4)v.vu=(v.vu||0)+h;else if(yo&&m.g&&hypot(v.vx,v.vy,v.vz)<.35&&o.n.some(x=>!x))v.vu=(v.vu||0)+h*.4;else if(U[1]>.7)v.vu=0;
+  if(v.en>0){v.en-=h;const q=RW.hacia(o,cuat(v.yaw,0,0),h,min(1,h*7));rb.setAngvel(v3(CL(q[0],-4,4),CL(q[1],-4,4),CL(q[2],-4,4)),true);if(v.en>1.25&&v.vy<2.4||U[1]<.3&&v.vy<1)rb.setLinvel(v3(v.vx+f[0]*m.g*h*9,U[1]<.3&&v.en<=1.25?1:2.4,v.vz+f[2]*m.g*h*9),true);if(U[1]>.97&&v.en<1.2)v.en=0;}
   else if(v.vu>.7&&!v.roto&&v.oc[0]&&(yo?m.g||m.s||m.f:v.vu>2.5)){v.en=1.6;v.vu=0;}
   if(N){
     const vm=(yo&&T.k==='c'?min(36,T.v*.72):T.v)*(v.tie&&!ta?.72:1)*(v.hp<T.hp*.25?.7:1),A=yo&&T.k==='c'?min(T.ac*.82,6.2+T.ac*.22):T.ac,mu=(mo?1.35:AG[v.t]||1.12)*(v.tie&&!ta?.66:1)*(1-.28*(M.u?.uMo.value||0))*GR,fr=g<0&&u>.6||g>0&&u<-.5,q=(x)=>sg*min(au/h,x);
@@ -64,7 +64,7 @@ const heli=(o,m,h)=>{
   v.w=(v.w||0)+((ti?0:(m.s||0)*1.5)*k-(v.w||0))*min(1,h*4);const e=min(1,h*2.4);o.pi=(o.pi??v.pi)+(-y*.42*k-(o.pi??v.pi))*e;o.ro=(o.ro??v.ro)+(-(x*.4+(m.s||0)*.18*min(1,abs(v.v)/20))*k-(o.ro??v.ro))*e;
   const d=exp(-h*(ti?6:.3));V.x=V.x*d+(s*y*T.v*.33+c*x*11)*k*h;V.z=V.z*d+(c*y*T.v*.33-s*x*11)*k*h;const vy=on?(m.u||0)*(m.u>0?12:14):0;V.y+=k>.3&&on?(vy-V.y)*min(1,h*2.2)*k:-7*h;if(v.y>1600)V.y=min(0,V.y);
   if(v.y<wa-.3){v.hun=1;V.y=max(V.y,-1);V.y+=9*h;V.x*=.97;V.z*=.97;}rb.setLinvel(V,true);
-  if(ti&&k<.3){o.pi=o.ro=null;return;}const q=RW.hacia(o,cuat(v.yaw+v.w*h,o.pi,o.ro),h,min(1,h*10));rb.setAngvel(v3(CL(q[0],-3,3),CL(q[1],-3,3)+v.w*(1-min(1,h*10)),CL(q[2],-3,3)),true);
+  if(k<.3){o.pi=o.ro=null;return;}const q=RW.hacia(o,cuat(v.yaw+v.w*h,o.pi,o.ro),h,min(1,h*10));rb.setAngvel(v3(CL(q[0],-3,3),CL(q[1],-3,3)+v.w*(1-min(1,h*10)),CL(q[2],-3,3)),true);
 };
 const avion=(o,m,h)=>{
   const{v,T,rb,f,u:U}=o,kv=T.kv,V=rb.linvel();
