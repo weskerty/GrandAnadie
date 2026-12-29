@@ -11,6 +11,6 @@ sed -i "s#fetch('data/horizon.json').then(r=>r.json())#fetch('data/survey-horizo
 grep -q survey-horizon web/csl/Mapa.js; du -sh web
 [ "$1" = subir ] || exit 0
 git diff --quiet HEAD || { echo "Falta guardar cambios en main"; exit 1; }
-U="$(git remote get-url origin)"; N="$(git config user.name)"; M="$(git config user.email)"; V="$(git rev-parse --short HEAD)"
-cd web; git init -q -b gh-pages; git -c core.autocrlf=false add -A
+U="$(git remote get-url origin)"; N="$(git config user.name)"; M="$(git config user.email)"; V="$(git rev-parse --short HEAD)"; F="$(git rev-parse --show-object-format)"
+cd web; git init -q --object-format="$F" -b gh-pages; git -c core.autocrlf=false add -A
 git -c user.name="$N" -c user.email="$M" commit -qm "Web de $V"; git push -f "$U" gh-pages; rm -rf .git
