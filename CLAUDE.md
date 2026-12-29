@@ -2,7 +2,10 @@
 Repo PUBLICO: nada de rutas, IP, usuarios ni claves. Textos del codigo sin tildes, sin comentarios nuevos.
 
 - `src/` = fuente unica. `web/` se genera (`armar.sh`), no editar. `armar.sh subir` pisa la rama `gh-pages` con un solo commit: asi el historial no crece.
-- `src/csl/`: `Entra.js` (abre la ciudad y despues lo nuestro), `Ley.js` (menus, HUD, controles, tiendas), `IA.js`, `Armas.js`, `Fisica.js`, `Vuelo.js`, `Vista.js`, `Pack.js` (lee `.bin`), `Paso.js`, `Mapa.js`, `Sitios.js`, `Red1.js`, `Datos.js`, `Sonido.js`. `.bin` cambiado = subir `?v=` en `Pack.js` y `Entra.js`.
+- `src/csl/`: `Entra.js` (abre la ciudad y despues lo nuestro), `Ley.js` (menus, HUD, controles, tiendas), `IA.js`, `Armas.js`, `Fisica.js`, `Vuelo.js`, `Vista.js`, `Pack.js` (lee `.bin`), `Paso.js`, `Mapa.js`, `Sitios.js`, `Red1.js`, `Datos.js`, `Sonido.js`. Un `.bin` por modelo (`autos-super.bin`); `flota` y `vecinos` van enteros. Paquete nuevo = `node src/tools/partir.cjs ruta/autos.bin`, que corta sin recodificar y rehace `modelos.json`. `Vista.js` los pide al acercarse (`pide`) y los suelta a los 30 s sin uso (`barre`).
+- `src/csl/sw.js` sale a la raiz de `web/`. `armar.sh` compacta el JS con terser (sin renombrar, ascii: V8 gasta la mitad) y escribe `lista.js` (ruta -> hash). `.js` va a Cache API tal cual llega (con `new Response` Chromium no guarda lo compilado); lo demas a OPFS con el hash de nombre. Version nueva: se baja solo lo cambiado y entra en la siguiente apertura.
+- `city.places` se compacta en `Mapa.js` (`PO`); `.p` sigue andando pero se arma en cada lectura.
+- `districts/` va todo al inicio: solo 30 de 336 archivos (7 %) se separan por zona sin romper la ciudad.
 - `src/lib/` = copia de cheagana.com; solo cambia `SL_U1` (enlace `?sala=`).
 - Archivo nuevo en `src/city/` = sumarlo en `src/tools/assets.json` e `index.html`.
 - NO recortar modelos. Optimizar codigo, memoria y dibujo.
@@ -17,4 +20,6 @@ Repo PUBLICO: nada de rutas, IP, usuarios ni claves. Textos del codigo sin tilde
 - Dia 40 min, noche 8, sale del reloj. Busqueda: 1 arresto, 2 tiros, 3 robots, 4 helicoptero, 5 blindados.
 - Datos en `localStorage`: `CL_D` (dinero y armas), `mhn.quality` (calidad).
 - Medido 28/12/2026, GTX 1060, 1280x720: alta 10 a 19 ms por cuadro; primera visita ~75 s, despues ~40. Memoria: ~1,4 GB de JS y ~0,8 GB de texturas. Antes de medir reiniciar el navegador.
+- Prioridad (dueno): Chromium. iPhone se ignora.
+- SIN probar en navegador (29/12/2026): `sw.js`, modelos por cercania, JS compacto, `PO`.
 - SIN probar: celular real, voz, sonido escuchado, mando, 3 a 8 jugadores. iPhone 12: no abre (dueno), sospecha memoria.
