@@ -343,7 +343,7 @@
          density=mix(density,Math.min(density,coast),channel)
        }
        f.density=priorDensity=Math.hypot(density*(.94-.146*aerial-.12*night),humidity)
-       if(k.renderer)k.renderer.toneMappingExposure=1.1+.62*night*(1-interior)
+       if(k.renderer)k.renderer.toneMappingExposure=1.1+(k.eco?.62:.28)*night*(1-interior)
        if(k.eco&&k.renderer?.toneMapping===T.ACESFilmicToneMapping)displayFog(f.color,fog,k.renderer.toneMappingExposure)
        else f.color.copy(fog)
      }
