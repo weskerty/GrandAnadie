@@ -1,4 +1,5 @@
 /*! GrandAnadie - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
+for(const o of [HTMLCanvasElement.prototype,OffscreenCanvas.prototype]){const g=o.getContext;o.getContext=function(t,x){return g.call(this,t,t==='2d'?{willReadFrequently:true,...x}:x)}}
 window.CityDuerme=(()=>{
  let w,n=0;const P=new Map(),Z=new WeakMap(),V=new WeakMap(),RG=new Set(),S={dormidos:0,crudo:0,png:0,despiertos:0}
  const TC=THREE.CanvasTexture;THREE.CanvasTexture=class extends TC{constructor(...a){super(...a);RG.add(new WeakRef(this))}}
@@ -8,7 +9,7 @@ window.CityDuerme=(()=>{
  cam(G,'texSubImage2D',1);cam(G,'texImage2D',1);cam(G,'texSubImage3D',1);cam(window,'createImageBitmap')
  const png=async c=>{
   const b=await createImageBitmap(c)
-  if(!w){w=new Worker(URL.createObjectURL(new Blob(['onmessage=async({data:{i,b}})=>{let r=null;try{const c=new OffscreenCanvas(b.width,b.height);c.getContext("2d").drawImage(b,0,0);b.close();r=await c.convertToBlob({type:"image/png"})}catch(e){}postMessage({i,r})}'],{type:'text/javascript'})));w.onmessage=({data:{i,r}})=>{P.get(i)?.(r);P.delete(i)}}
+  if(!w){w=new Worker(URL.createObjectURL(new Blob(['onmessage=async({data:{i,b}})=>{let r=null;try{const c=new OffscreenCanvas(b.width,b.height);c.getContext("2d",{willReadFrequently:true}).drawImage(b,0,0);b.close();r=await c.convertToBlob({type:"image/png"})}catch(e){}postMessage({i,r})}'],{type:'text/javascript'})));w.onmessage=({data:{i,r}})=>{P.get(i)?.(r);P.delete(i)}}
   return new Promise(r=>{P.set(++n,r);w.postMessage({i:n,b},[b])})
  }
  const PR=['fillStyle','strokeStyle','font','textAlign','textBaseline','direction','lineWidth','lineCap','lineJoin','miterLimit','lineDashOffset','globalAlpha','globalCompositeOperation','imageSmoothingEnabled','imageSmoothingQuality','shadowBlur','shadowColor','shadowOffsetX','shadowOffsetY','filter','letterSpacing','fontKerning']
@@ -88,7 +89,7 @@ window.CityMemoria=(k,R,scene,cam)=>{
    if(l.some(a=>falta(a)!==u))continue
    if(u){f.n=1;if(d>270)duerme(t,f);if(!CD.blob(t.image)||f.no)continue}
    else{duerme(t,f);S[f.n>1?'baja':'full']+=t.image.width*t.image.height*5.33/1e6/f.n/f.n;if(f.no)continue}
-   const n=f.n,q=d<(n>1||u?210:270)?1:d<(n>4?560:700)?4:8;if(q===n&&!u)continue
+   const n=f.n,q=d<(n>1||u?110:140)?1:d<(n>2?210:270)?2:d<(n>4?560:700)?4:8;if(q===n&&!u)continue
    Q.push([q<n?1e9-d:u?1e8-d:t.image.width*t.image.height/1e3,[s,e,q,u]])
   }
   return Q.sort((a,b)=>b[0]-a[0]).slice(0,6)
