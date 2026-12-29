@@ -5447,6 +5447,7 @@ function signage(k,m,index){
         if(b.id===1002370)words.set('Baxter 89','plain')
       }
    }
+   if(rows.some(list=>list.some(b=>b.id===1007197)))words.set('DUANE READE','plain')
    return LoftAtlas.signs(k,m,cache,page,words,4,48,(c,label,x,y,i)=>{
         // 87 and 89 Baxter share the same bilingual trade but have very
         // different fascia panels. Keep the directory's original lease names.

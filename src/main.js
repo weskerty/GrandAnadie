@@ -1093,27 +1093,6 @@ async function start(){
        continue
      }
      nav.keys.clear()
-     if(false){
-       if(n===0)caps(arrows)
-       if(n===8){k.menu?.preview?.('play');caps('menu')}
-       if(n===13)window.CityPadKeys?.preview?.(true)
-       if(n===20)window.CityPadKeys?.preview?.(false)
-       if(n===23){k.menu?.preview?.(null);caps(arrows)}
-       if(n===27)k.directory?.preview?.(true)
-       if(n===33)k.directory?.preview?.(false)
-       if(n===36){caps(null);home.samplePause?.(true,!!k.playerCar)}
-       if(n===43)home.samplePause?.(false)
-       if(n===45){previewTab('scene');caps('menu')}
-       if(n===50){previewTab('play');caps('menu')}
-       if(n===54){previewTab(null);k.directory?.preview?.(true);caps('map')}
-       if(n===61){caps(arrows);k.directory?.preview?.(false)}
-       if(n===67){previewTab('play');caps('menu')}
-       if(n===74){caps(null);window.CityPadKeys?.preview?.(true)}
-       if(n===82){window.CityPadKeys?.preview?.(false);previewTab(null);caps(arrows)}
-       if(n===89){caps(null);home.samplePause?.(true,!!k.playerCar)}
-       if(n===90)caps('home')
-       if(n===97){caps(null);home.samplePause?.(false)}
-     }
      // A delayed lane placement can make frame zero too early.
      if(!audition&&n<=9&&k.playerCar?.active)audition=vehicle?.audition?.()
      if(audition){

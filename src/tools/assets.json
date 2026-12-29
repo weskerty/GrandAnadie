@@ -2893,8 +2893,8 @@
   },
   {
    "name": "districts/twoBridges.js",
-   "bytes": 403736,
-   "sha256": "47634940da94c380d9d979c6fc72f1adf471a72fad6ce7b2eeb3b718dae82e2d"
+   "bytes": 403821,
+   "sha256": "afb92945eba5f15c96e9b59ffc75aa7813bbe0731df296e9dc6832800246c9c5"
   },
   {
    "name": "districts/un.js",
@@ -3088,8 +3088,8 @@
   },
   {
    "name": "main.js",
-   "bytes": 58407,
-   "sha256": "fe29722ac5316ad20ea5ead13612ddd85f45341dfb466e1486c58a80c0beead3"
+   "bytes": 57323,
+   "sha256": "a0dc3f5ca0cefcf3825e16fd61517c25df90c68a920675782723e0cb763b38f5"
   },
   {
    "name": "minimap.css",
