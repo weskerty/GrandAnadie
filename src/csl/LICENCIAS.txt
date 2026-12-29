@@ -1,0 +1,363 @@
+Ciudad Sin Ley - cheagana.com
+
+Hecho sobre Manhattan, de Blendi (MIT). Cambios en la ciudad: profundidad y oclusion nuevas, logica de juego, policia, armas, vehiculos y red propias. Cambios en los modelos: menos poligonos, texturas mas chicas, formato propio, huesos y movimientos agregados, partes sacadas o combinadas entre si.
+
+- Manhattan: la ciudad, su motor grafico, transito, peatones, clima y luces, de Blendi
+  https://patch.gg/games/blendi/manhattan
+  Licencia: MIT
+- Ford F150 Raptor Police [ 2026 UPDATE ], de Vehsource | VHS Mods
+  https://sketchfab.com/3d-models/ford-f150-raptor-police-2026-update-840ede58ed40499a9cf332e25129f0b2
+  Licencia: CC BY 4.0
+- w motors lykan hypersport neon edition, de amogusstrikesback2
+  https://sketchfab.com/3d-models/w-motors-lykan-hypersport-neon-edition-e3d26574e95645f3b58d9fb3f6b3af24
+  Licencia: CC BY 4.0
+- SPY-HYPERSPORT, de Amvall
+  https://sketchfab.com/3d-models/spy-hypersport-158b48d550144451a59731720f63650a
+  Licencia: CC BY 4.0
+- Harley-Davidson Police, de Comrade1280
+  https://sketchfab.com/3d-models/harley-davidson-police-79dc00298bf449d7bcfdf6eb32bd15ac
+  Licencia: CC BY 4.0
+- Patria AMV (BMP-3), de Jeyhun1985
+  https://sketchfab.com/3d-models/patria-amv-bmp-3-f7b4eeb904e54f1ca47424f04565b946
+  Licencia: CC BY 4.0
+- Hind Attack Helicopter, de Ashley Aslett
+  https://sketchfab.com/3d-models/hind-attack-helicopter-bb65bdfde2c54007a52dfbe1d91d930d
+  Licencia: CC BY 4.0
+- Douglas A-26 Invader, de helijah
+  https://sketchfab.com/3d-models/douglas-a-26-invader-ce01462b17244ed490d97124599d6e84
+  Licencia: CC BY 4.0
+- F16-C Falcon, de Carlos.Maciel
+  https://sketchfab.com/3d-models/f16-c-falcon-4bc2ff75dc584af2afd0aa6bd8b79015
+  Licencia: CC BY 4.0
+- Police Vehicle, de Cristianolop
+  https://sketchfab.com/3d-models/police-vehicle-f9a43f763cd84f6498749da43a235d56
+  Licencia: CC BY 4.0
+- Small Yacht, de Miguelangelo Rosario
+  https://sketchfab.com/3d-models/small-yacht-09a9fc4a0061464fba1bc3ba76848869
+  Licencia: CC BY 4.0
+- Shark, de Greg
+  https://sketchfab.com/3d-models/shark-ee7b6f176fb64594ba59fc981e0269cc
+  Licencia: CC BY 4.0
+- Weapons Pack Lowpoly Pro, de 00amza
+  https://sketchfab.com/3d-models/weapons-pack-lowpoly-pro-094a428a5dc54bb1a7a06eabae6b7f87
+  Licencia: CC BY 4.0
+- AK-74 (Wooden Furniture) Gameready Free, de rwroclav
+  https://sketchfab.com/3d-models/ak-74-wooden-furniture-gameready-free-87a76b087e044b60ba9e9bf7ae814fb6
+  Licencia: CC BY 4.0
+- UZI, de creationwasteland
+  https://sketchfab.com/3d-models/uzi-fde60adc8aff4c61b6a8bea1f9e0743f
+  Licencia: CC BY 4.0
+- Submachine Gun, de J.J.West
+  https://sketchfab.com/3d-models/submachine-gun-85d319704eba40678af7e64df81ec58d
+  Licencia: CC BY 4.0
+- Machine Gun, de Alexeykzm425
+  https://sketchfab.com/3d-models/machine-gun-9b5220a1ba104999832c11dfcf3fa01c
+  Licencia: CC BY 4.0
+- Gun, de PoketCoco
+  https://sketchfab.com/3d-models/gun-6475db58c91345b09db7ca95986a8922
+  Licencia: CC BY 4.0
+- Scuffed Machete, de Luka.Fox
+  https://sketchfab.com/3d-models/scuffed-machete-548b073b4d924edfb9503509eb8b7c0d
+  Licencia: CC BY 4.0
+- Briefcase with money (low poly, game ready), de TampaJoey
+  https://sketchfab.com/3d-models/briefcase-with-money-low-poly-game-ready-875a8474ced44d59944371da837a23ba
+  Licencia: CC BY 4.0
+- Pile Of Coins, de SebastianSosnowski
+  https://sketchfab.com/3d-models/pile-of-coins-57696781b083431685ff74889156d371
+  Licencia: CC BY 4.0
+- Roman Coins, de denis_cliofas
+  https://sketchfab.com/3d-models/roman-coins-ea59329cf7204686b0b4a6badd70754d
+  Licencia: CC BY 4.0
+- Post apocalyptic toxic waste barrel, de Sousinho
+  https://sketchfab.com/3d-models/post-apocalyptic-toxic-waste-barrel-15b7ca261f874c568905ba2cf768c29e
+  Licencia: CC BY 4.0
+- Tomato, de Claudiu
+  https://sketchfab.com/3d-models/tomato-4489b8ec5bc14761a2ddc05241e580af
+  Licencia: CC BY 4.0
+- Yerba Mate Diorama, de Szymon
+  https://sketchfab.com/3d-models/yerba-mate-diorama-f9c34aac9f594e8ca176e96cb0155259
+  Licencia: CC BY 4.0
+- Octa Asa 6, de sebaszayas
+  https://sketchfab.com/3d-models/octa-asa-6-94d189b3ed5b4adaa8a5eb7f3d5cba7b
+  Licencia: CC BY 4.0
+- Game-ready PBR padlock, de NollieInward
+  https://sketchfab.com/3d-models/game-ready-pbr-padlock-ffa837e22c384798956385c1deefaa15
+  Licencia: CC BY 4.0
+- Ballot box, de City of Ballarat
+  https://sketchfab.com/3d-models/ballot-box-867c10748e1d40d49111a472ed2e6595
+  Licencia: CC BY 4.0
+- Medieval Book Stack, de GetDeadEntertainment
+  https://sketchfab.com/3d-models/medieval-book-stack-0ea43f7fdcb7411cb1123b987f297d41
+  Licencia: CC BY 4.0
+- [CC0] Newspaper Stack - Ready to Unity HDRP, de karlwirbelwind
+  https://sketchfab.com/3d-models/cc0-newspaper-stack-ready-to-unity-hdrp-c4311a0b918643af97904e10c7a34efc
+  Licencia: CC BY 4.0
+- Podium, de supahot
+  https://sketchfab.com/3d-models/podium-205ee75f8a5741ec8e5e518bfdc40e7b
+  Licencia: CC BY 4.0
+- Simple turnstile, de LUMENE
+  https://sketchfab.com/3d-models/simple-turnstile-b0fb9ddd343544a681ae108591bf0277
+  Licencia: CC BY 4.0
+- Little Post FBX, de GetDeadEntertainment
+  https://sketchfab.com/3d-models/little-post-fbx-f913e1e26f394214b885247f122c5c29
+  Licencia: CC BY 4.0
+- Mossy Rocks wall 3d model free, de iGauravRajput
+  https://sketchfab.com/3d-models/mossy-rocks-wall-3d-model-free-895edff00bea4c819e88f01dde49e08e
+  Licencia: CC BY 4.0
+- 3D digital model of mossy cobblestone stairs, de iGauravRajput
+  https://sketchfab.com/3d-models/3d-digital-model-of-mossy-cobblestone-stairs-e0d57585ff454aeead516319f0202791
+  Licencia: CC BY 4.0
+- Combat Robot, de ILUSHANDRO
+  https://sketchfab.com/3d-models/combat-robot-55fe65bbb4074979ac0cb44850df4ddc
+  Licencia: CC BY 4.0
+- Robot Dog - PNG to STL - Snapshapy, de Renata Mishra
+  https://sketchfab.com/3d-models/robot-dog-png-to-stl-snapshapy-3a232aaec1df4de49b53d756dc01eeed
+  Licencia: CC BY 4.0
+- Eric Rigged 001 - Rigged 3D Business Man, de Renderpeople
+  https://sketchfab.com/3d-models/eric-rigged-001-rigged-3d-business-man-a46bc9f67aaa415bb4f3241eef900e7f
+  Licencia: CC BY 4.0
+- US Marine, de doctortex
+  https://sketchfab.com/3d-models/us-marine-877f59bbf8374ea08c96155c8518f439
+  Licencia: CC BY 4.0
+- [Generic Product]Female Dog Furry, de User 37564
+  https://sketchfab.com/3d-models/generic-productfemale-dog-furry-af533b732d3b42408cfdbdb6abcb7c94
+  Licencia: CC BY 4.0
+- Robot Police Unit (animated), de Jungle Jim
+  https://sketchfab.com/3d-models/robot-police-unit-animated-36bc284bf5b84a6597db8f6db053c095
+  Licencia: CC BY 4.0
+- Biped robot, de Willy Decarpentrie
+  https://sketchfab.com/3d-models/biped-robot-801d2a245e4a4405a0c2152b35b5e486
+  Licencia: CC BY 4.0
+- Animated Skeleton Casts Spell with Hands, de LasquetiSpice
+  https://sketchfab.com/3d-models/animated-skeleton-casts-spell-with-hands-2b1936a5356e44eda6ca4bc22ba959af
+  Licencia: CC BY 4.0
+- Dog Puppy, de kenchoo
+  https://sketchfab.com/3d-models/dog-puppy-72331763040e4314b154f84348fe0957
+  Licencia: CC BY 4.0
+- Dog Idle, de LostBoyz2078
+  https://sketchfab.com/3d-models/dog-idle-65026a513e3240728b8fc9594902d84b
+  Licencia: CC BY 4.0
+- Police 3D Model, de Aayush.Bhattarai
+  https://sketchfab.com/3d-models/police-3d-model-c02d07f380f74bd485a4820f0f5f7541
+  Licencia: CC BY 4.0
+- это  же police-004, de DENNISS75
+  https://sketchfab.com/3d-models/police-004-573501720e294061bd985b2610ea6d94
+  Licencia: CC BY 4.0
+- это же police-006, de DENNISS75
+  https://sketchfab.com/3d-models/police-006-696679847210453185004c47ec01be26
+  Licencia: CC BY 4.0
+- Малый лебедь | Small swan, de darwinmuseum.ru
+  https://sketchfab.com/3d-models/small-swan-b856c4f123694de3814645223fa3147a
+  Licencia: CC BY 4.0
+- Rainbow Trout - Redband, de eb78
+  https://sketchfab.com/3d-models/rainbow-trout-redband-442ab10476d0486e8eb689941bc4ad6e
+  Licencia: CC BY 4.0
+- Tyrant King - Tyrannosaurus, de Marcel Schanz
+  https://sketchfab.com/3d-models/tyrant-king-tyrannosaurus-6465a297fa784598adc49f6e0042d449
+  Licencia: CC BY 4.0
+- 100STYLE (movimiento de caminar y correr), de Ian Mason
+  https://www.ianxmason.com/100style/
+  Licencia: CC BY 4.0
+- MakeHuman (cuerpos de los peatones de Manhattan), de MakeHuman Community
+  http://www.makehumancommunity.org/
+  Licencia: CC0
+- Calles y datos de Nueva York, de NYC Open Data y agencias publicas
+  https://opendata.cityofnewyork.us/
+  Licencia: datos abiertos
+- Datos del mapa, de colaboradores de OpenStreetMap
+  https://www.openstreetmap.org/copyright
+  Licencia: ODbL
+- Skinless Hound, exposed muscle beast, de Pigcraft
+  https://sketchfab.com/3d-models/skinless-hound-exposed-muscle-beast-571d10257011423fa4c4d450e36b350c
+  Licencia: CC BY 4.0
+- Sierra Water (lancha, timonel, olas y cielo), de Rehan
+  https://patch.gg/rehan/sierra-water
+  Licencia: codigo MIT, arte CC BY 4.0
+- Hash without Sine, de David Hoskins
+  https://www.shadertoy.com/view/4djSRW
+  Licencia: MIT
+- Three.js r180, de autores de three.js
+  https://threejs.org
+  Licencia: MIT
+
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+Todas las fuentes de la ciudad, con sus avisos: credits.html
+
+== Manhattan ==
+
+MIT License
+
+Copyright (c) 2026 Blendi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+== Avisos de Manhattan ==
+
+# Manhattan · licences and credits
+
+Copyright © 2026 Blendi. [MIT](LICENSE) covers Manhattan’s original code, documentation and project-owned art. This includes original project illustrations, portraits, scripts, compositions and sounds to the extent the project owns the rights. Preserve the copyright and permission notice in copies and substantial portions. The game carries that notice in [the credits](credits.html). The separate games Nocturne and Small Magic retain their existing licences.
+
+## What travels with the game
+
+* **Code.** Keep the [Three.js MIT notice](THREE-LICENSE.txt), the David Hoskins shader notice and the flag-icons notice in the credits. The last two cover code or graphics that can be embedded in larger files.
+* **People and art.** The project owner has authorized inclusion of the project's illustrations, generated portraits, scripts and original music. Some original recordings are optional. Individual third-party rights, museum credits, motion data, depictions of real places and geographic data remain separate. There is no endorsement by a shop, museum, transit system, depicted person or city agency. See [art](docs/art.md), [people](docs/people.md) and [audio](docs/audio.md).
+* **Motion.** Ian Mason's [100STYLE](https://www.ianxmason.com/100style/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The animation data in `parts/walkers.js` aligns, averages and blends strides. The [credits](credits.html) also document the MakeHuman material sources and changes.
+* **Geography.** Preserve the [OpenStreetMap](https://www.openstreetmap.org/copyright) credit and the source-specific notices, including the NYC DOT disclaimer, NYC imagery attribution, New Jersey changes and state data sources. Read the [city](docs/city.md) and [transit](docs/transit.md) notes. The [catalog register](docs/registry.json) records 55 public metadata checks. The world mixes survey dates, simplification, manually authored details and simulated businesses, services and events. It is unsuitable for real navigation.
+* **Audio.** The base checkout synthesizes effects. The optional browser sound set includes synthetic voices, project music and effects made with OpenAI Sound, plus instruments based on the CC0 [VCSL](https://github.com/sgossner/VCSL/blob/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/LICENSE) and [VSCO Community Edition](https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE) collections.
+* **Finished game only.** The full Patch build adds the Nocturne figure, driver and bike portrait with the maker’s permission. The player uses 104 synchronized effects edited from the [Sonniss GameAudioGDC collection](https://sonniss.com/gameaudiogdc/). Those recordings remain subject to the [bundle licence](https://sonniss.com/gdc-bundle-license/). No licence to redistribute them as sounds or train models on them is granted. These inputs and the combined gameplay file stay outside the source tree. See [the build-only asset list](MISSING_ASSETS.md#what-the-patch-build-adds).
+
+[ASSET_NOTICES.json](ASSET_NOTICES.json) gives sources, changes and hashes for the data files and covers selected embedded items. [MISSING_ASSETS.md](MISSING_ASSETS.md) describes optional additions, compatible alternatives and the private reference build. Keep any additional licences with the files they cover. A matching digest identifies a file and establishes no right to distribute it.
+
+== three.js ==
+
+The MIT License
+
+Copyright © 2010-2023 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+== Sierra Water ==
+
+MIT License
+
+Copyright (c) 2026 Rehan and Sierra Water contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Creative Commons Attribution 4.0 International Public License
+
+By exercising the Licensed Rights (defined below), You accept and agree to be bound by the terms and conditions of this Creative Commons Attribution 4.0 International Public License ("Public License"). To the extent this Public License may be interpreted as a contract, You are granted the Licensed Rights in consideration of Your acceptance of these terms and conditions, and the Licensor grants You such rights in consideration of benefits the Licensor receives from making the Licensed Material available under these terms and conditions.
+
+Section 1 – Definitions.
+
+    a. Adapted Material means material subject to Copyright and Similar Rights that is derived from or based upon the Licensed Material and in which the Licensed Material is translated, altered, arranged, transformed, or otherwise modified in a manner requiring permission under the Copyright and Similar Rights held by the Licensor. For purposes of this Public License, where the Licensed Material is a musical work, performance, or sound recording, Adapted Material is always produced where the Licensed Material is synched in timed relation with a moving image.
+    b. Adapter's License means the license You apply to Your Copyright and Similar Rights in Your contributions to Adapted Material in accordance with the terms and conditions of this Public License.
+    c. Copyright and Similar Rights means copyright and/or similar rights closely related to copyright including, without limitation, performance, broadcast, sound recording, and Sui Generis Database Rights, without regard to how the rights are labeled or categorized. For purposes of this Public License, the rights specified in Section 2(b)(1)-(2) are not Copyright and Similar Rights.
+    d. Effective Technological Measures means those measures that, in the absence of proper authority, may not be circumvented under laws fulfilling obligations under Article 11 of the WIPO Copyright Treaty adopted on December 20, 1996, and/or similar international agreements.
+    e. Exceptions and Limitations means fair use, fair dealing, and/or any other exception or limitation to Copyright and Similar Rights that applies to Your use of the Licensed Material.
+    f. Licensed Material means the artistic or literary work, database, or other material to which the Licensor applied this Public License.
+    g. Licensed Rights means the rights granted to You subject to the terms and conditions of this Public License, which are limited to all Copyright and Similar Rights that apply to Your use of the Licensed Material and that the Licensor has authority to license.
+    h. Licensor means the individual(s) or entity(ies) granting rights under this Public License.
+    i. Share means to provide material to the public by any means or process that requires permission under the Licensed Rights, such as reproduction, public display, public performance, distribution, dissemination, communication, or importation, and to make material available to the public including in ways that members of the public may access the material from a place and at a time individually chosen by them.
+    j. Sui Generis Database Rights means rights other than copyright resulting from Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, as amended and/or succeeded, as well as other essentially equivalent rights anywhere in the world.
+    k. You means the individual or entity exercising the Licensed Rights under this Public License. Your has a corresponding meaning.
+
+Section 2 – Scope.
+
+    a. License grant.
+        1. Subject to the terms and conditions of this Public License, the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to exercise the Licensed Rights in the Licensed Material to:
+            A. reproduce and Share the Licensed Material, in whole or in part; and
+            B. produce, reproduce, and Share Adapted Material.
+        2. Exceptions and Limitations. For the avoidance of doubt, where Exceptions and Limitations apply to Your use, this Public License does not apply, and You do not need to comply with its terms and conditions.
+        3. Term. The term of this Public License is specified in Section 6(a).
+        4. Media and formats; technical modifications allowed. The Licensor authorizes You to exercise the Licensed Rights in all media and formats whether now known or hereafter created, and to make technical modifications necessary to do so. The Licensor waives and/or agrees not to assert any right or authority to forbid You from making technical modifications necessary to exercise the Licensed Rights, including technical modifications necessary to circumvent Effective Technological Measures. For purposes of this Public License, simply making modifications authorized by this Section 2(a)(4) never produces Adapted Material.
+        5. Downstream recipients.
+            A. Offer from the Licensor – Licensed Material. Every recipient of the Licensed Material automatically receives an offer from the Licensor to exercise the Licensed Rights under the terms and conditions of this Public License.
+            B. No downstream restrictions. You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing so restricts exercise of the Licensed Rights by any recipient of the Licensed Material.
+        6. No endorsement. Nothing in this Public License constitutes or may be construed as permission to assert or imply that You are, or that Your use of the Licensed Material is, connected with, or sponsored, endorsed, or granted official status by, the Licensor or others designated to receive attribution as provided in Section 3(a)(1)(A)(i).
+    b. Other rights.
+        1. Moral rights, such as the right of integrity, are not licensed under this Public License, nor are publicity, privacy, and/or other similar personality rights; however, to the extent possible, the Licensor waives and/or agrees not to assert any such rights held by the Licensor to the limited extent necessary to allow You to exercise the Licensed Rights, but not otherwise.
+        2. Patent and trademark rights are not licensed under this Public License.
+        3. To the extent possible, the Licensor waives any right to collect royalties from You for the exercise of the Licensed Rights, whether directly or through a collecting society under any voluntary or waivable statutory or compulsory licensing scheme. In all other cases the Licensor expressly reserves any right to collect such royalties.
+
+Section 3 – License Conditions.
+
+Your exercise of the Licensed Rights is expressly made subject to the following conditions.
+
+    a. Attribution.
+        1. If You Share the Licensed Material (including in modified form), You must:
+            A. retain the following if it is supplied by the Licensor with the Licensed Material:
+                i. identification of the creator(s) of the Licensed Material and any others designated to receive attribution, in any reasonable manner requested by the Licensor (including by pseudonym if designated);
+                ii. a copyright notice;
+                iii. a notice that refers to this Public License;
+                iv. a notice that refers to the disclaimer of warranties;
+                v. a URI or hyperlink to the Licensed Material to the extent reasonably practicable;
+            B. indicate if You modified the Licensed Material and retain an indication of any previous modifications; and
+            C. indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License.
+        2. You may satisfy the conditions in Section 3(a)(1) in any reasonable manner based on the medium, means, and context in which You Share the Licensed Material. For example, it may be reasonable to satisfy the conditions by providing a URI or hyperlink to a resource that includes the required information.
+        3. If requested by the Licensor, You must remove any of the information required by Section 3(a)(1)(A) to the extent reasonably practicable.
+        4. If You Share Adapted Material You produce, the Adapter's License You apply must not prevent recipients of the Adapted Material from complying with this Public License.
+
+Section 4 – Sui Generis Database Rights.
+
+Where the Licensed Rights include Sui Generis Database Rights that apply to Your use of the Licensed Material:
+
+    a. for the avoidance of doubt, Section 2(a)(1) grants You the right to extract, reuse, reproduce, and Share all or a substantial portion of the contents of the database;
+    b. if You include all or a substantial portion of the database contents in a database in which You have Sui Generis Database Rights, then the database in which You have Sui Generis Database Rights (but not its individual contents) is Adapted Material; and
+    c. You must comply with the conditions in Section 3(a) if You Share all or a substantial portion of the contents of the database.
+
+For the avoidance of doubt, this Section 4 supplements and does not replace Your obligations under this Public License where the Licensed Rights include other Copyright and Similar Rights.
+
+Section 5 – Disclaimer of Warranties and Limitation of Liability.
+
+    a. Unless otherwise separately undertaken by the Licensor, to the extent possible, the Licensor offers the Licensed Material as-is and as-available, and makes no representations or warranties of any kind concerning the Licensed Material, whether express, implied, statutory, or other. This includes, without limitation, warranties of title, merchantability, fitness for a particular purpose, non-infringement, absence of latent or other defects, accuracy, or the presence or absence of errors, whether or not known or discoverable. Where disclaimers of warranties are not allowed in full or in part, this disclaimer may not apply to You.
+    b. To the extent possible, in no event will the Licensor be liable to You on any legal theory (including, without limitation, negligence) or otherwise for any direct, special, indirect, incidental, consequential, punitive, exemplary, or other losses, costs, expenses, or damages arising out of this Public License or use of the Licensed Material, even if the Licensor has been advised of the possibility of such losses, costs, expenses, or damages. Where a limitation of liability is not allowed in full or in part, this limitation may not apply to You.
+    c. The disclaimer of warranties and limitation of liability provided above shall be interpreted in a manner that, to the extent possible, most closely approximates an absolute disclaimer and waiver of all liability.
+
+Section 6 – Term and Termination.
+
+    a. This Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically.
+    b. Where Your right to use the Licensed Material has terminated under Section 6(a), it reinstates:
+        1. automatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation; or
+        2. upon express reinstatement by the Licensor.
+    c. For the avoidance of doubt, this Section 6(b) does not affect any right the Licensor may have to seek remedies for Your violations of this Public License.
+    d. For the avoidance of doubt, the Licensor may also offer the Licensed Material under separate terms or conditions or stop distributing the Licensed Material at any time; however, doing so will not terminate this Public License.
+    e. Sections 1, 5, 6, 7, and 8 survive termination of this Public License.
+
+Section 7 – Other Terms and Conditions.
+
+    a. The Licensor shall not be bound by any additional or different terms or conditions communicated by You unless expressly agreed.
+    b. Any arrangements, understandings, or agreements regarding the Licensed Material not stated herein are separate from and independent of the terms and conditions of this Public License.
+
+Section 8 – Interpretation.
+
+    a. For the avoidance of doubt, this Public License does not, and shall not be interpreted to, reduce, limit, restrict, or impose conditions on any use of the Licensed Material that could lawfully be made without permission under this Public License.
+    b. To the extent possible, if any provision of this Public License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this Public License without affecting the enforceability of the remaining terms and conditions.
+    c. No term or condition of this Public License will be waived and no failure to comply consented to unless expressly agreed to by the Licensor.
+    d. Nothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority.
