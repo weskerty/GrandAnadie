@@ -1181,7 +1181,6 @@ async function start(){
  timings.ready=ms()
  window.walk=pub
  home.ready(k)
- $('load').remove()
  const deferredTravel=k.resumeBootHash
  deferredTravel?.()
  if(!deferredTravel&&location.hash==='#activities')k.menu?.browse?.()

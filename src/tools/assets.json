@@ -268,8 +268,8 @@
   },
   {
    "name": "city/home.js",
-   "bytes": 30439,
-   "sha256": "cf674d834478e94c08e4e18e331fd76b882a1eddeb80ffc6890e487af85bbbdc"
+   "bytes": 30844,
+   "sha256": "c916ecfae9054582061cccf0aa032a2e9c4dedf5dff531bf904ddbd2577b213e"
   },
   {
    "name": "city/hoopFans.js",
@@ -3073,8 +3073,8 @@
   },
   {
    "name": "index.html",
-   "bytes": 27581,
-   "sha256": "c365c858c4bc81e45e4f70a64fb8c8f9dd9ada8cf0d9fb631012236319fd6bee"
+   "bytes": 27042,
+   "sha256": "d22ec6171cd6c7c6968f73a4cecd8cd3be1f455774281b69420dade5a6aef58a"
   },
   {
    "name": "kit.js",
@@ -3088,8 +3088,8 @@
   },
   {
    "name": "main.js",
-   "bytes": 58166,
-   "sha256": "70e262acb2242ca5564545d6722cf8aae100473d12f7ad23efcad145cfbc0171"
+   "bytes": 58290,
+   "sha256": "05d02ab2fe57d740688cc15cf71696089e9acf140f3cae85706ff691cc0466b9"
   },
   {
    "name": "minimap.css",

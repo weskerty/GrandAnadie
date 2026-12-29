@@ -39,7 +39,7 @@ export function rueda(M,v,m,dt){
   if(v.aire){v.vy-=16*dt;v.y+=v.vy*dt;if(v.y<=h){v.y=h;v.sy=min(0,v.vy)*.55;if(v.vy<-11)v.im=max(v.im,-v.vy*.9);v.caido=v.vy;v.vy=0;v.aire=0;}}
   else{const o=v.y;if(v.y>h+.55||(v.uy||0)>2.4&&v.y>h+.1){v.aire=1;v.vy=min(7,v.uy||0);}else{v.y+=(h-v.y)*min(1,dt*18);v.uy=(v.uy||0)*.6+.4*CL((v.y-o)/max(dt,.004),-9,9);}}
   if(!v.aire){const f=min(1,dt*10),pi=CL(atan2(A+B-D-E,4*L),-.8,.8),ro=-CL(atan2(A+D-B-E,4*W),-.6,.6);v.tp1=(v.tp1||0)+(pi-(v.tp1||0))*f;v.tr1=(v.tr1||0)+(ro-(v.tr1||0))*f;
-    if(mo){v.pi=v.tp1;v.ro=(v.ro||0)+(-CL(atan2(v.w*u,9.8),-.85,.85)-(v.ro||0))*min(1,dt*7);v.dy=v.dp=v.dr=0;}}
+    if(mo){v.pi=v.tp1;v.ro=(v.ro||0)+(-CL(atan2(v.w*u,9.8)*.8,-.6,.6)-(v.ro||0))*min(1,dt*5);v.dy=v.dp=v.dr=0;}}
   if(!mo){const pe=T.d[1]>2.2?1.35:1,tr=v.aire?0:CL(ay*.0062*pe,-.085,.085),tp=v.aire?0:CL(ax*.0042*pe,-.06,.05),o=ta?14:10.5,d=ta?.7:.32,q=Math.ceil(dt/.017),e=dt/q;for(let i=0;i<q;i++){for(const[p,z,t]of[['dr','wr',tr],['dp','wp',tp],['dy','sy',0]]){v[z]=(v[z]||0)+((t-(v[p]||0))*o*o-2*d*o*(v[z]||0))*e;v[p]=CL((v[p]||0)+v[z]*e,-.16,.12);}}v.pi=(v.aire?(v.pi||0)-(v.dp||0):v.tp1||0)+(v.dp||0);v.ro=(v.tr1||0)+(v.dr||0);if(v.aire)v.pi=max(-.5,v.pi-dt*.12);}
   if(mo&&abs(u)<.6&&!v.oc?.[0])v.ro=.2;const wa=M.agua(v.x,v.z);v.hun=wa>v.y+T.d[1]*.62;
 }

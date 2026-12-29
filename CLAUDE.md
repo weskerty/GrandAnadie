@@ -22,6 +22,8 @@ Repo PUBLICO: nada de rutas, IP, usuarios ni claves. Textos del codigo sin tilde
 - Medido 28/12/2026, GTX 1060, 1280x720: alta 10 a 19 ms por cuadro; primera visita ~75 s, despues ~40. Memoria: ~1,4 GB de JS y ~0,8 GB de texturas. Antes de medir reiniciar el navegador.
 - `city/memoria.js` (29/12/2026): recorre la escena de a poco. `CityDuerme` pasa a PNG sin perdida el canvas de cada cartel o fachada y suelta sus pixeles; si algo lo vuelve a pintar o leer se despierta solo (2 veces y queda despierto). `CityMemoria` baja a 1/4 (270 m) y 1/8 (700 m) la textura en la placa y la devuelve completa a 210 m. `?sinMemoria` lo apaga para comparar; `__ME` = estado.
 - Medido 29/12/2026, GTX 1060, Chrome, mismo recorrido (inicio, SoHo, Times Square) sin y con `memoria.js`: pestana 2119 -> 1502 MB, placa 2711 -> 2461 MB. Carga ~60 s, tambien en la segunda visita (no es la red). La placa crece al viajar: las texturas son ~290 MB, el resto sin identificar.
+- Una sola pantalla de carga, la original (`#load`): la saca `Entra.js` cuando nuestro menu esta listo, no `main.js`. Sin boton de sonido en el inicio (dueno; la tecla M y las opciones siguen). Consejos en `hints` de `city/home.js`.
+- Moto: inclinacion maxima .6 rad (`rueda`). ✈️ de la base: siempre en el borde del minimapa; el mapa grande abre con zoom para incluirla.
 - Prioridad (dueno): Chromium. iPhone se ignora.
 - Probado 29/12/2026 en Chrome: `sw.js`, modelos por cercania (todos), JS compacto, `PO`.
 - SIN probar: celular real, voz, sonido escuchado, mando, 3 a 8 jugadores. iPhone 12: no abre (dueno), sospecha memoria.

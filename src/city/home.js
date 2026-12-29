@@ -232,6 +232,13 @@
    ['midtown-air','Midtown skyline','Above Manhattan','Fly','sky','Use WASD to fly. Space climbs, Ctrl descends and F lands you at street level.'],
    ['activities','Activities','Manhattan','All rides & jobs','square','Explore by activity. Search for a ride, pick a destination and jump in.']
  ]
+ function consejo(e,t){
+   e.textContent=t
+   if(t!==hints[1])return
+   const a=document.createElement('a')
+   a.href='https://patch.gg/games/blendi/manhattan';a.target='_blank';a.rel='noopener';a.textContent=t;a.style.color='inherit'
+   e.replaceChildren(a)
+ }
  function padHints(p){
    if(screen==='controls')guideTab(guideIndex)
    if(!load.isConnected||!started||failed)return
@@ -248,9 +255,9 @@
         mode==='Bike'?b(7)+' to pedal and '+b(6)+' to brake. ':
         'Use the left stick to move and the right stick to look. '
      tip.textContent=prefix+'Press '+b(9)+' to pause.'
-   }else tip.textContent=hints[Math.random()*hints.length|0]
+   }else consejo(tip,hints[Math.random()*hints.length|0])
  }
- const hints=['WASD camina, Shift corre, raton mira, F sube a vehiculos.', 'Llega a una marca de color para usar tiendas, talleres, hospitales y bancos.', 'Con 3 estrellas vienen robots, con 4 un helicoptero y con 5 blindados.', 'En Central Park hay una base con aviones y helicopteros. Tambien hay soldados.', 'En las comisarias guardan un robot de combate. Se puede robar.', 'En el rio hay lanchas de guerra, un yate y un submarino.', 'Hasta 8 jugadores por sala. Con el microfono solo te oyen los que estan cerca.']
+ const hints=['WASD camina, Shift corre, raton mira, F sube a vehiculos.', 'Basado en Manhattan, de Blendi', 'Llega a una marca de color para usar tiendas, talleres, hospitales y bancos.', 'Con 3 estrellas vienen robots, con 4 un helicoptero y con 5 blindados.', 'En Central Park hay una base con aviones y helicopteros. Tambien hay soldados.', 'En las comisarias guardan un robot de combate. Se puede robar.', 'En el rio hay lanchas de guerra, un yate y un submarino.', 'Hasta 8 jugadores por sala. Con el microfono solo te oyen los que estan cerca.']
  function vista(label){
    return /ferr|river|harbo|boat|liberty|battery|seaport|pier|sail|hudson|water|yacht|island/i.test(label)?'harbor':
     /park|meadow|pond|met |zoo|bethesda|bow bridge|garden|guggenheim/i.test(label)?'park':
@@ -299,7 +306,7 @@
    if(window.CityPad?.active)padHints(CityPad)
    clearInterval(timer)
    timer=setInterval(()=>{
-      if(!document.hidden&&!load.classList.contains('preview')&&!window.CityPad?.active)help.textContent=messages[++step%messages.length]
+      if(!document.hidden&&!load.classList.contains('preview')&&!window.CityPad?.active)consejo(help,messages[++step%messages.length])
    },9000)
  }
  function showFps(rate){
@@ -561,7 +568,7 @@
    const handle=fn=>{e.preventDefault();if(!e.repeat)fn()}
    if(k==='KeyM'){handle(mute);return}
    if(!home.open){
-     if(k==='Tab'){if(!failed){e.preventDefault();one(load,'.mn-audio').focus()}}
+     if(k==='Tab'){if(!failed){e.preventDefault();document.activeElement?.blur()}}
      return
    }
    if(k==='Escape'){handle(back);return}
