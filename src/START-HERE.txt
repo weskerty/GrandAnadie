@@ -1,0 +1,81 @@
+MANHATTAN
+Source edition. For credits and optional content, see NOTICES.md and MISSING_ASSETS.md.
+
+Extract the whole folder first. You need Node.js and a current desktop
+browser with hardware acceleration and WebGL 2. We recommend Node.js 24
+or newer. You can get it from https://nodejs.org/ if you need it.
+
+Start the city
+1. On Windows, double-click PLAY.cmd. On any system you can instead open
+   a terminal in this folder and run
+
+   node server.cjs 8876
+
+2. When the terminal says Manhattan loopback on 8876, open
+
+   http://127.0.0.1:8876/
+
+3. Leave the terminal running and keep the browser tab visible while
+   the city loads. The first visit can take a minute. Stop the server
+   with Ctrl+C when you finish playing.
+
+The game uses its own local server to load city blocks. No npm install
+or internet connection is needed to play once Node.js is installed.
+Opening index.html directly skips that server. If port 8876 is busy,
+use a different number in both the command and the address.
+
+Explore
+Click the street to look around with the mouse. Use WASD to move.
+Hold Shift to run and press Space to jump.
+
+Esc       Release the mouse. With the mouse free, Esc opens the menu.
+U         Browse Activities for games, rides and jobs.
+G         Open Explore to search the map and jump to a place.
+V         Drive a car or get out. Press C to change the camera.
+F         Fly or land. Use Space to climb and Q to descend.
+N         Change the scene, including time of day and weather.
+M         Switch sound on or off.
+H         Hide or show the controls.
+
+For a first ride, press U and search for the J train. Follow the
+platform prompt and press E to board through an open doorway.
+
+Gamepad
+Connect a standard Xbox or PlayStation controller. Press a button with
+the game tab focused. For audio, click or press a keyboard key once
+if the browser is waiting for a gesture.
+
+Use the D-pad or left stick to choose an item. A selects and B goes
+back. PlayStation uses Cross and Circle. Menu or Options pauses.
+View or Create opens the map. Press D-pad Up to find activities.
+
+On foot, use both sticks to move and look. A jumps, X interacts,
+Y enters a car, LB flies and RB changes camera. In flight use the
+triggers to climb and descend. B lands. The map and Activities have
+a controller keyboard. On the map, Y searches and X lists places.
+
+In a car, use the left stick to steer, right trigger to accelerate
+and left trigger to brake or reverse. A is the handbrake. Press the
+left stick for the horn. Hold B to reset. For signals use D-pad Left
+and Right. During jobs hold LB to use the signals.
+
+Set the button style, look sensitivity, vertical inversion, stick
+dead zone and vibration in Settings > Controller. Rumble depends on
+browser and device support. Unplugging the active pad pauses normal
+play. The mouse and keyboard also work.
+
+Controls and sound
+Choose Controls from the title or pause menu to see the keyboard
+and gamepad bindings side by side. Left and Right switch chapters.
+
+This version keeps procedural sound. Optional recordings and the fitted
+driver are separate. See MISSING_ASSETS.md in the source checkout.
+
+Picture quality
+Open Settings from the menu. Start with Auto, or choose High, Balanced
+or Low. You can see the frame rate here too. Auto adjusts rendering
+resolution during play. To replace the whole graphics mode during a
+game, choose Apply & restart. This ends the current ride or job.
+
+Try Low if movement feels uneven. If you see a WebGL message,
+enable graphics acceleration and restart the browser.

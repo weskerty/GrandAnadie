@@ -1,0 +1,131 @@
+/* The activity occupies the street title's slot. In free roam the normal
+   title and turn card have their own visibility rules. */
+body.fare-active{--fare-color:#ffd370}
+#driver-caption{
+ position:fixed;z-index:3;inset:auto 0 max(126px,15.5vh);
+ width:fit-content;max-width:min(33em,calc(100% - 40px));margin-inline:auto;
+ padding:9px 17px 11px;pointer-events:none;box-sizing:border-box;
+ background:#091615e6;color:#fffcf6;border-radius:8px;
+ text-align:center;text-wrap:balance;font-size:clamp(15px,1vw,20px);font-weight:550;line-height:1.35;
+}
+@media(max-height:580px){
+ #driver-caption{bottom:max(56px,14vh);font-size:14px;padding:7px 11px}
+}
+body:not(.fare-active) #driver-caption,
+body:is(.clear,.choosing,.viewing,.photo-mode) #driver-caption,
+body:has(dialog[open]) #driver-caption{display:none!important}
+body[data-fare=courier]{--fare-color:#9de8bf}
+body[data-fare=trial]{--fare-color:#b6ddff}
+body.fare-active #hud header,body.fare-active #turn-card,
+body:not(.fare-active) :is(#fare-panel,#fare-pin),
+body:is(.clear,.choosing,.viewing,.photo-mode) :is(#fare-panel,#fare-pin),
+body:has(dialog[open]) :is(#fare-panel,#fare-pin){display:none!important}
+#fare-panel{
+ position:fixed;z-index:3;left:max(24px,env(safe-area-inset-left));top:calc(23px + env(safe-area-inset-top));
+ width:277px;max-width:calc(100vw - 32px);padding:12px 15px 13px;
+ display:grid;row-gap:8px;overflow:hidden;pointer-events:none;
+ background:rgba(13,29,26,.935);color:#faf8f0;line-height:1.27;font-size:12px;
+ /* Keep the route counter and progress on an ordinary painted surface.
+    Rapid changes should not build a separate filtered surface. */
+ box-shadow:none;backdrop-filter:none;
+ border-radius:0;border-left:2px solid var(--fare-color);
+ font-variant-numeric:tabular-nums;
+}
+.fare-label,.fare-order,.fare-keys,#fare-panel button{display:flex;align-items:center;gap:8px;min-width:0}
+.fare-label{justify-content:space-between;color:var(--fare-color)}
+.fare-label small{font-size:10px;letter-spacing:.135em;color:inherit;white-space:nowrap}
+.fare-label b{font-size:12px;font-weight:600;letter-spacing:.01em}
+.fare-order{gap:12px}
+#fare-panel svg,#fare-pin svg{
+ width:31px;height:31px;flex:none;fill:none;stroke:currentColor;
+ stroke-width:2.55;stroke-linecap:round;stroke-linejoin:round;
+}
+#fare-panel svg{color:var(--fare-color)}
+/* The guest uses the activity card to get out. The camera button
+   becomes usable with the first sightseeing action, after boarding. */
+body[data-fare=tour] :is(#pad,#motor-exit),
+body[data-fare=tour]:has(#fare-panel .fare-keys [aria-keyshortcuts="J"][hidden]) #motor{display:none!important}
+body[data-fare=tour] #fare-panel svg{display:none}
+.fare-order>div{min-width:0;display:grid;gap:2px;flex:1}
+.fare-order strong{font-size:17.5px;letter-spacing:-.018em;font-weight:600;line-height:1.18}
+.fare-order span{color:#ceded8;line-height:1.28}
+.fare-detail{font-weight:450;color:#f1f0ea;border-top:1px solid #ffffff26;padding-top:7px}
+.fare-order>*:not(svg)>*,.fare-label b,.fare-detail{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body[data-fare=tour] .fare-detail{white-space:pre-line;line-height:1.38}
+.fare-keys{gap:5px;margin:-1px -5px -4px}
+#fare-panel button{
+ pointer-events:auto;font-size:11.5px;font-weight:560;gap:6px;
+ color:var(--fare-color);padding:5px 6px;white-space:nowrap;border-radius:0;
+}
+#fare-panel kbd{border-radius:0;font-weight:600;border-color:color-mix(in srgb,currentColor 50%,transparent)}
+#fare-panel button:is(:hover,:focus-visible){color:#12241e;background:var(--fare-color);outline-offset:0}
+#fare-panel>i{
+ position:absolute;inset:auto auto 0 0;height:2px;
+ background:var(--fare-color);opacity:.92;
+}
+#fare-pin{
+ position:fixed;inset:0 auto auto 0;z-index:2;pointer-events:none;
+ width:36px;height:36px;margin:-42px 0 0 -18px;
+ display:grid;place-items:center;border-radius:50%;
+ color:#0b261f;background:var(--fare-color);outline:2px solid #0a211cc4;
+ transform-origin:50% 42px;will-change:transform;box-shadow:0 2px 6px #08181575;
+}
+#fare-pin:after{
+ content:'';position:absolute;top:31px;
+ border:6px solid transparent;border-top:10px solid var(--fare-color);
+}
+#fare-pin svg{width:24px;height:24px;stroke-width:2.8}
+@media(max-width:900px),(max-height:520px){
+ #fare-panel{width:258px;top:calc(14px + env(safe-area-inset-top));left:max(14px,env(safe-area-inset-left));padding:10px 12px 11px;row-gap:7px}
+ .fare-order strong{font-size:16px}
+ .fare-order{gap:8px}
+ #fare-panel svg{width:26px;height:26px}
+ .fare-detail{padding-top:6px}
+}
+@media(max-width:570px){
+ #fare-panel{top:calc(68px + env(safe-area-inset-top));width:237px;row-gap:5px;font-size:11.5px}
+ .fare-label b,.fare-label small{font-size:10px}
+ .fare-order strong{font-size:15px}
+ #fare-panel button{font-size:11px;padding:5px 4px}
+ .fare-keys{gap:1px}
+}
+@media(max-height:390px){
+ #fare-panel{padding:8px 10px;row-gap:4px}
+ .fare-detail{padding-top:3px}
+ #fare-panel button{padding-block:4px}
+}
+@media(pointer:coarse){
+ #fare-panel button{padding-block:9px}
+ #fare-panel kbd{display:none}
+}
+@media(max-width:659px){
+ body.fare-active.on-bike #bike-offer{
+  inset:auto max(14px,env(safe-area-inset-right)) calc(14px + env(safe-area-inset-bottom)) auto;
+  transform:none;color:#fff7e5;
+  background:linear-gradient(to right,var(--fare-color) var(--pedal,0%),transparent 0) center bottom/100% 3px no-repeat,#11241fef;
+ }
+ body.fare-active.on-bike #cycling{display:none}
+ body.fare-active.on-bike #pad{bottom:calc(61px + env(safe-area-inset-bottom))}
+}
+#pad #fare-sprint{display:none}
+@media(pointer:coarse){
+ body.fare-active.on-bike #pad #fare-sprint{
+  display:block;width:57px;padding-inline:5px;
+  background:#11241fe8;color:var(--fare-color);font-size:12px;font-weight:650;
+ }
+}
+@media(pointer:coarse),(max-width:620px){
+ body.fare-active.driving #pad [data-key=Space]{
+  display:grid;place-items:center;grid-area:1/3/3/4;
+  height:100%;width:55px;font-size:0;padding:0;
+  color:var(--fare-color);background:#11241fe8;
+ }
+ body.fare-active.driving #pad [data-key=Space]::after{
+  content:"Brake";font:600 12px/1.3 "Segoe UI",system-ui,sans-serif;
+ }
+ body.fare-active #pad :is(#fare-sprint,[data-key=Space]):active{background:var(--fare-color);color:#11241f}
+}
+@media(max-width:407px){
+ body.fare-active.driving #pad [data-key=Space]{grid-area:3/1/4/3;height:37px;width:100%}
+}
+

@@ -1,0 +1,92 @@
+{
+  "surveys": {
+    "shore.json.gz": {
+      "id": "gthc-hcne",
+      "rows": 36,
+      "sha256": "ebe5e1d4df3925b1ad51cd783865da1cd0b76fe135a52471a603f4b023823a95"
+    },
+    "rail.json.gz": {
+      "id": "anc7-97cy",
+      "rows": 1259,
+      "sha256": "2389057e7420a4d8fc79bed4aaaafb8775bafeb65697d1f812b2904fb51f1709"
+    },
+    "roads/roadbed.json.gz": {
+      "id": "i36f-5ih7",
+      "rows": 10101,
+      "sha256": "f5dcc1df1f2949e09337675136a3c7d07b4435694c62778ee824e31cd19ab65a"
+    },
+    "roads/sidewalk.json.gz": {
+      "id": "52n9-sdep",
+      "rows": 5437,
+      "sha256": "3d85c89ade5a3b7d104f09f3d52a8e23988cb12c5806852bff879c5c3b7466e3"
+    },
+    "roads/median.json.gz": {
+      "id": "ees7-4ufv",
+      "rows": 3755,
+      "sha256": "be45f9327bb48b809ea36c6d7899ec1e555cb0397c7360614e13ec8680e5fd98"
+    },
+    "roads/plaza.json.gz": {
+      "id": "ue2e-9jm2",
+      "rows": 672,
+      "sha256": "d78acc5df1c8b044c7a407e2d75fc3c6aaf94420841034b7423a22bf86e19746"
+    },
+    "roads/dotplaza.json.gz": {
+      "id": "k5k6-6jex",
+      "rows": 103,
+      "sha256": "1cb5311dd844c5d16c3d0ecf43872513acd7162af8e54b39c719ec60dc1aa56c"
+    },
+    "parks/park.json.gz": {
+      "id": "y6ja-fw4f",
+      "rows": 672,
+      "sha256": "fd92b7dab5ff4b1ce7391198b34d83ea6f395174d518d18446cea02dc221245f"
+    },
+    "parks/sport.json.gz": {
+      "id": "y6ja-fw4f",
+      "rows": 883,
+      "sha256": "aae4af466e50feff907b991a4e0a18169a18c3ce82bdb7de63fd2df3ea565fb4"
+    },
+    "parks/greenstreet.json.gz": {
+      "id": "y6ja-fw4f",
+      "rows": 509,
+      "sha256": "2265e4d01cc49107ecc18e95dcffd45d7efaf8c29b80f67593d1b443aa2308e7"
+    },
+    "parks/water.json.gz": {
+      "id": "pjs3-c3z5",
+      "rows": 26,
+      "sha256": "7b824844a2c09bc75b685d8713b2e1b37bc7796d9d014a510095f5c17b3d0211"
+    },
+    "parks/play.json.gz": {
+      "id": "j55h-3upk",
+      "rows": 204,
+      "sha256": "0be76738e92ba5c99222ac08b038cee40edb3e6a5d19fcd5cd1a92a624a1b920"
+    },
+    "parks/turf.json.gz": {
+      "id": "weh8-3ujf",
+      "rows": 66,
+      "sha256": "0ee76b7283af4ce0c03043f1f5ed1d16c502a1666b562246340a8e23ee2429bb"
+    },
+    "parks/trail.json.gz": {
+      "id": "vjbm-hsyr",
+      "rows": 997,
+      "sha256": "b2350bdf63a7f39938264c3283aca33932e6d78fee73f4f1c0e5805740c3c5e0"
+    }
+  },
+  "features": {
+    "trees": 141814,
+    "lanes": 16021,
+    "paint": 58400,
+    "buildings": 44837,
+    "parking": 13332
+  },
+  "world": "22eac7520e8d31a775d333ffc19c2fda0c742b6366b50cca829d173ca295ecc3",
+  "panels": {
+    "aerial-0.webp": "9575d4e3ae453160dd28edbe97c85c6ef77108e86006608d381527ad28c7d852",
+    "aerial-1.webp": "8dba3726b0f46a70b14b2e631681506eaed0bcfd43c13e36efba8c4e62a569b8",
+    "aerial-2.webp": "53a8b81b4faec198ae9702ba11657193e8ca3b5d54e711952b203ea1e608a2cf",
+    "aerial-3.webp": "d16717f9a258c18411374a742874a854f822c39915403807dc8428f60c061454",
+    "aerial-4.webp": "753467ad46936a8ce5f57e0f20beaf538aefe6dd715969e2863f97c2fbfaa252",
+    "aerial-5.webp": "ee9cf8e302d8328f7e3166585ec76b2af41f890aceac16bef71267349edf3437",
+    "aerial-6.webp": "66ec0fd6213f1868c841ef70fa32ea4f3be278b81448417f2524dc03a4e8e77e",
+    "aerial-7.webp": "51e2f1f55aa002c5f36341cea7b6182885c9f26d1ccb1a456e1f1ef8070d287f"
+  }
+}

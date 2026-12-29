@@ -1,0 +1,190 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manhattan · Sources &amp; craft</title><link rel="icon" href="data:,">
+<style>
+body{margin:0;background:#f4f1e9;color:#1c302b;font:16px/1.65 "Segoe UI",system-ui,sans-serif}
+main{margin:auto;max-width:720px;padding:clamp(20px,6vw,60px) 24px 80px}
+a{color:#116258;text-underline-offset:.18em}h1,h2{font-family:Georgia,serif;letter-spacing:-.035em;line-height:1.1}
+h1{font-size:clamp(38px,7vw,58px);margin:20px 0}h2{font-size:30px;margin:38px 0 12px}
+small{color:#755b29;font-weight:bold;letter-spacing:.18em}details{border-top:1px solid #cdccc2;padding:10px 0}
+summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;font:13px/1.5 monospace}li{margin:.45em 0}
+</style></head><body><main><small>MANHATTAN &nbsp; / &nbsp; NEW YORK</small>
+<h1>Sources &amp; craft</h1>
+<p>Manhattan by Blendi · 2026. The MIT licence covers the project’s original code, documentation and project-owned art. Third-party assets and data retain their own terms.</p>
+<details><summary>Manhattan · MIT License</summary><pre>MIT License
+
+Copyright (c) 2026 Blendi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.</pre></details>
+<p>This independent, playable reconstruction brings together city surveys, original architecture, sketches of interiors and simulated street life. The scene combines several years of records. Tenants, signs, decorations, entrances, traffic and views can differ from the places you know.</p>
+<p><b>Source edition.</b> These credits include optional works from the full Manhattan game. The basic source edition uses procedural sound and omits the fitted driver. Consult MISSING_ASSETS.md for the differences and the separate terms that apply to each set of files.</p><h2>The streets and buildings</h2>
+<p><a href="https://opendata.cityofnewyork.us/">NYC Open Data</a> provides
+<a href="https://data.cityofnewyork.us/d/5zhs-2jue">building outlines</a>,
+<a href="https://data.cityofnewyork.us/d/tnru-abg2">2014 roof and setback surveys</a>,
+<a href="https://data.cityofnewyork.us/d/64uk-42ks">PLUTO property records</a>,
+<a href="https://data.cityofnewyork.us/d/9nt8-h7nd">2020 neighborhood tabulation areas</a>,
+<a href="https://data.cityofnewyork.us/d/gpmc-yuvp">landmark records</a>,
+<a href="https://data.cityofnewyork.us/d/inkn-q76z">street centerlines</a>,
+<a href="https://data.cityofnewyork.us/d/uf93-f8nk">addresses</a>,
+<a href="https://data.cityofnewyork.us/d/hn5i-inap">tree locations</a>,
+<a href="https://data.cityofnewyork.us/d/2w2g-fk3i">Department of Environmental Protection catch basins</a> and
+<a href="https://data.cityofnewyork.us/d/7sc8-jtbz">2017 bare-earth elevations</a>.
+Elevations are smoothed and adjusted around large plazas and interiors. The Greene Street grid has been straightened locally.</p>
+<p>The shoreline uses NYC Department of City Planning <a href="https://data.cityofnewyork.us/d/gthc-hcne">Borough Boundaries without water</a> via NYC Open Data. The source rows were updated November 2, 2026. We projected, simplified and clipped four boroughs. The <a href="https://data.cityofnewyork.us/d/wh2p-dxnf">water-inclusive boundaries</a> also guide road and park selection.</p>
+<p>For the western horizon, Blendi clipped <a href="https://nj.gov/njgin/edata/boundaries/">New Jersey boundary data</a> from the New Jersey Office of Information Technology, Office of GIS and simplified the NJDEP shoreline for this game. The state agencies have not reviewed these changes. We adapted waterfront footprints from <a href="https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24">USA Structures</a>, Oak Ridge National Laboratory and the FEMA Geospatial Response Office, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The Manhattan team estimated heights and finishes for the game. No agency endorses this simulation.</p>
+<p>Estimates of mature tree height also use Qin Ma’s <a href="https://doi.org/10.6084/m9.figshare.20522895.v2">Trees in New York City</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Selected heights were sampled and combined with NYC Parks records and later canopy coverage.</p>
+<p>Street tree care and guard records come from NYC Parks’ <a href="https://data.cityofnewyork.us/d/uvpi-gqnh">TreesCount! 2015</a> and <a href="https://data.cityofnewyork.us/d/82zj-84is">Forestry Planting Spaces</a>. The model simplifies or omits fixtures where there is limited walking room.</p>
+<p><a href="https://www.fisheries.noaa.gov/inport/item/64728">2017 NYC Topobathy LiDAR</a> from the City of New York and Quantum Spatial, distributed by the NOAA Office for Coastal Management, informs local canopy height in Central Park, Madison Square Park, Bryant Park and Union Square. The heights are estimates from nearby returns. Tree shapes, species and seasonal color are interpreted.</p>
+<p>NYC Department of Transportation <a href="https://data.cityofnewyork.us/d/6yyb-pb25">Street Pavement Ratings</a> and <a href="https://data.cityofnewyork.us/d/ffaf-8mrv">In-house Street Resurfacing Projects</a> via NYC Open Data guide block-level wear. The public source version excludes zoning-based pavement tinting. Individual cracks and repairs are simulated. Lane choices, traffic and people are generated.</p>
+<p><a href="https://www.nyc.gov/html/dot/html/about/datafeeds.shtml">NYC DOT data and disclaimer</a>. Blendi adapted roads, signs, signals and travel times for this game.</p>
+<blockquote><p>This application may contain and/or utilize information which was originally compiled by the New York City Department of Transportation (NYC DOT) for governmental purposes; the information may subsequently been modified by entity/entities other than NYC DOT.</p><p>NYC DOT and the City of New York make no representation as to the accuracy or usefulness of the information provided by this application or the information's suitability for any purpose and disclaim any liability for omissions or errors that may be contained therein. The public is advised to observe posted signage for compliance with applicable laws and regulations.</p></blockquote>
+<p>Parking pay stations, signposts and pedestrian maps use the NYC Department of Transportation’s <a href="https://data.cityofnewyork.us/d/693u-uax6">Parking Meters Locations and Status</a>, <a href="https://data.cityofnewyork.us/d/qt6m-xctn">Street Sign Work Orders</a> and <a href="https://data.cityofnewyork.us/d/ns8x-qshd">WalkNYC Sign Locations</a> via NYC Open Data. Map graphics are original drawings made from the game’s street and park data. Positions are fitted to the modeled curb and sidewalk. Signs and restrictions are illustrative and may differ from current street conditions.</p>
+<p>Surveyed street gratings use the NYC Office of Technology and Innovation’s <a href="https://data.cityofnewyork.us/d/dwer-xbgx">NYC Planimetric Database, Railroad Structure</a> via NYC Open Data, April 2024. The model fits the public sidewalk outlines to the surrounding pavement. The steel lattice, finishes and wear are simulated.</p>
+<p>This edition uses a blank driveway survey. Street geometry still supplies curbs and crosswalks.</p>
+<p><a href="https://data.cityofnewyork.us/City-Government/TAX_LOT_POLYGON/i38t-6if2">NYC Department of Finance tax lots</a> and <a href="https://data.cityofnewyork.us/City-Government/NYC-Planimetric-Database-Parking-Lot/7cgt-uhhz">NYC planimetric parking lots</a> help locate rear gardens, courtyards and parking areas. The landscape finishes and the number and location of vehicles are inferred. <a href="https://www.nyc.gov/assets/buildings/html/sidewalk-shed-map.html">NYC Department of Buildings permit records</a> locate selected sidewalk sheds. The placement and construction details are estimates.</p>
+<p>Roof colors and surface detail derived from <a href="https://nyc.maps.arcgis.com/home/item.html?id=423f15185bd04f8dad8d99fba736772f">NYC Orthos 2024</a>
+© City of New York, NYC Office of Technology and Innovation (OTI), and NYC Open Data building outlines. Colors were aggregated by building and adjusted for shadow. We masked roof edges and normalized illumination on sample roof surfaces. Repeated materials, machinery and individual fittings are estimates. The <a href="https://github.com/CityOfNewYork/nyc-geo-metadata/blob/main/Metadata/Metadata_AerialImagery.md">OTI aerial imagery record</a> covers that image and the <a href="https://nyc.maps.arcgis.com/home/item.html?id=75b225ab7c8c402f85de74f7883d62a0">2022 orthophoto</a> used for park observations under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> licence. See also <a href="https://maps.nyc.gov/tiles/">NYC map tiles</a> and <a href="https://www.nyc.gov/main/terms-of-use">NYC terms</a>.</p>
+<p>Bike share is fictional. Placement follows the simulated street geometry. Bike counts and availability are invented.</p>
+<p>This edition keeps 9,970 storefronts. It uses 1,531 fictional labels. We checked commerce records and store addresses on December 25, 2026. Routes, arrivals and boat markings are adapted for this edition. No business, agency or operator endorsement is implied.</p><p>Street activity draws on city records for transit stops, public spaces and amenities. Retail names include city <a href="https://data.cityofnewyork.us/d/43nn-pn8j">restaurant</a> and <a href="https://data.cityofnewyork.us/d/w7w3-xahh">licensing records</a>. Additional estimates use state <a href="https://data.ny.gov/d/9s3h-dpkz">liquor premises</a>, <a href="https://data.ny.gov/d/2vvn-pdyi">lottery retailers</a>, <a href="https://catalog.data.gov/dataset/fdic-bank-locations">FDIC branch records</a> and <a href="https://data.cityofnewyork.us/d/92iy-9c3n">city storefront reports</a>. Business names, categories and locations are approximate. Some store locations are based on separate checks described in docs/transit.md. State sources have their own <a href="https://data.ny.gov/dataset/OPEN-NY-Terms-Of-Use/77gx-ii52">Open NY terms</a>. Buses use <a href="https://data.ny.gov/d/h2wf-afav">MTA route</a> and <a href="https://data.ny.gov/d/ai5j-txmn">stop</a> data. Schedules and movement are simulated. The city and transit agencies have not reviewed this visualization.</p>
+<p>Local references include © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>). We consulted Mapcarta for the positions of <a href="https://mapcarta.com/N4290878205">The Tempest</a>, <a href="https://mapcarta.com/N4290878204">Romeo and Juliet</a> and the <a href="https://mapcarta.com/N10290106657">Bell of Hope</a>, and for the traditional name of <a href="https://mapcarta.com/N2563985420">Po Wing Hong</a>. We also checked the layout of Times Square against OpenStreetMap.</p>
+<h2>Guggenheim · Reimagined galleries</h2>
+<p>The imagined exhibition uses 32 public domain works made available through the <a href="https://www.clevelandart.org/open-access-api">Cleveland Museum of Art Open Access collection</a> under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. They are packed into two WebP sheets, <code>guggenheim-0</code> and <code>guggenheim-1</code>. Artwork and placement are a selection for this walkthrough.</p>
+<h2>University Club · Interior paintings</h2>
+<p>Fourteen decorative reproductions use cropped and resized images from the <a href="https://www.clevelandart.org/open-access-api">Cleveland Museum of Art’s Open Access collection</a> under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. These period selections illustrate an imagined hanging in the club.</p>
+<h2>MoMA · Gallery 515</h2>
+<p>Claude Monet, <i>Water Lilies</i>, 1914–26, MoMA 666.1959.a–c. <a href="https://www.flickr.com/photos/97684626@N00/3316026349">Wikipedia Loves Art — MoMA</a>, photograph by Stephen Sandoval via <a href="https://commons.wikimedia.org/wiki/File:WLA_moma_Monet_Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>. Cropped to the canvases, resized, color-adjusted for the gallery and compressed to WebP.</p>
+<h2>Victoria Theater · Harlem in Focus</h2>
+<p>Eight photographs by Gordon Parks from the <a href="https://www.loc.gov/pictures/collection/fsa/">Library of Congress Prints and Photographs Division, Farm Security Administration and Office of War Information collection</a>. The walkthrough arranges these archival views in an imagined exhibition. Digital IDs LC-DIG-fsa-8d28508, 8d28510, 8d28511, 8d28514, 8d28517, 8d28520, 8d28569 and 8d28571.</p>
+<h2>The Met and The Met Cloisters</h2>
+<p>The first-floor Egyptian galleries use Open Access photographs of <a href="https://www.metmuseum.org/art/collection/search/547802">The Temple of Dendur (68.154)</a> and the <a href="https://www.metmuseum.org/art/collection/search/543937">Mastaba Tomb of Perneb (13.183.3)</a>, The Metropolitan Museum of Art, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</p>
+<p>At The Met Cloisters, the gallery selection includes 26 images made available through <a href="https://www.metmuseum.org/about-the-met/policies-and-documents/open-access">The Metropolitan Museum of Art Open Access program</a> under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. The virtual hanging is interpretive.</p>
+<p>The two galleries upstairs at the Met and the staircase landing feature seventeen public domain works from <a href="https://www.metmuseum.org/hubs/open-access">The Metropolitan Museum of Art Open Access collection</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>). We reduced sixteen reproductions to a shared texture sheet. The staircase displays <a href="https://www.metmuseum.org/art/collection/search/437788">The Triumph of Marius</a> by Giovanni Battista Tiepolo, Rogers Fund, 1965. The arrangement and rooms were designed for this walk. For example, see <a href="https://www.metmuseum.org/art/collection/search/435809">The Harvesters</a> by Pieter Bruegel the Elder.</p>
+<h2>Other collections</h2>
+<h3>Empire State Building visitor gallery</h3>
+<p>The six numbered diagrams are original illustrations for this edition. Historical photographs, plans and postcard reproductions from the full gallery are omitted.</p>
+<h3>Harlem and Gramercy Park collections</h3>
+<p>Two other exhibitions were curated for this walk. The Studio Museum in Harlem displays 28 public domain pictures from the <a href="https://americanart.si.edu/art">Smithsonian American Art Museum</a> and four CC0 pictures from the <a href="https://www.clevelandart.org/open-access">Cleveland Museum of Art</a>. The Players and the National Arts Club display 24 works from Cleveland and <a href="https://www.metmuseum.org/hubs/open-access">The Metropolitan Museum of Art</a> under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. These selections and layouts are interpretive.</p>
+<h2>Times Square screens and food posters</h2>
+<p>The six campaign photographs are fictional images made for this project with OpenAI image generation. The people and product arrangements are imagined. The game places these images and its own lettering on the digital displays. Campaigns and tenants depict a mix of periods.</p>
+<p>The six food images on café and restaurant display cards were also created for this walk with OpenAI image generation. The lettering, menu boards and merchandise displays are illustrations. They do not represent an actual campaign or endorsement.</p>
+<p>Twelve imagined back walls for street shops and lobbies were produced for this walk with OpenAI image generation. They share the original interactive room materials with the modeled merchandise, displays and glass.</p>
+<p>The six flower and foliage cutouts in the florist and street planting collection are original botanical illustrations made with OpenAI image generation.</p>
+<p>The six outdoor and fashion displays on the boutique window sheet are original illustrations made with OpenAI image generation. The models, scenes and products are fictional.</p>
+<h2>Pedestrians</h2>
+<p>Facial shading and the profile of the face use a custom detail atlas derived from the <a href="https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html">MakeHuman community system assets</a> (CC0) and the CC0 <a href="https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj">MakeHuman base mesh</a>. The colour atlas for the fictional adult faces was generated for this project. The rig, hairstyles, clothing and expressions are created in the scene.</p>
+<p>Pedestrian motion adapts <a href="https://www.ianxmason.com/100style/">The 100STYLE Dataset</a> by Ian Mason, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The game aligns, averages and blends 35 walking strides across three styles and six jogging strides.</p>
+<h2>Player and cyclist</h2>
+<p>In the full game, the walking character, driver and cyclist use Blendi’s Nocturne figure with permission. The Boulevard suit and face came from a project fashion study modeled with <a href="https://fal.ai/models/meshy/v7.5/image-to-3d">Meshy 7.5 through fal</a>. The team fitted the rig and textures, adapted the pose for driving and cycling, and designed a separate taxi outfit. Nocturne keeps its <a href="https://patch.gg/terms">Patch licence</a>.</p>
+<h2>Taxi service</h2>
+<p>The medallion sedan is an original model. Its shape draws on the <a href="https://pressroom.toyota.com/album/2021-toyota-camry-hybrid/">Camry Hybrid</a>. The <a href="https://www.nyc.gov/site/tlc/passengers/your-ride.page">NYC Taxi and Limousine Commission</a> identification guide and <a href="https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_58.pdf#page=73">marking specifications</a> informed its equipment and markings. This edition uses simplified door graphics. Identifiers, advertising, rides and fares are simulated for play.</p>
+<h2>Title screen</h2>
+<p>The base game synthesizes six menu effects. The optional instrumental <em>Crossing Canal</em> and recorded menu sound effects were created for this project with OpenAI Sound. The six city views in the menus and loading screens were rendered in the game.</p>
+<h2>Optional street and vehicle recordings</h2>
+<p>These recordings are credited for players with a local sound pack. The standard source edition omits the recordings and uses synthesized effects or captions where available.</p>
+<p>Five original J train announcements use a synthetic voice from OpenAI Sound. Stops follow the <a href="https://www.mta.info/maps/subway-line-maps/j-line">MTA J line map</a>. The game interprets the platforms, interiors and running times.</p>
+<p>Wollman pickleball sounds use original effects from OpenAI Sound. Three paddle contacts, two court bounces and a net strike come from the new recording. The step and skid reuse the West Fourth shoe effects.</p>
+<p>West Fourth basketball sounds were created for the game with OpenAI Sound. The twelve effects cover ball and hand contacts, the court, rim, backboard, net, wire fence, shoe scuffs and a courtside cheer. The game draws the painted court and lettering from an original procedural design.</p>
+<p>The broken hydrant spray uses an original effect made with OpenAI Sound.</p>
+<p>The original skating sounds at Rockefeller Center use a synthetic ice-blade recording made with OpenAI Sound. Each push, glide and stop follows the skater’s movement.</p>
+<p>A synthetic voice from OpenAI Sound performs the fictional driver's twelve remarks on the Fifth Avenue, Museum Mile and Central Park West taxi tours.</p>
+<p>The taxi passengers are fictional characters. Their dialogue uses two synthetic voices generated with OpenAI Sound. The 24 lines play in response to pickups, rides, collisions and drop-offs.</p>
+<p>Two synthetic voices from OpenAI Sound perform the 16 calls and replies by bike delivery customers. Their voices move with them as they collect the order and walk away.</p>
+<p>The Central Park hot dog seller and Lincoln Square coffee vendor each have four original lines, performed with two synthetic voices from OpenAI Sound.</p>
+<p>The bicycle bell, passenger ferry engine, commuter rail cabin and street rain are original effects generated with OpenAI Sound. We timed the bell to the rider’s thumb and edited three stereo loops for travel and changing weather.</p>
+<p>Thanks to the recordists and libraries who contributed to the <a href="https://sonniss.com/gameaudiogdc/">Sonniss GameAudioGDC bundles</a>. The full game uses 104 edited cues synchronized to footsteps, street activity, engines, bodywork and impacts. The underlying recordings remain with their owners under the <a href="https://sonniss.com/gdc-bundle-license/">Sonniss bundle licence</a>. The MIT licence excludes those recordings. No standalone redistribution or AI training rights are granted.</p>
+<h2>Music and optional instruments</h2>
+<p>The sample banks below are separate additions. The game can run without them.</p>
+<p>“West of the Clock,” an original piano piece for The View, uses fourteen grand piano notes from the <a href="https://github.com/sgossner/VCSL">Versilian Community Sample Library</a> (JH Piano, Steinway B, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>). Notes are trimmed, levelled and encoded locally. The Delacorte Clock’s melody is an original arrangement for synthesized chimes.</p>
+<p>The original Carnegie Hall string arrangement uses the <a href="https://versilian-studios.com/vsco-community/">Versilian Studios Chamber Orchestra 2 Community Edition</a>, released under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Sixteen violin, viola and cello tones are trimmed, levelled and encoded locally for interactive playback.</p>
+<p>Our original live sets at the Apollo, Havana Central and Pier 17 share recordings of percussion and a TX81Z electric piano from the <a href="https://github.com/sgossner/VCSL">Versilian Community Sample Library</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>). Bass, guitar and wordless ensemble sounds are synthesized. The performances are fictional. Il Cortile features a second arrangement of “West of the Clock.”</p>
+<h2>Light and materials</h2>
+<p>The daylight sky uses the upper hemisphere of <a href="https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky">Kloofendal 48d Partly Cloudy Pure Sky</a>, aligned with the light in this scene. Cloud and rain lighting adapts <a href="https://polyhaven.com/a/overcast_soil_puresky">Overcast Soil (Pure Sky)</a> by Sergej Majboroda with sky edits by Jarod Guest, available under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. The sun, sky colour and window lighting change with local scene time. Greene Street’s reflected façades are rendered from the model. Ground finishes adapt
+<a href="https://polyhaven.com/a/cobblestone_square">Cobblestone Square</a>,
+<a href="https://polyhaven.com/a/gravel_concrete">Gravel Concrete</a>,
+<a href="https://polyhaven.com/a/asphalt_04">Asphalt 04</a> and
+<a href="https://polyhaven.com/a/grass_ground">Grass Ground</a>. Street façades also use adapted
+<a href="https://polyhaven.com/a/brick_wall_006">Brick Wall 006</a> by Jan Burghardt,
+<a href="https://polyhaven.com/a/red_brick">Red Brick</a> and
+<a href="https://polyhaven.com/a/sandstone_blocks_08">Sandstone Blocks 08</a> by Rob Tuytel. Mineral façades also use his <a href="https://polyhaven.com/a/concrete_floor_02">Concrete Floor 02</a>. The market flooring uses <a href="https://polyhaven.com/a/old_wooden_floor_02">Old Wooden Floor 02</a>, scanned by Charlotte Baglioni and processed by Jenelle van Heerden. Street trees use adapted <a href="https://polyhaven.com/a/bark_platanus">Bark Platanus</a> by Dimitrios Savva and <a href="https://polyhaven.com/a/bark_willow_02">Bark Willow 02</a> by Charlotte Baglioni. These assets come from <a href="https://polyhaven.com/license">Poly Haven under CC0</a>.</p>
+<p>The rotating globe in the News Building lobby uses simplified <a href="https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-coastline/">1:110 million coastlines</a> from <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a>.</p>
+<h2>Software and flags</h2>
+<details><summary>Three.js r160</summary><pre>The MIT License
+
+Copyright © 2010-2023 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+</pre></details>
+<details><summary>Surface noise shaders · David Hoskins</summary>
+<p>Procedural materials and the two preloaded shader sets use variations of <a href="https://www.shadertoy.com/view/4djSRW">Hash without Sine</a>. See also the <a href="https://github.com/dartmouth-vcl/sparse-conv-gpis-shadertoy/blob/master/hash.glsl">MIT-licensed GLSL listing</a>.</p>
+<pre>The MIT License
+
+Copyright (c) 2014 David Hoskins
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+</pre></details>
+<details><summary>Flag Icons 7.9.0</summary><p>The source edition uses 195 national icons and a decorative textile on the end mast. The hall displays an original city relief. The flag walk adapts the <a href="https://github.com/lipis/flag-icons/tree/v7.9.0">Flag Icons SVG set</a> into a local texture.</p><pre>The MIT License (MIT)
+Copyright (c) 2013 Panayiotis Lipiridis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</pre></details>
+</main></body></html>

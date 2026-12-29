@@ -1,0 +1,97 @@
+/* The Cage. The upper strip covers the address only while playing. */
+#cage{
+ --cage-ink:#0e1b19f2;--cage-mint:#8de7bb;--cage-gold:#ffd084;
+ --cage-white:#f9f5ea;--cage-top:max(22px,env(safe-area-inset-top));
+ --cage-bottom:max(22px,env(safe-area-inset-bottom));
+ position:fixed;inset:0;pointer-events:none;z-index:5;
+ color:var(--cage-white);font-size:13px;font-variant-numeric:tabular-nums;
+}
+#cage [hidden],#cage[hidden],body:is(.clear,.choosing,.viewing,.photo-mode,.city-open) #cage,
+body:has(dialog[open]) #cage,body.shooting :is(#dock,#hud header,#turn-card,#pad,#reticle,#dot,#crosshair,#journey-pin,#drive,#fly){display:none!important}
+#cage button{
+ display:flex;gap:12px;align-items:center;justify-content:center;pointer-events:auto;
+ min-height:40px;padding:10px 14px;font-weight:570;
+ color:var(--cage-white);background:var(--cage-ink);touch-action:manipulation;
+}
+#cage button:hover,#cage button:focus-visible{background:#28423b}
+#cage button kbd{color:var(--cage-gold);font-size:11px}
+#cage .cage-prompt,#cage .cage-again{position:absolute;left:50%;transform:translateX(-50%);bottom:var(--cage-bottom);white-space:nowrap;border-left:3px solid var(--cage-gold)}
+#cage .cage-again{right:max(22px,env(safe-area-inset-right));left:auto;transform:none}
+#cage .cage-prompt b{font-weight:670;margin-right:8px}
+#cage svg{color:var(--cage-gold)}
+#cage .cage-exit{position:absolute;left:max(22px,env(safe-area-inset-left));top:calc(130px + var(--cage-top));min-height:30px;padding:6px 11px;gap:8px;font-size:12px}
+#cage .cage-strip{
+ position:absolute;top:var(--cage-top);left:max(22px,env(safe-area-inset-left));
+ display:grid;grid-template-columns:1fr auto;align-items:end;
+ background:var(--cage-ink);border-left:3px solid var(--cage-gold);padding:13px 15px 12px;width:228px;
+}
+#cage small{display:block;color:var(--cage-gold);font-size:10px;letter-spacing:1.4px;font-weight:675;margin-bottom:6px}
+#cage .cage-strip strong{font-size:19px;font-weight:600;letter-spacing:-.55px;line-height:1.35}
+#cage .cage-strip b{font-size:27px;line-height:1;font-weight:650;letter-spacing:-.8px;margin-right:4px}
+#cage .cage-strip span{font-size:12px;color:#e2dfd0}
+#cage ol,#cage .cage-count{grid-column:span 2;display:flex;gap:3px;list-style:none;margin:0;padding:0}
+#cage ol{margin:13px 0 9px}
+#cage li{height:5px;background:#526360;flex:1}
+#cage li:nth-child(2n+3){margin-left:5px}
+#cage li.made{background:var(--cage-mint)}
+#cage li.miss{background:#d97b5e}
+#cage li.next{background:var(--cage-white)}
+#cage .cage-count{justify-content:space-between;color:#dae3dd}
+#cage .cage-count :is(i,em){font-size:12px;font-style:normal}
+#cage .cage-count em{color:var(--cage-gold);font-weight:580}
+#cage .cage-release{
+ position:absolute;bottom:calc(var(--cage-bottom) + 56px);right:max(22px,env(safe-area-inset-right));
+ padding:10px 16px 11px;width:min(242px,33vw);background:var(--cage-ink);text-align:left;border-right:3px solid var(--cage-mint);
+}
+.cage-copy{font-weight:650;font-size:16px;line-height:1.32;letter-spacing:-.22px}
+#cage [data-call=made] .cage-copy{color:var(--cage-mint)}
+#cage [data-call=miss] .cage-copy{color:var(--cage-gold)}
+#cage p{margin:4px 0 0;line-height:1.3;color:#e1e7e4;font-size:12px}
+#cage p:empty{display:none}
+#cage .cage-track{position:relative;height:8px;background:#526360;margin:12px 0 10px}
+#cage .cage-track i{position:absolute;bottom:0;top:0;background:var(--cage-mint)}
+#cage .cage-track b{position:absolute;top:-4px;height:16px;width:3px;margin-left:-1.5px;background:#fff}
+#cage .cage-aim{position:absolute;left:50%;top:43.9%;width:14px;height:14px;transform:translate(-50%,-50%);border:1px solid #17222299;border-radius:50%;display:grid;place-items:center}
+#cage .cage-aim i{width:5px;height:5px;border-radius:50%;background:var(--cage-gold);box-shadow:0 0 0 1px #101d1a9c}
+#cage .cage-aim[data-good="1"] i{background:var(--cage-mint)}
+#cage .cage-release:has(+.cage-again[hidden]){bottom:var(--cage-bottom)!important}
+@media(max-width:800px),(max-height:515px){
+ #cage{--cage-top:max(10px,env(safe-area-inset-top));--cage-bottom:max(10px,env(safe-area-inset-bottom))}
+ #cage .cage-strip,#cage .cage-exit{left:max(10px,env(safe-area-inset-left))}
+ #cage .cage-strip{width:186px;padding:8px 10px}
+ #cage .cage-strip strong{font-size:15px}#cage .cage-strip b{font-size:22px}
+ #cage ol{margin:8px 0}#cage small{font-size:9px;letter-spacing:.7px;margin-bottom:3px}
+ #cage .cage-exit{top:calc(var(--cage-top) + 97px)}
+ #cage .cage-release{padding:9px 12px;width:min(212px,36vw);right:max(10px,env(safe-area-inset-right))}
+ .cage-copy{font-size:15px}#cage .cage-track{margin:8px 0}
+}
+@media(max-width:640px),(max-height:460px){
+ body.shooting #options{display:none}
+ #cage .cage-exit{top:var(--cage-top);left:auto;right:max(10px,env(safe-area-inset-right))}
+}
+@media(max-width:590px){
+ #cage .cage-release,#cage .cage-prompt,#cage .cage-again{left:auto;right:max(10px,env(safe-area-inset-right));transform:none}
+ #cage .cage-release{width:calc(100vw - 151px);min-width:155px}
+ #cage .cage-prompt b{display:none}
+ #cage .cage-release{font-size:11px}
+ #cage .cage-copy{font-size:14px}
+ #cage p{font-size:11px}
+}
+/* Keep the release cue outside the right-hand path during the gather.
+   Large screens can leave it in the lower corner. */
+@media(min-width:591px) and (max-width:1310px),(min-width:591px) and (max-aspect-ratio:3/2){
+ #cage .cage-release:has(+.cage-again[hidden]){
+   top:calc(var(--cage-top) + 60px);bottom:auto!important
+ }
+}
+body.shooting #minimap:not(.big){--map-base:18px}
+@media(max-width:680px),(pointer:coarse){
+ body.shooting #minimap:not(.big){
+   --map-base:10px;--map-w:clamp(84px,28vw,116px);aspect-ratio:1.34;
+   left:max(10px,env(safe-area-inset-left))
+ }
+ #cage .cage-release{width:min(234px,calc(72vw - 31px));min-width:0}
+}
+@media(pointer:coarse){
+ #cage kbd{display:none}
+}

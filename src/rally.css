@@ -1,0 +1,57 @@
+/* Wollman Rink. Keep both near sidelines and the map in view. */
+#rally{--lime:#e4fb80;--nine:#0b2221f5;--side:max(23px,env(safe-area-inset-left));
+ position:fixed;inset:0;pointer-events:none;z-index:5;color:#f6f6e9;font-size:13px;
+ font-variant-numeric:tabular-nums;line-height:1.25}
+#rally[hidden],#rally [hidden],body:is(.clear,.choosing,.viewing,.photo-mode,.city-open) #rally,
+body:has(dialog[open]) #rally,body.playing-nine :is(#dock,#hud header,#turn-card,#pad,#reticle,#dot,#crosshair,#journey-pin,#drive,#fly){display:none!important}
+#rally button{pointer-events:auto;font-size:inherit}
+#rally .join,#rally .stroke{position:absolute;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translateX(-50%);font-weight:560}
+#rally .join{display:flex;align-items:center;gap:13px;padding:10px 15px;background:var(--lime);color:#142522;white-space:nowrap}
+@media(min-width:646px){
+ body:not(.active) #rally .join{bottom:calc(117px + env(safe-area-inset-bottom))}
+ body.active #rally .join{bottom:calc(66px + env(safe-area-inset-bottom))}
+}
+#rally .join b{margin-right:8px;font-weight:720}
+#rally .join:hover{background:#fcffde}
+#rally kbd{font-size:11px;font-weight:650;padding:1px 5px;border-color:#7f967395}
+#rally .board{position:absolute;left:var(--side);top:max(22px,env(safe-area-inset-top));min-width:210px;
+ background:var(--nine);border-radius:5px;overflow:hidden;font-weight:550}
+#rally .tag,#rally .game,#rally .rule,#rally .read{display:flex;justify-content:space-between;align-items:center;gap:14px}
+#rally .tag{font-size:10.5px;color:#beddca;letter-spacing:1.3px;background:#235245;padding:8px 13px}
+#rally .tag span{font-weight:700;color:#f1ffde}
+#rally .game{gap:0;padding:10px 0;border-bottom:1px solid #cce6ce32}
+#rally .game div{display:flex;flex:1;align-items:center;justify-content:space-between;gap:14px;padding:0 14px}
+#rally .game div:first-child{color:var(--lime);border-right:1px solid #cce6ce32}
+#rally .game strong{font-size:25px;font-weight:620;line-height:1.12}
+#rally .rule{padding:0 0 0 13px;font-size:11.5px;color:#d3dfd8}
+#rally .leave{border-radius:0;background:transparent;padding:7px 13px;color:#f2f6e7}
+#rally .leave:hover{background:#405244}
+#rally .leave kbd{margin-left:4px}
+#rally .stroke{width:min(304px,90vw);padding:11px 15px 12px;text-align:left;color:#fffef6;background:var(--nine)}
+#rally .read b{font-size:16px;letter-spacing:-.3px;font-weight:620}
+#rally .read em{font-style:normal;color:#d4dfd7;font-size:12px;white-space:pre}
+#rally .stroke[data-tone=win] b{color:var(--lime)}
+#rally .stroke[data-tone=lose] b{color:#ffbd8b}
+#rally .clock{position:relative;display:block;height:6px;margin:11px 1px;background:#425f5b}
+#rally .clock span{position:absolute;left:51.5%;width:38%;top:0;bottom:0;background:#6ac394}
+#rally .clock span:after{content:'';display:block;margin-left:43%;height:100%;width:31%;background:var(--lime)}
+#rally .clock i{position:absolute;background:#fff;top:-4px;width:3px;height:14px;transform:translateX(-50%);outline:1px solid #1d322d7d}
+#rally .hint{display:block;font-size:11.5px;color:#e3e9df;margin-top:6px;white-space:pre-wrap;line-height:1.32}
+@media(max-width:880px),(max-height:540px){
+ #rally .board{left:max(12px,env(safe-area-inset-left));top:max(12px,env(safe-area-inset-top));min-width:166px}
+ #rally .game{padding:7px 0}#rally .game div{gap:9px;padding:0 10px}
+ #rally .game strong{font-size:20px}#rally .tag{font-size:9px;padding:6px 10px}
+ #rally .stroke{width:min(246px,65vw);padding:8px 12px;bottom:max(12px,env(safe-area-inset-bottom))}
+ #rally .read b{font-size:14px}#rally .clock{margin:9px 0}#rally .hint{font-size:10px}
+}
+@media(max-width:645px){
+ #rally .join,#rally .stroke{left:auto;right:12px;transform:none;max-width:calc(100vw - 158px)}
+ #rally .join{gap:6px;white-space:normal}#rally .join b{display:block}
+ #rally .read{gap:4px}#rally .read em{font-size:10.5px}
+ #rally .board{top:calc(63px + env(safe-area-inset-top))}
+}
+@media(pointer:coarse){#rally kbd{display:none}}
+@media(max-height:410px){
+ #rally .board{top:max(8px,env(safe-area-inset-top))}
+ #rally .tag,#rally .hint{display:none}
+}
