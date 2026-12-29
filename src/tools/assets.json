@@ -3255,6 +3255,11 @@
    "name": "city/oculta.js",
    "sha256": "7ffe0e7e19343cd755ae96141b0b56239ba533bbfd302ba6d1a886a8add36da9",
    "bytes": 5246
+  },
+  {
+   "name": "city/memoria.js",
+   "sha256": "fdf0d6a25a81ea8c15b3c577ab93440c571562d56ecd31a8df0c9407de198dc7",
+   "bytes": 7127
   }
  ],
  "optional": [

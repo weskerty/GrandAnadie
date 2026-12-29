@@ -757,6 +757,7 @@ async function start(){
  // captures. Reserve its cost before spending time on background scenery.
  k.travelFrame=0;k.drawCost=8
  function draw(realtime=false){
+   k.memoria?.()
    k.world?.marks.prepareView?.()
    renderScene.footLight?.(k.tourerDriver,k.playerCar)
    k.floorGuests?.render()
@@ -943,6 +944,7 @@ async function start(){
    }
  }
  if(!params.has('todo'))CityOculta(k,renderer,scene,cam)
+ if(!params.has('sinMemoria'))CityMemoria(k,renderer,scene,cam)
  const pub={draw,sun,k,done,errors,cam,renderer,scene,timings,...nav,tick,stats:{frames:0,fps:0}}
  booting=false
  if(!baking){
