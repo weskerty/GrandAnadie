@@ -5,10 +5,10 @@ import{MU1,GV,cuat}from'./Mundo.js';
 const{sin,cos,PI,abs,min,max,hypot,atan2,exp,tan,sign,sqrt}=Math;
 export const CL=(x,a,b)=>x<a?a:x>b?b:x,AN=a=>{a=(a+PI)%(2*PI);return a<0?a+PI:a-PI;};
 let RW=null,M=null;const V3={x:0,y:0,z:0},P3={x:0,y:0,z:0},v3=(x,y,z)=>{V3.x=x;V3.y=y;V3.z=z;return V3;},p3=(x,y,z)=>{P3.x=x;P3.y=y;P3.z=z;return P3;},NU={g:0,s:0,f:1};
-export function anda(M,p,m,dt){
+export function anda(M,p,m,dt){if(p.rg)return;
   const g=p.gi||.36,al=p.alt||1.75,w=M.agua(p.x,p.z);let n=hypot(m.x,m.z);const ve=(p.nad?(m.c?3.4:2.1):p.aga?1.7:m.l?2.3:m.c?(p.co||6.9):(p.ca||3.7))*min(1,n);if(n>1e-3){m.x/=n;m.z/=n;}
   if(p.ev>0){p.ev-=dt;const c=cos(1.15),s=sin(1.15)*p.el,x=m.x;m.x=x*c+m.z*s;m.z=m.z*c-x*s;}
-  const k=1-exp(-(p.aire?1.6:11)*dt);p.vx=(p.vx||0)+(m.x*ve-(p.vx||0))*k;p.vz=(p.vz||0)+(m.z*ve-(p.vz||0))*k;p.vel=hypot(p.vx,p.vz);p.vy=p.vy||0;p.ulp=0;
+  const k=1-exp(-(p.aire?1.6:11)*dt);p.vx=(p.vx||0)+(m.x*ve-(p.vx||0))*k;p.vz=(p.vz||0)+(m.z*ve-(p.vz||0))*k;if(p.emp){if(performance.now()>p.emp.t)p.emp=null;else{p.vx=p.emp.x;p.vz=p.emp.z;}}p.vel=hypot(p.vx,p.vz);p.vy=p.vy||0;p.ulp=0;
   const h=p.piso=M.piso(p.x,p.y,p.z,.65),ho=w-1.25;let dy=-.06;const ag=w>h+1.3&&p.y<=ho+.35;
   if(ag){if(!p.nad&&p.vy<-5)p.cha=1;p.nad=1;p.aire=0;p.vy=0;dy=(ho-p.y)*min(1,dt*6);if(m.j&&M.piso(p.x+sin(p.yaw)*.8,p.y+1.6,p.z+cos(p.yaw)*.8,.4)>p.y+.7){p.y+=1.7;p.vy=3;p.nad=0;p.aire=1;p.x+=sin(p.yaw)*.8;p.z+=cos(p.yaw)*.8;}}
   else{p.nad=0;if(m.j&&!p.aire){p.vy=p.sal||5.6;p.aire=1;}if(p.aire){p.vy-=15*dt;dy=p.vy*dt;}}

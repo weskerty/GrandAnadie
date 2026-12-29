@@ -8275,7 +8275,7 @@
    const background=k.quality==='low'?backgroundRows():null
    let meadowCount=0,plazaCount=0
    function offer(o){
-     if(road?.stats.active&&road.hidden(o))return
+     if((road?.stats.active||window.__FP?.size)&&road.hidden(o))return
      if(shoulders?.riding&&shoulders.rideContact(o))return
      const contact=shoulders?.active&&shoulders.sense(o)
      const b=o.shoulderHit,x=o.x+(b?.x||0),z=o.z+(b?.z||0)

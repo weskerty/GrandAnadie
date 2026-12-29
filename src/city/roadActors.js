@@ -985,6 +985,6 @@ window.CityRoadActors=function(k,data,seedPose){
    // a bicycle. Preserve the current wardrobe, hairstyle and blink state.
    data[i+35]=4+(row[287]%1)
  }
- return {active,stats,sounds,hit,hidden:o=>owners.has(o),update,write,foot,
+ return {active,stats,sounds,hit,hidden:o=>owners.has(o)||!!window.__FP?.has(o),update,write,foot,
     clear(){foot.reset();for(let i=active.length-1;i>=0;i--)drop(i);sounds.length=0;stats.active=0}}
 }
