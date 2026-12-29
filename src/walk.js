@@ -2158,7 +2158,7 @@ function controls(k){
    k.resumeBootHash=hash===k.bootHash?null:resume
  })
  fromHash()
- return {pon(Y,P){yaw=Y;pitch=P},sitio(X,Z,E){x=X;z=Z;if(E!=null)eye=E;cam.position.set(x,eye,z)},salta(){requestJump=true},pies:()=>eye+stride.height-1.655,ojo:()=>eye,motorYa(){motor??=reserve||CityMotor(k,inDistrict);reserve=null;return motor},releaseCursor,changeView,follow:()=>follow,getThird:()=>third&&!rink?.active&&!hoops?.active&&!rally?.active,onFoot,drive,leaveTour,prepareDrive,driveCode:()=>motor?.code(),motor:()=>motor,fly,toggleFlight,landing,sit,chairs,useTram,useTransit,sail,rideWheel,rideCode,useLift,drawLift,
+ return {pon(Y,P){yaw=Y;pitch=P},sitio(X,Z,E){x=X;z=Z;if(E!=null)eye=E;cam.position.set(x,eye,z)},salta(){requestJump=true},pies:()=>eye+stride.height-1.655,ojo:()=>eye,releaseCursor,changeView,follow:()=>follow,getThird:()=>third&&!rink?.active&&!hoops?.active&&!rally?.active,onFoot,drive,leaveTour,prepareDrive,driveCode:()=>motor?.code(),motor:()=>motor,fly,toggleFlight,landing,sit,chairs,useTram,useTransit,sail,rideWheel,rideCode,useLift,drawLift,
   bikeAfter,useBike,busAfter,useBus,lakeAfter,rideLake,boardCab,cabTick,aimScope,scopeCode,stairState:()=>stairWay?.state()??null,
   liftChoices:()=>chooser?.rows.map(s=>s.call.toFloor)??[],
   liftState:()=>lift?{site:lift.site.name,ride:lift.call,progress:lift.progress,opening:lift.opening,express:!!lift.express}:null,

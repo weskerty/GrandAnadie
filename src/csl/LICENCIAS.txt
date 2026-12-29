@@ -181,6 +181,9 @@ Cambios en la ciudad: profundidad y oclusion nuevas, logica de juego, policia, a
 - Three.js, version modificada (mod de Blendi con cambios nuestros), de autores de three.js
   https://threejs.org
   Licencia: MIT
+- Rapier, motor de fisicas, de Dimforge
+  https://github.com/dimforge/rapier
+  Licencia: Apache-2.0
 
 CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 

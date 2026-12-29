@@ -82,6 +82,7 @@ Gracias a todos. Cada obra es de su autor y mantiene su licencia. Los modelos se
 - [Sierra Water (lancha, timonel, olas y cielo)](<https://patch.gg/rehan/sierra-water>), de Rehan. codigo MIT, arte CC BY 4.0
 - [Hash without Sine](<https://www.shadertoy.com/view/4djSRW>), de David Hoskins. MIT
 - [Three.js, version modificada (mod de Blendi con cambios nuestros)](<https://threejs.org>), de autores de three.js. MIT
+- [Rapier, motor de fisicas](<https://github.com/dimforge/rapier>), de Dimforge. Apache-2.0
 
 ### Fuentes de la ciudad de Blendi
 - [16 skin images from the MakeHuman system asset pack](<https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html>), de MakeHuman community. CC0-1.0

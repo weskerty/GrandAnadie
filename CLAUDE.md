@@ -2,7 +2,7 @@
 Repo PUBLICO: nada de rutas, IP, usuarios ni claves. Textos del codigo sin tildes, sin comentarios nuevos.
 
 - `src/` = fuente unica. `web/` se genera (`armar.sh`), no editar. `armar.sh subir` pisa la rama `gh-pages` con un solo commit: asi el historial no crece.
-- `src/csl/`: `Entra.js` (abre la ciudad y despues lo nuestro), `Ley.js` (menus, HUD, controles, tiendas), `IA.js`, `Armas.js`, `Fisica.js`, `Vuelo.js`, `Vista.js`, `Pack.js` (lee `.bin`), `Paso.js`, `Mapa.js`, `Sitios.js`, `Red1.js`, `Datos.js`, `Sonido.js`. Un `.bin` por modelo (`autos-super.bin`); `flota` y `vecinos` van enteros. Paquete nuevo = `node src/tools/partir.cjs ruta/autos.bin`, que corta sin recodificar y rehace `modelos.json`. `Vista.js` los pide al acercarse (`pide`) y los suelta a los 30 s sin uso (`barre`).
+- `src/csl/`: `Entra.js` (abre la ciudad y despues lo nuestro), `Ley.js` (menus, HUD, controles, tiendas), `IA.js`, `Armas.js`, `Mundo.js` (mundo de Rapier), `Fisica.js` (fuerzas), `Vuelo.js`, `Vista.js`, `Pack.js` (lee `.bin`), `Paso.js`, `Mapa.js`, `Sitios.js`, `Red1.js`, `Datos.js`, `Sonido.js`. Un `.bin` por modelo (`autos-super.bin`); `flota` y `vecinos` van enteros. Paquete nuevo = `node src/tools/partir.cjs ruta/autos.bin`, que corta sin recodificar y rehace `modelos.json`. `Vista.js` los pide al acercarse (`pide`) y los suelta a los 30 s sin uso (`barre`).
 - `src/csl/sw.js` sale a la raiz de `web/`. `armar.sh` compacta el JS con terser (sin renombrar, ascii: V8 gasta la mitad) y escribe `lista.js` (ruta -> hash). `.js` va a Cache API tal cual llega (con `new Response` Chromium no guarda lo compilado); lo demas a OPFS con el hash de nombre. Version nueva: se baja solo lo cambiado y entra en la siguiente apertura.
 - `city.places` se compacta en `Mapa.js` (`PO`); `.p` sigue andando pero se arma en cada lectura.
 - `districts/` va todo al inicio: solo 30 de 336 archivos (7 %) se separan por zona sin romper la ciudad.
@@ -11,7 +11,10 @@ Repo PUBLICO: nada de rutas, IP, usuarios ni claves. Textos del codigo sin tilde
 - NO recortar modelos. Optimizar codigo, memoria y dibujo.
 - `city/depth.js` (profundidad invertida), `city/oculta.js` (oclusion) y `warm=near` son nuestros. `three.js` es r160 modificada: no reemplazar.
 - Adelante del original = `(sin yaw,-cos yaw)`; `yaw` nuestro = `PI-yaw`. Pies = ojo - 1,655. Mar -.42. `k.world.nearReady(r)` = zona cargada. Tope de autos 36 m/s.
-- Caminar y autos usan el motor original; lanchas, aviones, helicoptero, robot y nadar, el nuestro. Transito y peatones originales son de cada equipo.
+- Fisica: Rapier 0.21 SIMD en `src/csl/rapier/` (Apache-2.0, `rapier.wasm` va aparte y a Cache API). `Mundo.js` arma solo lo cercano: suelo en baldosas de 16 m, edificios por celda de 40 m, mobiliario y transito a ~45 m, vehiculos con cuerpo a 110 m (`rad`); lejos siguen en riel (`riel`) y lo quieto duerme. El origen se corre solo cada 1500 m.
+- `mueve` solo anota el mando (`v.ct`); `RW.sim(dt)` mueve todo despues de `IA.paso`. Escribir `v.x`, `v.vx` o `v.yaw` desde afuera empuja el cuerpo. Fuerzas: `rueda` (adherencia propia sobre las ruedas de Rapier), `barco`, `heli`, `avion` (los modelos de siempre dan velocidad y giro). Medidas de ruedas en `RU` (`Datos.js`), masa y cajas en `ficha`. Gravedad `GV` 12.5.
+- Choques: `eventos` llena `v.im` (m/s perdidos) y llama a `J.chocan`; auto de la ciudad golpeado a mas de 2,6 m/s pasa a ser nuestro (`J.toma`). Volcado: acelerar o doblar lo endereza (`v.en`).
+- Siguen en el motor original: caminar por la ciudad (interiores, escaleras, ascensores), transito, ciclistas y peatones de Blendi (en Rapier son cajas que se mueven solas). `k.playerCar` es un doble (`CP`) para que la ciudad vea nuestro auto. Balas contra edificios y gente: calculo propio.
 - Red: sala `ciudad3`, cada jugador simula lo que crea, lo que llega se valida en `Red1.js`.
 - Licencias (dueno, 29/12/2026): se respeta la de Blendi (MIT) y la de cada autor; lo nuestro es MIT. NO usar la licencia de cheagana.com aca. Un `.js` traido de alla = cambiarle la primera linea.
 - Creditos: fuente unica `src/csl/cred.json` (nombre, autor, enlace, licencia). Modelo, sonido o codigo nuevo = sumarlo ahi; `armar.sh` corre `menciones.py`, que rehace la lista del `README.md` y de `LICENCIAS.txt`. No escribir la version de three.js. Commit despues de armar.
@@ -26,4 +29,4 @@ Repo PUBLICO: nada de rutas, IP, usuarios ni claves. Textos del codigo sin tilde
 - Moto: inclinacion maxima .6 rad (`rueda`). ✈️ de la base: siempre en el borde del minimapa; el mapa grande abre con zoom para incluirla.
 - Prioridad (dueno): Chromium. iPhone se ignora.
 - Probado 29/12/2026 en Chrome: `sw.js`, modelos por cercania (todos), JS compacto, `PO`.
-- SIN probar: celular real, voz, sonido escuchado, mando, 3 a 8 jugadores. iPhone 12: no abre (dueno), sospecha memoria.
+- SIN probar: Rapier en navegador (solo simulado en Node, 29/12/2026: 0,3 ms a pie, ~1 ms en persecucion, ~2,5 ms con 40 autos amontonados), celular real, voz, sonido escuchado, mando, 3 a 8 jugadores. iPhone 12: no abre (dueno), sospecha memoria.

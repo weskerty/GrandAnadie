@@ -1,9 +1,9 @@
 /*! GrandAnadie - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 importScripts('lista.js');
-const L=self.LS,N='GrandAnadie',B=new URL('./',location).href,TY={html:'text/html; charset=utf-8',css:'text/css; charset=utf-8',json:'application/json',png:'image/png',jpg:'image/jpeg',webp:'image/webp',ogg:'audio/ogg'};
+const L=self.LS,N='GrandAnadie',B=new URL('./',location).href,TY={html:'text/html; charset=utf-8',css:'text/css; charset=utf-8',json:'application/json',png:'image/png',jpg:'image/jpeg',webp:'image/webp',ogg:'audio/ogg',wasm:'application/wasm'};
 const OP=()=>navigator.storage.getDirectory().then(d=>d.getDirectoryHandle(N,{create:true})),HA=async b=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',b),0,16)].map(x=>x.toString(16).padStart(2,'0')).join('');
 const sirve=async(e,u,p)=>{
-  const h=L[p],js=p.endsWith('.js');let c,d;
+  const h=L[p],js=/\.(js|wasm)$/.test(p);let c,d;
   try{if(js){c=await caches.open(N);const r=await c.match(u);if(r)return r;}
   else{d=await OP();const f=await(await d.getFileHandle(h)).getFile();if(f.size)return new Response(f,{headers:{'Content-Type':TY[p.split('.').pop()]||'application/octet-stream'}});}}catch(x){}
   const r=await fetch(u,{cache:'no-cache'});

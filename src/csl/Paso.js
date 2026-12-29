@@ -12,18 +12,18 @@ export function pierna(R,i,j,y,z,pi,gi,s,ab=0){
   const A=j[i][1]-j[i+1][1],B=j[i+1][1]-j[i+2][1],D=min((A+B)*.998,max(.12,hypot(y,z))),a=atan2(-z,y)-acos(min(1,max(-1,(A*A+D*D-B*B)/(2*A*D)))),k=PI-acos(min(1,max(-1,(A*A+B*B-D*D)/(2*A*B))));
   R[i][0]=a;R[i][1]=gi;R[i][2]=ab*s;R[i+1][0]=k;R[i+1][1]=0;R[i+1][2]=0;R[i+2][0]=min(1.1,max(-.8,pi-a-k));R[i+2][1]=0;R[i+2][2]=0;
 }
-const PU=[10,13,4,7,0,5,8,6,9,11,14,12,15],PA=[[0,1],[2,3],[0,2],[1,3],[0,3],[1,2],[2,4],[3,4],[0,4,.96],[1,4,.96],[2,5],[5,7],[3,6],[6,8],[0,9],[9,11],[1,10],[10,12],[7,2,.5],[8,3,.5],[11,0,.45],[12,1,.45],[9,10,.7],[11,12,.4],[5,0,.5],[6,1,.5],[9,2,.6],[10,3,.6]];
+const PU=[10,13,4,7,0,5,8,6,9,11,14,12,15],HU=[[2,5,.05,2.4],[5,7,.045,2],[3,6,.05,2.4],[6,8,.045,2],[0,9,.075,8],[9,11,.055,4.5],[1,10,.075,8],[10,12,.055,4.5]],VI=[],TO=[0,0,0];
 export class Trapo{
-  constructor(it,U,g,vx,vy,vz,T){this.T=T;this.it=it;const j=it.j,a=new T.Vector3();this.b=PU.map((i,n)=>n===4?[0,j[3][1]+(it.d[1]-j[3][1])*.62,j[3][2]]:j[i]);this.p=this.b.map((q,n)=>{a.set(...q).applyMatrix4(U[n===4?3:PU[n]]).applyMatrix4(g);return{x:a.x,y:a.y,z:a.z,a:a.x,b:a.y,c:a.z};});
-    this.l=PA.map(([x,y])=>hypot(this.b[x][0]-this.b[y][0],this.b[x][1]-this.b[y][1],this.b[x][2]-this.b[y][2]));this.p.forEach((q,n)=>{const k=(n<5?1:.75)/60,e=q.y-g.elements[13];q.a-=(vx*(.55+e*.4)+(Math.random()-.5)*.8)*k;q.b-=vy*k;q.c-=(vz*(.55+e*.4)+(Math.random()-.5)*.8)*k;});this.t=0;this.q=0;this.e=0;this.M=Array.from({length:4},()=>new T.Matrix4());this.v=Array.from({length:8},()=>new T.Vector3());this.k=new T.Quaternion();}
-  paso(dt,piso){
-    if(this.q>.7)return 0;this.e=min(.07,this.e+dt);while(this.e>1/60){this.e-=1/60;this.t+=1/60;let mv=0;
-      for(const q of this.p){const x=q.x-q.a,y=q.y-q.b,z=q.z-q.c;q.a=q.x;q.b=q.y;q.c=q.z;q.x+=x*.992;q.y+=y*.992-.00272;q.z+=z*.992;mv+=hypot(x,y,z);}
-      for(let r=0;r<5;r++){for(let i=0;i<PA.length;i++){const[a,b,m]=PA[i],A=this.p[a],B=this.p[b],x=B.x-A.x,y=B.y-A.y,z=B.z-A.z,d=hypot(x,y,z)||.01,L=this.l[i]*(m||1);if(m&&d>L)continue;const k=(d-L)/d*.5;A.x+=x*k;A.y+=y*k;A.z+=z*k;B.x-=x*k;B.y-=y*k;B.z-=z*k;}
-        for(let i=0;i<13;i++){const q=this.p[i],h=piso(q.x,q.y+.5,q.z)+(i<4?.12:i===4?.1:.055);if(q.y<h){if(q.y<h-.7)q.x=q.a,q.z=q.c;q.y=h;q.a+=(q.x-q.a)*.35;q.c+=(q.z-q.c)*.35;if(q.b<h)q.b=h;}}}
-      this.q=mv/13<.0022||this.t>9?this.q+1/60:0;}
-    return 1;
-  }
+  constructor(it,U,g,vx,vy,vz,T,W){this.T=T;this.it=it;this.W=W;const j=it.j,a=new T.Vector3(),q=this.k=new T.Quaternion(),Y=new T.Vector3(0,1,0);this.b=PU.map((i,n)=>n===4?[0,j[3][1]+(it.d[1]-j[3][1])*.62,j[3][2]]:j[i]);const p=this.p=this.b.map((b,n)=>{a.set(...b).applyMatrix4(U[n===4?3:PU[n]]).applyMatrix4(g);return{x:a.x,y:a.y,z:a.z};});
+    this.t=0;this.q=0;this.M=Array.from({length:4},()=>new T.Matrix4());this.v=Array.from({length:8},()=>new T.Vector3());
+    const m=this.base(new T.Matrix4(),p[0],p[1],p[2],p[3],[0,0,0]),c=new T.Vector3(),R=()=>(Math.random()-.5)*1.6,y0=g.elements[13],V=y=>[vx*(.55+(y-y0)*.4)+R(),vy,vz*(.55+(y-y0)*.4)+R()],lo=(n,o,k)=>[a.set(p[n].x-o.x,p[n].y-o.y,p[n].z-o.z).applyQuaternion(k.clone().invert()).x,a.y,a.z];
+    for(const i of[0,1,2,3])c.add(a.copy(p[i]));c.multiplyScalar(.25);q.setFromRotationMatrix(m);const L=hypot((p[2].x+p[3].x-p[0].x-p[1].x)/2,(p[2].y+p[3].y-p[0].y-p[1].y)/2,(p[2].z+p[3].z-p[0].z-p[1].z)/2),H=[W.hueso(c.x,c.y,c.z,q,[.13,L/2+.06,.095],34,V(c.y))],Z=this.Z=[];
+    for(const i of[0,1,2,3])Z[i]=[H[0],lo(i,c,q)];Z[4]=[H[0],lo(4,c,q)];W.bola(H[0],Z[4][1],.11,5);
+    HU.forEach(([i,j,r,ma],e)=>{const A=p[i],B=p[j],d=new T.Vector3(B.x-A.x,B.y-A.y,B.z-A.z),L=d.length()||.1,k=new T.Quaternion().setFromUnitVectors(Y,d.divideScalar(L)),b=W.hueso((A.x+B.x)/2,(A.y+B.y)/2,(A.z+B.z)/2,k,[Math.max(.02,L/2-r),r],ma,V((A.y+B.y)/2)),f=e%2?H[e]:H[0];H.push(b);Z[j]=[b,[0,L/2,0]];W.une(f,b,e%2?[0,Math.hypot(p[HU[e-1][0]].x-A.x,p[HU[e-1][0]].y-A.y,p[HU[e-1][0]].z-A.z)/2,0]:Z[i][1],[0,-L/2,0]);});
+    this.H=H;W.TS.add(this);VI.push(this);if(VI.length>8)VI[0].fin();}
+  suelo(f){f(this.p[0].x,this.p[0].z,1.6);}
+  fin(){if(!this.H)return;this.H.forEach(b=>this.W.quitaH(b));this.H=null;this.W.TS.delete(this);const i=VI.indexOf(this);if(i>=0)VI.splice(i,1);}
+  paso(dt){if(!this.H)return 0;this.t+=dt;this.Z.forEach(([b,l],i)=>{const o=this.W.punto(b,l,TO),p=this.p[i];p.x=o[0];p.y=o[1];p.z=o[2];});if(this.H[0].isSleeping()||this.t>9)this.fin();return 1;}
   base(m,a,b,c,d,j){const[x,y,z,w]=this.v;y.set((c.x+d.x-a.x-b.x)/2,(c.y+d.y-a.y-b.y)/2,(c.z+d.z-a.z-b.z)/2).normalize();x.set(a.x-b.x+c.x-d.x,a.y-b.y+c.y-d.y,a.z-b.z+c.z-d.z);z.crossVectors(x,y).normalize();x.crossVectors(y,z);m.makeBasis(x,y,z);w.set(...j).applyMatrix4(m);return m;}
   pon(U,g){
     const p=this.p,b=this.b,v=this.v,o=v[4],m=this.M[0],G=g.position,fija=(D,bi,P)=>{o.set(bi[0],bi[1],bi[2]).applyMatrix4(D);const e=D.elements;e[12]=P.x-G.x-o.x;e[13]=P.y-G.y-o.y;e[14]=P.z-G.z-o.z;};

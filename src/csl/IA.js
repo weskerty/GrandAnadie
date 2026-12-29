@@ -75,7 +75,7 @@ export function IA1(J){
     const co=v.oc[1];if(co&&e>1&&v.ve&&d<55){co.ap=1;mira(co,y,dt,12);tira(co,y,dt,.14);co.ap=1;}
   };
   I.paso=dt=>{for(const p of[...P.values()]){if(!p.mio||!p.ia||p.sen)continue;p.gol=max(0,(p.gol||0)-dt*2);p.cb=max(0,(p.cb||0)-dt*2.4);p.rec=max(0,(p.rec||0)-dt*7);if(p.muerto){if(p.aire||p.y>(p.piso??p.y)+.2){p.vy=(p.vy||0)-12*dt;p.x+=(p.vx||0)*dt;p.z+=(p.vz||0)*dt;p.y+=p.vy*dt;const h=M.piso(p.x,p.y,p.z,.5);p.piso=h;if(p.y<h){p.y=h;p.aire=0;p.vx=p.vz=0;}}continue;}p.po?poli(p,dt):pie(p,dt);if(p.nad&&(p.aho=(p.aho||0)+dt)>40)J.dano(p,99,null);}
-    for(const v of[...V.values()]){if(!v.mio)continue;const c=v.oc[0];if(c&&!c.ia)continue;if(v.ia&&c&&!v.roto)maneja(v,dt);else if(v.pol===1&&c&&!v.roto)patrulla(v,dt);else{const k=VT[v.t].k,mq=hypot(v.vx||0,v.vz||0)+abs(v.vy||0);if(k==='b'){if(v.dc<200)mueve(M,v,{g:0,s:0},dt);}else if(mq>.05||v.aire||v.o||k==='h'&&(v.mo>.05||v.y>(v.piso??1e9)+.1)||!v.fi0){v.fi0=1;mueve(M,v,{g:0,s:0,f:mq<3},dt);if(mq<.3&&!v.aire&&k!=='h')v.vx=v.vz=v.vy=0;}}
+    for(const v of[...V.values()]){if(!v.mio)continue;const c=v.oc[0];if(c&&!c.ia)continue;if(v.ia&&c&&!v.roto)maneja(v,dt);else if(v.pol===1&&c&&!v.roto)patrulla(v,dt);else if(/[rd]/.test(VT[v.t].k)&&(!v.fi0||v.vel>.05)){v.fi0=1;mueve(M,v,{g:0,s:0},dt);}
     }};
   return I;
 }
