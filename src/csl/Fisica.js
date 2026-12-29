@@ -18,7 +18,7 @@ export function anda(M,p,m,dt){if(p.rg)return;
   if(p.aire){if(R.g&&p.vy<=0){if(p.vy<-12.5)p.ulp=(-p.vy-11.5)*8;p.vy=0;p.aire=0;}else if(p.vy>0&&R.y<dy*.5)p.vy=0;}else if(!R.g&&!es&&M.piso(p.x,c.y,p.z,.4)<c.y-.5){p.aire=1;p.vy=0;}
   const q=p.aire?-1e9:M.piso(p.x,c.y,p.z,.4),y=abs(q-c.y)<.27?q:c.y;p.y+=p.aire||abs(y-p.y)>.8?y-p.y:(y-p.y)*min(1,dt*18);c.yv=p.y;
 }
-const AG={super:1.5,deportivo:1.35,electrico:1.25,bus:.9,escolar:.9,camion:.85,mudanza:.85,correo:.9},GR=9.8,UY={x:0,y:1,z:0},ft=a=>sin(1.45*Math.atan(9*a));
+const AG={super:1.75,deportivo:1.6,electrico:1.5,bus:1,escolar:1,camion:.95,mudanza:.95,correo:1,van:1.15,suv:1.25},GR=9.8,UY={x:0,y:1,z:0},ft=a=>sin(1.45*Math.atan(9*a));
 const rueda=(o,m,h)=>{
   const{v,T,F,vc,rb,f,u:U,a:w3}=o,mo=T.k==='m',s=mo?[cos(v.yaw),0,-sin(v.yaw)]:o.s,ta=T.k==='t',R=F.R,nr=R.length,ma=F.ma,yo=RW.J.yo?.ve===v&&v.oc[0]===RW.J.yo,g=v.roto?0:CL(m.g||0,-1,1);
   vc.updateVehicle(h,undefined,0xffff0001);let N=0;const S=v.su||(v.su=R.map(()=>0));for(let i=0;i<nr;i++){const c=vc.wheelIsInContact(i);o.n[i]=c?max(0,vc.wheelSuspensionForce(i)):0;N+=o.n[i];S[i]=F.L-(c?vc.wheelSuspensionLength(i):F.L+F.ha);}
@@ -29,7 +29,7 @@ const rueda=(o,m,h)=>{
   if(v.en>0){v.en-=h;const q=RW.hacia(o,cuat(v.yaw,0,0),h,min(1,h*7));rb.setAngvel(v3(CL(q[0],-4,4),CL(q[1],-4,4),CL(q[2],-4,4)),true);if(v.en>1.25&&v.vy<2.4||U[1]<.3&&v.vy<1)rb.setLinvel(v3(v.vx+f[0]*m.g*h*9,U[1]<.3&&v.en<=1.25?1:2.4,v.vz+f[2]*m.g*h*9),true);if(U[1]>.97&&v.en<1.2)v.en=0;}
   else if(v.vu>.7&&!v.roto&&v.oc[0]&&(yo?m.g||m.s||m.f:v.vu>2.5)){v.en=1.6;v.vu=0;}
   if(N){
-    const vm=(yo&&T.k==='c'?min(36,T.v*.72):T.v)*(v.tie&&!ta?.72:1)*(v.hp<T.hp*.25?.7:1),A=yo&&T.k==='c'?min(T.ac*.82,6.2+T.ac*.22):T.ac,mu=(mo?1.35:AG[v.t]||1.12)*(v.tie&&!ta?.66:1)*(1-.28*(M.u?.uMo.value||0))*GR,fr=g<0&&u>.6||g>0&&u<-.5,q=(x)=>sg*min(au/h,x);
+    const vm=(yo&&T.k==='c'?min(36,T.v*.72):T.v)*(v.tie&&!ta?.72:1)*(v.hp<T.hp*.25?.7:1),A=yo&&T.k==='c'?min(T.ac*.82,6.2+T.ac*.22):T.ac,mu=(mo?1.35:AG[v.t]||1.35)*(v.tie&&!ta?.66:1)*(1-.28*(M.u?.uMo.value||0))*GR,fr=g<0&&u>.6||g>0&&u<-.5,q=(x)=>sg*min(au/h,x);
     if(v.roto)ax=-q(mu*.6);else if(fr)ax=-q(mu*.95*abs(g));else if(g>0)ax=min(mu*.8,A*(1+.35*max(0,1-u/14))*max(0,1-(u/vm)**2))*g;else if(g<0)ax=T.ac*.7*max(0,1-(u/9)**2)*g;else ax=-q(au<.7?mu*.7:1.1+au*.045);
     if(u>vm)ax-=(u-vm)*1.2;if(m.f)ax-=q(mu*.42);if(m.q)ax-=q(mu*1.1);
     const zf=R[0][2],zr=R[nr-1][2],ba=zf-zr,am=.62/(1+au*au/(mo?260:420));let di=ta?0:am*v.s;
