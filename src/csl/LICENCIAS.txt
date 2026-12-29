@@ -157,9 +157,9 @@ Cambios en la ciudad: profundidad y oclusion nuevas, logica de juego, policia, a
 - Tyrant King - Tyrannosaurus, de Marcel Schanz
   https://sketchfab.com/3d-models/tyrant-king-tyrannosaurus-6465a297fa784598adc49f6e0042d449
   Licencia: CC BY 4.0
-- 100STYLE (movimiento de caminar y correr), de Ian Mason
-  https://www.ianxmason.com/100style/
-  Licencia: CC BY 4.0
+- Mesh2Motion: movimientos de personas, de Scott Petrovic y colaboradores de Mesh2Motion
+  https://github.com/Mesh2Motion/mesh2motion-app
+  Licencia: CC0 1.0
 - MakeHuman (cuerpos de los peatones de Manhattan), de MakeHuman Community
   http://www.makehumancommunity.org/
   Licencia: CC0

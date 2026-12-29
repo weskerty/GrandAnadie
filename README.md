@@ -74,7 +74,7 @@ Gracias a todos. Cada obra es de su autor y mantiene su licencia. Los modelos se
 - [Малый лебедь \| Small swan](<https://sketchfab.com/3d-models/small-swan-b856c4f123694de3814645223fa3147a>), de darwinmuseum.ru. CC BY 4.0
 - [Rainbow Trout - Redband](<https://sketchfab.com/3d-models/rainbow-trout-redband-442ab10476d0486e8eb689941bc4ad6e>), de eb78. CC BY 4.0
 - [Tyrant King - Tyrannosaurus](<https://sketchfab.com/3d-models/tyrant-king-tyrannosaurus-6465a297fa784598adc49f6e0042d449>), de Marcel Schanz. CC BY 4.0
-- [100STYLE (movimiento de caminar y correr)](<https://www.ianxmason.com/100style/>), de Ian Mason. CC BY 4.0
+- [Mesh2Motion: movimientos de personas](<https://github.com/Mesh2Motion/mesh2motion-app>), de Scott Petrovic y colaboradores de Mesh2Motion. CC0 1.0
 - [MakeHuman (cuerpos de los peatones de Manhattan)](<http://www.makehumancommunity.org/>), de MakeHuman Community. CC0
 - [Calles y datos de Nueva York](<https://opendata.cityofnewyork.us/>), de NYC Open Data y agencias publicas. datos abiertos
 - [Datos del mapa](<https://www.openstreetmap.org/copyright>), de colaboradores de OpenStreetMap. ODbL
