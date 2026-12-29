@@ -1,3 +1,4 @@
+/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 const{hypot,abs,atan2,PI}=Math;
 const TB=[
   ['hogar','o','🏠','Tu casa',-376,-3828],['hogar2','o','🏠','Tu casa',30,-60],

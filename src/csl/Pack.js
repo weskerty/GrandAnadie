@@ -1,3 +1,4 @@
+/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 const T=window.THREE;
 export const NH=17,PADRE=[-1,0,1,2,2,4,5,2,7,8,0,10,11,0,13,14,0],uK={value:0};
 export function material(tx,o={}){

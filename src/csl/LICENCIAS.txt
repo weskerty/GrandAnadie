@@ -1,10 +1,12 @@
-Ciudad Sin Ley - cheagana.com
+Ciudad Sin Ley
 
-Hecho sobre Manhattan, de Blendi (MIT). Cambios en la ciudad: profundidad y oclusion nuevas, logica de juego, policia, armas, vehiculos y red propias. Cambios en los modelos: menos poligonos, texturas mas chicas, formato propio, huesos y movimientos agregados, partes sacadas o combinadas entre si.
+Hecho sobre Manhattan, de Blendi. La licencia MIT cubre el codigo y el arte propios de Blendi; los mapas, fotos, movimientos y librerias de otros mantienen su propia licencia.
+Codigo nuestro: MIT, Copyright (c) 2026 Weskerty - LaWiskaPY.
+Cambios en la ciudad: profundidad y oclusion nuevas, logica de juego, policia, armas, vehiculos y red propias. Cambios en los modelos: menos poligonos, texturas mas chicas, formato propio, huesos y movimientos agregados, partes sacadas o combinadas entre si.
 
 - Manhattan: la ciudad, su motor grafico, transito, peatones, clima y luces, de Blendi
   https://patch.gg/games/blendi/manhattan
-  Licencia: MIT
+  Licencia: MIT lo propio de Blendi; mapas, fotos y movimientos con la licencia de cada autor
 - Ford F150 Raptor Police [ 2026 UPDATE ], de Vehsource | VHS Mods
   https://sketchfab.com/3d-models/ford-f150-raptor-police-2026-update-840ede58ed40499a9cf332e25129f0b2
   Licencia: CC BY 4.0
@@ -176,7 +178,7 @@ Hecho sobre Manhattan, de Blendi (MIT). Cambios en la ciudad: profundidad y oclu
 - Hash without Sine, de David Hoskins
   https://www.shadertoy.com/view/4djSRW
   Licencia: MIT
-- Three.js r180, de autores de three.js
+- Three.js, version modificada (mod de Blendi con cambios nuestros), de autores de three.js
   https://threejs.org
   Licencia: MIT
 

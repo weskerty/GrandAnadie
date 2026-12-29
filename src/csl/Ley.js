@@ -1,3 +1,4 @@
+/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 import{VI1}from'./Vista.js';
 import{MP1}from'./Mapa.js';
 import{SI1}from'./Sitios.js';

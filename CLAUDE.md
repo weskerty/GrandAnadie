@@ -10,4 +10,6 @@ Repo PUBLICO: nada de rutas, IP, usuarios ni claves. Textos del codigo sin tilde
 - Adelante del original = `(sin yaw,-cos yaw)`; `yaw` nuestro = `PI-yaw`. Pies = ojo - 1,655. Mar -.42. `k.world.nearReady(r)` = zona cargada. Tope de autos 36 m/s.
 - Caminar y autos usan el motor original; lanchas, aviones, helicoptero, robot y nadar, el nuestro. Transito y peatones originales son de cada equipo.
 - Red: sala `ciudad3`, cada jugador simula lo que crea, lo que llega se valida en `Red1.js`.
-- Creditos: `csl/cred.json`, `csl/LICENCIAS.txt`, `credits.html`. Modelo nuevo = sumarlo.
+- Licencias (dueno, 29/12/2026): se respeta la de Blendi (MIT) y la de cada autor; lo nuestro es MIT. NO usar la licencia de cheagana.com aca. Un `.js` traido de alla = cambiarle la primera linea.
+- Creditos: fuente unica `src/csl/cred.json` (nombre, autor, enlace, licencia). Modelo, sonido o codigo nuevo = sumarlo ahi; `armar.sh` corre `menciones.py`, que rehace la lista del `README.md` y de `LICENCIAS.txt`. No escribir la version de three.js. Commit despues de armar.
+- `NOTICES.md`, `ASSET_NOTICES.json`, `MISSING_ASSETS.md`, `docs/` y las licencias viajan con la web. `credits.html` no se toca.

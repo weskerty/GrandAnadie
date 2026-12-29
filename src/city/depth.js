@@ -1,4 +1,4 @@
-/*! Che Agana */
+/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 window.__RZG=''
 window.CityDepth=(T,R)=>{
  const g=R.getContext(),x=g.getExtension('EXT_clip_control')

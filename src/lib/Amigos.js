@@ -1,4 +1,4 @@
-/*! Che Agana - (c) 2026 Weskerty - LaWiskaPY - Licencia FSS: https://cheagana.com/LICENCE.md */
+/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 import{SL_N1,SL_R1,SL_PV,SL_MS,SL_U1,SL_Q1}from'./Salas.js';
 const LJ=k=>{try{const v=JSON.parse(localStorage.getItem(k));return v&&typeof v==='object'?v:{};}catch(e){return{};}},LG=k=>{try{return localStorage.getItem(k)||'';}catch(e){return'';}},LP=(k,v)=>{try{localStorage.setItem(k,v);}catch(e){}};
 const IH=/^[0-9a-f]{64}$/,UH=k=>Uint8Array.from(k.match(/../g),x=>parseInt(x,16));

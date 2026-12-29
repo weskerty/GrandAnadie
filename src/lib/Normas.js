@@ -1,4 +1,4 @@
-/*! Che Agana - (c) 2026 Weskerty - LaWiskaPY - Licencia FSS: https://cheagana.com/LICENCE.md */
+/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 import{SL_BL,SL_BA}from'./Salas.js';
 import{AM_T,AM_G}from'./Amigos.js';
 export const NR_P=/CheAganaPlay\//.test(navigator.userAgent);

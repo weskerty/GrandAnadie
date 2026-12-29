@@ -1,4 +1,4 @@
-/*! Che Agana */
+/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 window.CityOculta=(k,R,scene,cam)=>{
  const T=k.T,g=R.getContext(),st=R.state,Q=[],esp=[],I=new WeakMap(),v0=new T.Vector3(),fin=new T.Mesh(new T.BufferGeometry(),new T.MeshBasicMaterial({transparent:true,depthWrite:false}))
  const S=window.__OC={on:true,dib:0,sal:0,caj:0,ocu:0}

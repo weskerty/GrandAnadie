@@ -1,3 +1,4 @@
+/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 const{min,max,exp,random:RN}=Math;
 export function SN1(){
   let A=null,G,ru,L={},md=false;const TU={};try{md=localStorage.getItem('LN_S')==='0';}catch(e){}

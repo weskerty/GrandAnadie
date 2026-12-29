@@ -1,4 +1,4 @@
-/*! Che Agana - (c) 2026 Weskerty - LaWiskaPY - Licencia FSS: https://cheagana.com/LICENCE.md */
+/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 const{max,min,sin,cos,hypot,abs}=Math,VZ_B=new Uint8Array(512);
 export function VZ1(o){
   const C=new Map(),MU=new Set(),LJ=o.lejos||120,CE=o.cerca||25,ms=new MediaStream();

@@ -15,6 +15,339 @@ Basado en Manhattan, de Blendi: https://patch.gg/games/blendi/manhattan
 Probar sin armar: `node src/server.cjs 8878`
 
 ## Licencias
-- Ciudad: MIT, `src/LICENSE`. Avisos y fuentes en `src/NOTICES.md`, `src/ASSET_NOTICES.json` y `src/credits.html`.
-- `src/csl/` y `src/lib/`: `LICENCE.md`, menos `Paso.js` (MIT) y `Noble/` (su `LICENSE`).
-- Modelos: cada uno de su autor, CC BY 4.0. Lista completa en `src/csl/LICENCIAS.txt`.
+- Ciudad de Blendi: MIT lo propio (`src/LICENSE`). Mapas, fotos, movimientos y librerias de otros mantienen su licencia: `src/NOTICES.md`, `src/ASSET_NOTICES.json` y `src/credits.html`.
+- Lo construido encima (`src/csl/`, `src/lib/`): MIT (`LICENSE`), menos `Noble/` (su propia `LICENSE`).
+- Modelos: la licencia de cada autor, `src/csl/LICENCIAS.txt`.
+
+## Menciones
+Gracias a todos. Cada obra es de su autor y mantiene su licencia. Los modelos se usan adaptados: simplificados, con huesos y movimientos agregados o combinados entre si.
+
+### Juego, modelos y librerias
+- [Manhattan: la ciudad, su motor grafico, transito, peatones, clima y luces](<https://patch.gg/games/blendi/manhattan>), de Blendi. MIT lo propio de Blendi; mapas, fotos y movimientos con la licencia de cada autor
+- [Ford F150 Raptor Police \[ 2026 UPDATE \]](<https://sketchfab.com/3d-models/ford-f150-raptor-police-2026-update-840ede58ed40499a9cf332e25129f0b2>), de Vehsource \| VHS Mods. CC BY 4.0
+- [w motors lykan hypersport neon edition](<https://sketchfab.com/3d-models/w-motors-lykan-hypersport-neon-edition-e3d26574e95645f3b58d9fb3f6b3af24>), de amogusstrikesback2. CC BY 4.0
+- [SPY-HYPERSPORT](<https://sketchfab.com/3d-models/spy-hypersport-158b48d550144451a59731720f63650a>), de Amvall. CC BY 4.0
+- [Harley-Davidson Police](<https://sketchfab.com/3d-models/harley-davidson-police-79dc00298bf449d7bcfdf6eb32bd15ac>), de Comrade1280. CC BY 4.0
+- [Patria AMV (BMP-3)](<https://sketchfab.com/3d-models/patria-amv-bmp-3-f7b4eeb904e54f1ca47424f04565b946>), de Jeyhun1985. CC BY 4.0
+- [Hind Attack Helicopter](<https://sketchfab.com/3d-models/hind-attack-helicopter-bb65bdfde2c54007a52dfbe1d91d930d>), de Ashley Aslett. CC BY 4.0
+- [Douglas A-26 Invader](<https://sketchfab.com/3d-models/douglas-a-26-invader-ce01462b17244ed490d97124599d6e84>), de helijah. CC BY 4.0
+- [F16-C Falcon](<https://sketchfab.com/3d-models/f16-c-falcon-4bc2ff75dc584af2afd0aa6bd8b79015>), de Carlos.Maciel. CC BY 4.0
+- [Police Vehicle](<https://sketchfab.com/3d-models/police-vehicle-f9a43f763cd84f6498749da43a235d56>), de Cristianolop. CC BY 4.0
+- [Small Yacht](<https://sketchfab.com/3d-models/small-yacht-09a9fc4a0061464fba1bc3ba76848869>), de Miguelangelo Rosario. CC BY 4.0
+- [Shark](<https://sketchfab.com/3d-models/shark-ee7b6f176fb64594ba59fc981e0269cc>), de Greg. CC BY 4.0
+- [Weapons Pack Lowpoly Pro](<https://sketchfab.com/3d-models/weapons-pack-lowpoly-pro-094a428a5dc54bb1a7a06eabae6b7f87>), de 00amza. CC BY 4.0
+- [AK-74 (Wooden Furniture) Gameready Free](<https://sketchfab.com/3d-models/ak-74-wooden-furniture-gameready-free-87a76b087e044b60ba9e9bf7ae814fb6>), de rwroclav. CC BY 4.0
+- [UZI](<https://sketchfab.com/3d-models/uzi-fde60adc8aff4c61b6a8bea1f9e0743f>), de creationwasteland. CC BY 4.0
+- [Submachine Gun](<https://sketchfab.com/3d-models/submachine-gun-85d319704eba40678af7e64df81ec58d>), de J.J.West. CC BY 4.0
+- [Machine Gun](<https://sketchfab.com/3d-models/machine-gun-9b5220a1ba104999832c11dfcf3fa01c>), de Alexeykzm425. CC BY 4.0
+- [Gun](<https://sketchfab.com/3d-models/gun-6475db58c91345b09db7ca95986a8922>), de PoketCoco. CC BY 4.0
+- [Scuffed Machete](<https://sketchfab.com/3d-models/scuffed-machete-548b073b4d924edfb9503509eb8b7c0d>), de Luka.Fox. CC BY 4.0
+- [Briefcase with money (low poly, game ready)](<https://sketchfab.com/3d-models/briefcase-with-money-low-poly-game-ready-875a8474ced44d59944371da837a23ba>), de TampaJoey. CC BY 4.0
+- [Pile Of Coins](<https://sketchfab.com/3d-models/pile-of-coins-57696781b083431685ff74889156d371>), de SebastianSosnowski. CC BY 4.0
+- [Roman Coins](<https://sketchfab.com/3d-models/roman-coins-ea59329cf7204686b0b4a6badd70754d>), de denis_cliofas. CC BY 4.0
+- [Post apocalyptic toxic waste barrel](<https://sketchfab.com/3d-models/post-apocalyptic-toxic-waste-barrel-15b7ca261f874c568905ba2cf768c29e>), de Sousinho. CC BY 4.0
+- [Tomato](<https://sketchfab.com/3d-models/tomato-4489b8ec5bc14761a2ddc05241e580af>), de Claudiu. CC BY 4.0
+- [Yerba Mate Diorama](<https://sketchfab.com/3d-models/yerba-mate-diorama-f9c34aac9f594e8ca176e96cb0155259>), de Szymon. CC BY 4.0
+- [Octa Asa 6](<https://sketchfab.com/3d-models/octa-asa-6-94d189b3ed5b4adaa8a5eb7f3d5cba7b>), de sebaszayas. CC BY 4.0
+- [Game-ready PBR padlock](<https://sketchfab.com/3d-models/game-ready-pbr-padlock-ffa837e22c384798956385c1deefaa15>), de NollieInward. CC BY 4.0
+- [Ballot box](<https://sketchfab.com/3d-models/ballot-box-867c10748e1d40d49111a472ed2e6595>), de City of Ballarat. CC BY 4.0
+- [Medieval Book Stack](<https://sketchfab.com/3d-models/medieval-book-stack-0ea43f7fdcb7411cb1123b987f297d41>), de GetDeadEntertainment. CC BY 4.0
+- [\[CC0\] Newspaper Stack - Ready to Unity HDRP](<https://sketchfab.com/3d-models/cc0-newspaper-stack-ready-to-unity-hdrp-c4311a0b918643af97904e10c7a34efc>), de karlwirbelwind. CC BY 4.0
+- [Podium](<https://sketchfab.com/3d-models/podium-205ee75f8a5741ec8e5e518bfdc40e7b>), de supahot. CC BY 4.0
+- [Simple turnstile](<https://sketchfab.com/3d-models/simple-turnstile-b0fb9ddd343544a681ae108591bf0277>), de LUMENE. CC BY 4.0
+- [Little Post FBX](<https://sketchfab.com/3d-models/little-post-fbx-f913e1e26f394214b885247f122c5c29>), de GetDeadEntertainment. CC BY 4.0
+- [Mossy Rocks wall 3d model free](<https://sketchfab.com/3d-models/mossy-rocks-wall-3d-model-free-895edff00bea4c819e88f01dde49e08e>), de iGauravRajput. CC BY 4.0
+- [3D digital model of mossy cobblestone stairs](<https://sketchfab.com/3d-models/3d-digital-model-of-mossy-cobblestone-stairs-e0d57585ff454aeead516319f0202791>), de iGauravRajput. CC BY 4.0
+- [Combat Robot](<https://sketchfab.com/3d-models/combat-robot-55fe65bbb4074979ac0cb44850df4ddc>), de ILUSHANDRO. CC BY 4.0
+- [Robot Dog - PNG to STL - Snapshapy](<https://sketchfab.com/3d-models/robot-dog-png-to-stl-snapshapy-3a232aaec1df4de49b53d756dc01eeed>), de Renata Mishra. CC BY 4.0
+- [Eric Rigged 001 - Rigged 3D Business Man](<https://sketchfab.com/3d-models/eric-rigged-001-rigged-3d-business-man-a46bc9f67aaa415bb4f3241eef900e7f>), de Renderpeople. CC BY 4.0
+- [US Marine](<https://sketchfab.com/3d-models/us-marine-877f59bbf8374ea08c96155c8518f439>), de doctortex. CC BY 4.0
+- [\[Generic Product\]Female Dog Furry](<https://sketchfab.com/3d-models/generic-productfemale-dog-furry-af533b732d3b42408cfdbdb6abcb7c94>), de User 37564. CC BY 4.0
+- [Robot Police Unit (animated)](<https://sketchfab.com/3d-models/robot-police-unit-animated-36bc284bf5b84a6597db8f6db053c095>), de Jungle Jim. CC BY 4.0
+- [Biped robot](<https://sketchfab.com/3d-models/biped-robot-801d2a245e4a4405a0c2152b35b5e486>), de Willy Decarpentrie. CC BY 4.0
+- [Animated Skeleton Casts Spell with Hands](<https://sketchfab.com/3d-models/animated-skeleton-casts-spell-with-hands-2b1936a5356e44eda6ca4bc22ba959af>), de LasquetiSpice. CC BY 4.0
+- [Dog Puppy](<https://sketchfab.com/3d-models/dog-puppy-72331763040e4314b154f84348fe0957>), de kenchoo. CC BY 4.0
+- [Dog Idle](<https://sketchfab.com/3d-models/dog-idle-65026a513e3240728b8fc9594902d84b>), de LostBoyz2078. CC BY 4.0
+- [Police 3D Model](<https://sketchfab.com/3d-models/police-3d-model-c02d07f380f74bd485a4820f0f5f7541>), de Aayush.Bhattarai. CC BY 4.0
+- [это же police-004](<https://sketchfab.com/3d-models/police-004-573501720e294061bd985b2610ea6d94>), de DENNISS75. CC BY 4.0
+- [это же police-006](<https://sketchfab.com/3d-models/police-006-696679847210453185004c47ec01be26>), de DENNISS75. CC BY 4.0
+- [Малый лебедь \| Small swan](<https://sketchfab.com/3d-models/small-swan-b856c4f123694de3814645223fa3147a>), de darwinmuseum.ru. CC BY 4.0
+- [Rainbow Trout - Redband](<https://sketchfab.com/3d-models/rainbow-trout-redband-442ab10476d0486e8eb689941bc4ad6e>), de eb78. CC BY 4.0
+- [Tyrant King - Tyrannosaurus](<https://sketchfab.com/3d-models/tyrant-king-tyrannosaurus-6465a297fa784598adc49f6e0042d449>), de Marcel Schanz. CC BY 4.0
+- [100STYLE (movimiento de caminar y correr)](<https://www.ianxmason.com/100style/>), de Ian Mason. CC BY 4.0
+- [MakeHuman (cuerpos de los peatones de Manhattan)](<http://www.makehumancommunity.org/>), de MakeHuman Community. CC0
+- [Calles y datos de Nueva York](<https://opendata.cityofnewyork.us/>), de NYC Open Data y agencias publicas. datos abiertos
+- [Datos del mapa](<https://www.openstreetmap.org/copyright>), de colaboradores de OpenStreetMap. ODbL
+- [Skinless Hound, exposed muscle beast](<https://sketchfab.com/3d-models/skinless-hound-exposed-muscle-beast-571d10257011423fa4c4d450e36b350c>), de Pigcraft. CC BY 4.0
+- [Sierra Water (lancha, timonel, olas y cielo)](<https://patch.gg/rehan/sierra-water>), de Rehan. codigo MIT, arte CC BY 4.0
+- [Hash without Sine](<https://www.shadertoy.com/view/4djSRW>), de David Hoskins. MIT
+- [Three.js, version modificada (mod de Blendi con cambios nuestros)](<https://threejs.org>), de autores de three.js. MIT
+
+### Fuentes de la ciudad de Blendi
+- [16 skin images from the MakeHuman system asset pack](<https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html>), de MakeHuman community. CC0-1.0
+- [1:110m coastline](<https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-coastline/>), de Natural Earth. Public domain
+- [2017 NYC Topobathy LiDAR](<https://www.fisheries.noaa.gov/inport/item/64728>), de City of New York DoITT and Quantum Spatial, distributed by NOAA Office for Coastal Management. No access constraints listed. Retain NOAA limitations.
+- [3-D Building Model](<https://data.cityofnewyork.us/d/tnru-abg2>), de NYC Office of Technology and Innovation. NYC Open Data (qualifying factual records)
+- [A Maid Asleep (The Met 437878, 14.40.611, DP355525.jpg)](<https://www.metmuseum.org/art/collection/search/437878>), de Johannes Vermeer. CC0-1.0
+- [A Woman's Work (Cleveland Museum of Art 1964.160)](<https://openaccess-api.clevelandart.org/api/artworks/140161>), de John Sloan (American, 1871–1951). CC0-1.0
+- [A Young Man with a Chain (Cleveland Museum of Art 1942.644)](<https://openaccess-api.clevelandart.org/api/artworks/122348>), de Rembrandt van Rijn (Dutch, 1606–1669), Studio. CC0-1.0
+- [Accessible Pedestrian Signal Locations](<https://data.cityofnewyork.us/d/de3m-c5p4>), de NYC Department of Transportation. NYC Open Data (qualifying factual records)
+- [AddressPoint](<https://data.cityofnewyork.us/d/uf93-f8nk>), de NYC Office of Technology and Innovation. NYC Open Data (qualifying factual records)
+- [Adeline Ravoux (Cleveland Museum of Art 1958.31)](<https://openaccess-api.clevelandart.org/api/artworks/135299>), de Vincent van Gogh (Dutch, 1853–1890). CC0-1.0
+- [Agapanthus](<https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Agapanthus.jpg>), de Claude Monet. Public domain per Commons file page
+- [Allegory of the Catholic Faith (The Met 437877, 32.100.18, DP145924.jpg)](<https://www.metmuseum.org/art/collection/search/437877>), de Johannes Vermeer. CC0-1.0
+- [Anna Washington Derry (Smithsonian American Art Museum, SAAM-1967.91.1_2)](<https://americanart.si.edu/artwork/anna-washington-derry-26718>), de Laura Wheeler Waring. Unrestricted (Public Domain) per SAAM record
+- [Annunciation Triptych (Merode Altarpiece) (The Met 470304, 56.70a–c, DP-46759-014.jpg)](<https://www.metmuseum.org/art/collection/search/470304>), de Robert Campin. CC0-1.0
+- [Aristotle with a Bust of Homer (The Met 437394, 61.198, DP-30758-001.jpg)](<https://www.metmuseum.org/art/collection/search/437394>), de Rembrandt (Rembrandt van Rijn). CC0-1.0
+- [Asphalt 04](<https://polyhaven.com/a/asphalt_04>), de Jenelle van Heerden (processing), Sergej Majboroda (photography). CC0-1.0
+- [BankFind Suite locations](<https://api.fdic.gov/banks/locations>), de Federal Deposit Insurance Corporation. Public domain per FDIC Bank Locations API distribution record
+- [Banks of the Oise at Dawn (Cleveland Museum of Art 2019.18)](<https://openaccess-api.clevelandart.org/api/artworks/320778>), de Louis Hayet (French, 1864–1940). CC0-1.0
+- [Bark Platanus](<https://polyhaven.com/a/bark_platanus>), de Dimitrios Savva. CC0-1.0
+- [Bark Willow 02](<https://polyhaven.com/a/bark_willow_02>), de Charlotte Baglioni. CC0-1.0
+- [Bell of Hope (node 10290106657 via Mapcarta)](<https://mapcarta.com/N10290106657>), de © OpenStreetMap contributors. ODbL 1.0
+- [Berthe Morisot with a Muff (Cleveland Museum of Art 1958.34)](<https://openaccess-api.clevelandart.org/api/artworks/135336>), de Édouard Manet (French, 1832–1883). CC0-1.0
+- [Bicycle Parking](<https://data.cityofnewyork.us/d/592z-n7dk>), de NYC Department of Transportation. NYC Open Data (qualifying factual records)
+- [Birdseye layer, DOT plazas (k5k6-6jex)](<https://data.cityofnewyork.us/d/k5k6-6jex>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, bike routes (mzxg-pwib)](<https://data.cityofnewyork.us/d/mzxg-pwib>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, borough envelope including water (wh2p-dxnf)](<https://data.cityofnewyork.us/d/wh2p-dxnf>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, building outlines (5zhs-2jue)](<https://data.cityofnewyork.us/d/5zhs-2jue>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, bus lanes (ycrg-ses3)](<https://data.cityofnewyork.us/d/ycrg-ses3>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, dry borough boundaries (gthc-hcne)](<https://data.cityofnewyork.us/d/gthc-hcne>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, medians (ees7-4ufv)](<https://data.cityofnewyork.us/d/ees7-4ufv>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, parks, greenstreets and sports areas (y6ja-fw4f)](<https://data.cityofnewyork.us/d/y6ja-fw4f>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, pedestrian ramps (ufzp-rrqu)](<https://data.cityofnewyork.us/d/ufzp-rrqu>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, play areas (j55h-3upk)](<https://data.cityofnewyork.us/d/j55h-3upk>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, plazas (ue2e-9jm2)](<https://data.cityofnewyork.us/d/ue2e-9jm2>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, rail (anc7-97cy)](<https://data.cityofnewyork.us/d/anc7-97cy>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, roadbed (i36f-5ih7)](<https://data.cityofnewyork.us/d/i36f-5ih7>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, sidewalks (52n9-sdep)](<https://data.cityofnewyork.us/d/52n9-sdep>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, street centerlines (inkn-q76z)](<https://data.cityofnewyork.us/d/inkn-q76z>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, trails (vjbm-hsyr)](<https://data.cityofnewyork.us/d/vjbm-hsyr>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, trees (hn5i-inap)](<https://data.cityofnewyork.us/d/hn5i-inap>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, turf (weh8-3ujf)](<https://data.cityofnewyork.us/d/weh8-3ujf>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Birdseye layer, water (pjs3-c3z5)](<https://data.cityofnewyork.us/d/pjs3-c3z5>), de City of New York via NYC Open Data. NYC Open Data (qualifying factual records)
+- [Borough Boundaries (water areas excluded)](<https://data.cityofnewyork.us/d/gthc-hcne>), de NYC Department of City Planning. NYC Open Data (qualifying factual records)
+- [Borough Boundaries (water areas included)](<https://data.cityofnewyork.us/d/wh2p-dxnf>), de NYC Department of City Planning. NYC Open Data (qualifying factual records)
+- [Boy in a Blue Coat (Cleveland Museum of Art 1938.45)](<https://openaccess-api.clevelandart.org/api/artworks/117843>), de George Bellows (American, 1882–1925). CC0-1.0
+- [Boy's Sunday Trip (Smithsonian American Art Museum, SAAM-1967.59.1094_1)](<https://americanart.si.edu/artwork/boys-sunday-trip-11564>), de William H. Johnson. Unrestricted (Public Domain) per SAAM record
+- [Brick Wall 006](<https://polyhaven.com/a/brick_wall_006>), de Jan Burghardt. CC0-1.0
+- [Brothers (Smithsonian American Art Museum, SAAM-1967.57.29_2)](<https://americanart.si.edu/artwork/brothers-11518>), de Malvin Gray Johnson. Unrestricted (Public Domain) per SAAM record
+- [Building footprints](<https://data.cityofnewyork.us/d/5zhs-2jue>), de NYC Office of Technology and Innovation. NYC Open Data (qualifying factual records)
+- [Bus Lanes, Local Streets](<https://data.cityofnewyork.us/d/ycrg-ses3>), de NYC Department of Transportation. NYC Open Data (qualifying factual records)
+- [Bus Stop Shelters](<https://data.cityofnewyork.us/d/t4f2-8md7>), de NYC Department of Transportation. NYC Open Data (qualifying factual records)
+- [Carmencita (The Met 10465, 06.969, DT226889.jpg)](<https://www.metmuseum.org/art/collection/search/10465>), de William Merritt Chase. CC0-1.0
+- [Christ Walking on the Waters (Cleveland Museum of Art 2007.286)](<https://openaccess-api.clevelandart.org/api/artworks/165549>), de Henry Ossawa Tanner (American, 1859–1937), published posthumously by artist's son. CC0-1.0
+- [Church Street El (Cleveland Museum of Art 1977.43)](<https://openaccess-api.clevelandart.org/api/artworks/149112>), de Charles Sheeler (American, 1883–1965). CC0-1.0
+- [City Bench Locations (Historical)](<https://data.cityofnewyork.us/d/kuxa-tauh>), de NYC Department of Transportation. NYC Open Data (qualifying factual records)
+- [Citywide Catch Basins](<https://data.cityofnewyork.us/d/2w2g-fk3i>), de NYC Department of Environmental Protection. NYC Open Data (qualifying factual records)
+- [Cobblestone Square](<https://polyhaven.com/a/cobblestone_square>), de Rob Tuytel. CC0-1.0
+- [Composition with Red, Yellow, and Blue (Cleveland Museum of Art 1967.215)](<https://openaccess-api.clevelandart.org/api/artworks/143278>), de Piet Mondrian (Dutch, 1872–1944). CC0-1.0
+- [Concrete Floor 02](<https://polyhaven.com/a/concrete_floor_02>), de Rob Tuytel. CC0-1.0
+- [Current Liquor Authority Active Licenses](<https://data.ny.gov/d/9s3h-dpkz>), de NYS Liquor Authority. Open NY, nonexclusive revocable content use subject to terms and item-specific notices
+- [Dr. James Stuart (Cleveland Museum of Art 1927.394.1)](<https://openaccess-api.clevelandart.org/api/artworks/109247>), de Gilbert Stuart (American, born the thirteen colonies, 1755–1828). CC0-1.0
+- [Edge of the Woods Near L'Hermitage, Pontoise (Cleveland Museum of Art 1951.356)](<https://openaccess-api.clevelandart.org/api/artworks/128392>), de Camille Pissarro (French, 1830–1903). CC0-1.0
+- [Edward Guthrie Kennedy (The Met 10466, 1973.342, DP137144.jpg)](<https://www.metmuseum.org/art/collection/search/10466>), de William Merritt Chase. CC0-1.0
+- [Edwin Booth, from the series Great Americans (N76) for Duke brand cigarettes (The Met 423415, 63.350.204.76.5, DPB882901.jpg)](<https://www.metmuseum.org/art/collection/search/423415>), de W. Duke, Sons & Co.. CC0-1.0
+- [Elizabeth Beltzhoover Mason (Cleveland Museum of Art 1921.428)](<https://openaccess-api.clevelandart.org/api/artworks/103366>), de Gilbert Stuart (American, born the thirteen colonies, 1755–1828). CC0-1.0
+- [Esther before Ahasuerus (The Met 436453, 69.281, DP-20748-001.jpg)](<https://www.metmuseum.org/art/collection/search/436453>), de Artemisia Gentileschi. CC0-1.0
+- [Fictional pedestrian portraits generated with OpenAI](<https://openai.com/>), de Manhattan project. Project-generated artwork. See NOTICES.md.
+- [Fight Between a Tiger and a Buffalo (Cleveland Museum of Art 1949.186)](<https://openaccess-api.clevelandart.org/api/artworks/126769>), de Henri Rousseau (French, 1844–1910). CC0-1.0
+- [Flight into Egypt (Smithsonian American Art Museum, SAAM-1983.95.202_1)](<https://americanart.si.edu/artwork/flight-egypt-23652>), de Henry Ossawa Tanner. Unrestricted (Public Domain) per SAAM record
+- [Flora (The Met 437398, 26.101.10, DP120785.jpg)](<https://www.metmuseum.org/art/collection/search/437398>), de Rembrandt (Rembrandt van Rijn). CC0-1.0
+- [For the Little One (The Met 10468, 13.90, DP161212.jpg)](<https://www.metmuseum.org/art/collection/search/10468>), de William Merritt Chase. CC0-1.0
+- [Forestry Planting Spaces](<https://data.cityofnewyork.us/d/82zj-84is>), de NYC Department of Parks and Recreation. NYC Open Data (qualifying factual records)
+- [Forestry Tree Points](<https://data.cityofnewyork.us/d/hn5i-inap>), de NYC Department of Parks and Recreation. NYC Open Data (qualifying factual records)
+- [Frieze of Dancers (Cleveland Museum of Art 1946.83)](<https://openaccess-api.clevelandart.org/api/artworks/125104>), de Edgar Degas (French, 1834–1917). CC0-1.0
+- [Gamin (Cleveland Museum of Art 2003.40)](<https://openaccess-api.clevelandart.org/api/artworks/162973>), de Augusta Savage (American, 1892–1962). CC0-1.0
+- [Gardener's House at Antibes (Cleveland Museum of Art 1916.1044)](<https://openaccess-api.clevelandart.org/api/artworks/95272>), de Claude Monet (French, 1840–1926). CC0-1.0
+- [Going Out (Smithsonian American Art Museum, SAAM-1967.59.1088_2)](<https://americanart.si.edu/artwork/going-out-11716>), de William H. Johnson. Unrestricted (Public Domain) per SAAM record
+- [Grass Ground](<https://polyhaven.com/a/grass_ground>), de Charlotte Baglioni. CC0-1.0
+- [Gravel Concrete](<https://polyhaven.com/a/gravel_concrete>), de Dario Barresi (processing), Charlotte Baglioni (photography). CC0-1.0
+- [Grisaille Panel (The Met 471895, 69.236.10, cdi69-236-10.jpg)](<https://www.metmuseum.org/art/collection/search/471895>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [Harlem apartment house (descriptive label), LC-DIG-fsa-8d28514](<https://www.loc.gov/item/2017851520/>), de Gordon Parks, Library of Congress Prints and Photographs Division, FSA/OWI black-and-white negatives. US federal FSA/OWI photographs, public domain per Library of Congress
+- [Harlem apartment house (descriptive label), LC-DIG-fsa-8d28569](<https://www.loc.gov/item/2017851577/>), de Gordon Parks, Library of Congress Prints and Photographs Division, FSA/OWI black-and-white negatives. US federal FSA/OWI photographs, public domain per Library of Congress
+- [Harlem newsboy (descriptive label), LC-DIG-fsa-8d28520](<https://www.loc.gov/item/2017851526/>), de Gordon Parks, Library of Congress Prints and Photographs Division, FSA/OWI black-and-white negatives. US federal FSA/OWI photographs, public domain per Library of Congress
+- [Harlem scene (descriptive label), LC-DIG-fsa-8d28517](<https://www.loc.gov/item/2017851523/>), de Gordon Parks, Library of Congress Prints and Photographs Division, FSA/OWI black-and-white negatives. US federal FSA/OWI photographs, public domain per Library of Congress
+- [Harlem street scene (descriptive label), LC-DIG-fsa-8d28511](<https://www.loc.gov/item/2017851517/>), de Gordon Parks, Library of Congress Prints and Photographs Division, FSA/OWI black-and-white negatives. US federal FSA/OWI photographs, public domain per Library of Congress
+- [Harlem street scene (descriptive label), LC-DIG-fsa-8d28571](<https://www.loc.gov/item/2017851579/>), de Gordon Parks, Library of Congress Prints and Photographs Division, FSA/OWI black-and-white negatives. US federal FSA/OWI photographs, public domain per Library of Congress
+- [Hash without Sine, related GLSL noise functions](<https://www.shadertoy.com/view/4djSRW>), de David Hoskins. MIT
+- [Head of a Woman in Jerusalem (Smithsonian American Art Museum, SAAM-1983.95.194_2)](<https://americanart.si.edu/artwork/head-woman-jerusalem-23661>), de Henry Ossawa Tanner. Unrestricted (Public Domain) per SAAM record
+- [Hector of Troy (?) (from the Heroes Tapestries) (The Met 468232, 47.101.2d, ra47.101.2d.R.jpg)](<https://www.metmuseum.org/art/collection/search/468232>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [Historic Districts](<https://data.cityofnewyork.us/d/skyk-mpzq>), de NYC Landmarks Preservation Commission. NYC Open Data (qualifying factual records)
+- [Holiday on the Hudson (Cleveland Museum of Art 1933.2291)](<https://openaccess-api.clevelandart.org/api/artworks/172828>), de George Luks (American, 1866–1933). CC0-1.0
+- [Hydrants](<https://data.cityofnewyork.us/d/5bgh-vtsn>), de NYC Department of Environmental Protection. NYC Open Data (qualifying factual records)
+- [Hydrography](<https://data.cityofnewyork.us/d/pjs3-c3z5>), de NYC Office of Technology and Innovation. NYC Open Data (qualifying factual records)
+- [In-house Street Resurfacing Projects](<https://data.cityofnewyork.us/d/ffaf-8mrv>), de NYC Department of Transportation. NYC Open Data (qualifying factual records)
+- [Individual Landmark and Historic District Building Database](<https://data.cityofnewyork.us/d/gpmc-yuvp>), de NYC Landmarks Preservation Commission. NYC Open Data (qualifying factual records)
+- [Issued Licenses](<https://data.cityofnewyork.us/d/w7w3-xahh>), de NYC Department of Consumer and Worker Protection. NYC Open Data (qualifying factual records)
+- [James Abbott McNeill Whistler (The Met 10469, 18.22.2, DT12058.jpg)](<https://www.metmuseum.org/art/collection/search/10469>), de William Merritt Chase. CC0-1.0
+- [Jitterbugs (II) (Smithsonian American Art Museum, SAAM-1967.59.611_1)](<https://americanart.si.edu/artwork/jitterbugs-ii-11777>), de William H. Johnson. Unrestricted (Public Domain) per SAAM record
+- [Joshua and David (from the Heroes Tapestries) (The Met 468230, 32.130.3b; 47.101.1; 47.152, DP159950.jpg)](<https://www.metmuseum.org/art/collection/search/468230>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [Juan de Pareja (ca. 1608–1670) (The Met 437869, 1971.86, DP-14286-001.jpg)](<https://www.metmuseum.org/art/collection/search/437869>), de Velázquez (Diego Rodríguez de Silva y Velázquez). CC0-1.0
+- [Julius Caesar (from the Heroes Tapestries) (The Met 468233, 47.101.3, lc-32-130-Arthur_2025.jpg)](<https://www.metmuseum.org/art/collection/search/468233>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [King Arthur (from the Heroes Tapestries) (The Met 467528, 32.130.3a; 47.101.4, KingArthur-after-treatment.jpg)](<https://www.metmuseum.org/art/collection/search/467528>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [Kloofendal 48d Partly Cloudy (Pure Sky)](<https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky>), de Greg Zaal (original), Jarod Guest (sky edits). CC0-1.0
+- [Lady in Black (The Met 10470, 91.11, ap91.11.jpg)](<https://www.metmuseum.org/art/collection/search/10470>), de William Merritt Chase. CC0-1.0
+- [Lady with Fan (The Met 10806, 66.19, DP-2886-001.jpg)](<https://www.metmuseum.org/art/collection/search/10806>), de Frank Duveneck. CC0-1.0
+- [Land Cover Raster Data](<https://data.cityofnewyork.us/d/he6d-2qns>), de NYC Office of Technology and Innovation. NYC Open Data, classified observations only. Raster redistribution unconfirmed.
+- [Landscape (Smithsonian American Art Museum, SAAM-1979.5.12_2)](<https://americanart.si.edu/artwork/landscape-950>), de Edward Mitchell Bannister. Unrestricted (Public Domain) per SAAM record
+- [Li'L Sis (Smithsonian American Art Museum, SAAM-1967.59.1023_1-000001)](<https://americanart.si.edu/artwork/lil-sis-11831>), de William H. Johnson. Unrestricted (Public Domain) per SAAM record
+- [LinkNYC Kiosk Locations](<https://data.cityofnewyork.us/d/s4kf-3yrf>), de NYC Office of Technology and Innovation. NYC Open Data (qualifying factual records)
+- [Lions in the Desert (Smithsonian American Art Museum, SAAM-1983.95.184_2)](<https://americanart.si.edu/artwork/lions-desert-23664>), de Henry Ossawa Tanner. Unrestricted (Public Domain) per SAAM record
+- [List of tallest buildings in Jersey City](<https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Jersey_City>), de Wikipedia contributors. Numerical reference only. Verify facts independently before reusing.
+- [Litter Basket Inventory](<https://data.cityofnewyork.us/d/8znf-7b2c>), de NYC Department of Sanitation. NYC Open Data (qualifying factual records)
+- [Low Tide at Pourville, near Dieppe, 1882 (Cleveland Museum of Art 1947.196)](<https://openaccess-api.clevelandart.org/api/artworks/125234>), de Claude Monet (French, 1840–1926). CC0-1.0
+- [MTA Current Bus Routes](<https://data.ny.gov/d/h2wf-afav>), de Metropolitan Transportation Authority. Open NY, nonexclusive revocable content use subject to terms and item-specific notices
+- [MTA Current Bus Stops](<https://data.ny.gov/d/ai5j-txmn>), de Metropolitan Transportation Authority. Open NY, nonexclusive revocable content use subject to terms and item-specific notices
+- [MTA Subway Entrances and Exits](<https://data.ny.gov/d/i9wp-a4ja>), de Metropolitan Transportation Authority. Open NY, nonexclusive revocable content use subject to terms and item-specific notices
+- [Madame X (Virginie Amélie Avegno Gautreau) (The Met 12127, 16.53, DP-29006-001.jpg)](<https://www.metmuseum.org/art/collection/search/12127>), de John Singer Sargent. CC0-1.0
+- [MakeHuman base mesh and system assets](<https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj>), de MakeHuman community. CC0-1.0 (base mesh)
+- [Mark Twain (Cleveland Museum of Art 1920.11)](<https://openaccess-api.clevelandart.org/api/artworks/100710>), de Samuel Johnson Woolf (American, 1880–1948). CC0-1.0
+- [Mary (Smithsonian American Art Museum, SAAM-1991.102_1)](<https://americanart.si.edu/artwork/mary-32409>), de Henry Ossawa Tanner. Unrestricted (Public Domain) per SAAM record
+- [Mary Campbell Stuart (Cleveland Museum of Art 1927.394.2)](<https://openaccess-api.clevelandart.org/api/artworks/109248>), de Gilbert Stuart (American, born the thirteen colonies, 1755–1828). CC0-1.0
+- [Mastaba Tomb of Perneb (The Met 543937, 13.183.3, EG537.jpg, EG538.jpg, EG542.jpg, EG527.jpg, EG528.jpg)](<https://www.metmuseum.org/art/collection/search/543937>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [Median](<https://data.cityofnewyork.us/d/ees7-4ufv>), de NYC Office of Technology and Innovation. NYC Open Data (qualifying factual records)
+- [Moon over Harlem (Smithsonian American Art Museum, SAAM-1967.59.577_1)](<https://americanart.si.edu/artwork/moon-over-harlem-11874>), de William H. Johnson. Unrestricted (Public Domain) per SAAM record
+- [Morning Glory with Black (Cleveland Museum of Art 1958.42)](<https://openaccess-api.clevelandart.org/api/artworks/135420>), de Georgia O'Keeffe (American, 1887–1986). CC0-1.0
+- [Mount Sainte-Victoire (Cleveland Museum of Art 1958.21)](<https://openaccess-api.clevelandart.org/api/artworks/135185>), de Paul Cezanne (French, 1839–1906). CC0-1.0
+- [Mount Starr King, Yosemite (Cleveland Museum of Art 1922.684)](<https://openaccess-api.clevelandart.org/api/artworks/172815>), de Albert Bierstadt (American, born Prussia \[now Germany\], 1830–1902). CC0-1.0
+- [Municipal boundaries, coast clipped](<https://maps.nj.gov/arcgis/rest/services/Framework/Government_Boundaries/MapServer/8>), de New Jersey Office of Information Technology, Office of GIS, with NJDEP shoreline. NJOGIS public data, derivative credit and metadata required
+- [NYC 1 m bare-earth terrain](<https://elevation.its.ny.gov/arcgis/rest/services/NYC_TopoBathymetric_2017_1_meter/ImageServer>), de NYS Office of Information Technology Services, Geospatial Services. No use limitation listed in service metadata
+- [NYC Orthos 2022](<https://nyc.maps.arcgis.com/home/item.html?id=75b225ab7c8c402f85de74f7883d62a0>), de © City of New York, NYC Office of Technology and Innovation. CC BY 4.0
+- [NYC Orthos 2024](<https://nyc.maps.arcgis.com/home/item.html?id=423f15185bd04f8dad8d99fba736772f>), de © City of New York, NYC Office of Technology and Innovation. CC BY 4.0
+- [NYS Lottery Retailers](<https://data.ny.gov/d/2vvn-pdyi>), de New York State Gaming Commission. Open NY, nonexclusive revocable content use subject to terms and item-specific notices
+- [Neighborhood Tabulation Areas](<https://data.cityofnewyork.us/d/9nt8-h7nd>), de NYC Department of City Planning. NYC Open Data (qualifying factual records)
+- [New York City Bike Routes](<https://data.cityofnewyork.us/d/mzxg-pwib>), de NYC Department of Transportation. NYC Open Data (qualifying factual records)
+- [Newsstands](<https://data.cityofnewyork.us/d/w9zq-xm8b>), de NYC Open Data. NYC Open Data (qualifying factual records)
+- [Old Wooden Floor 02](<https://polyhaven.com/a/old_wooden_floor_02>), de Charlotte Baglioni (scanning), Jenelle van Heerden (processing). CC0-1.0
+- [Open Space (Parks)](<https://data.cityofnewyork.us/d/y6ja-fw4f>), de NYC Office of Technology and Innovation. NYC Open Data (qualifying factual records)
+- [Overcast Soil (Pure Sky)](<https://polyhaven.com/a/overcast_soil_puresky>), de Jarod Guest (sky edits), Sergej Majboroda (original). CC0-1.0
+- [Palace of Justice, Tangier (Smithsonian American Art Museum, SAAM-1970.67_1)](<https://americanart.si.edu/artwork/palace-justice-tangier-23674>), de Henry Ossawa Tanner. Unrestricted (Public Domain) per SAAM record
+- [Parking Lot](<https://data.cityofnewyork.us/d/7cgt-uhhz>), de NYC Office of Technology and Innovation. Public domain per NYC Open Data metadata
+- [Parking Meters Locations and Status](<https://data.cityofnewyork.us/d/693u-uax6>), de NYC Department of Transportation. NYC Open Data (qualifying factual records)
+- [Parks Trails](<https://data.cityofnewyork.us/d/vjbm-hsyr>), de NYC Department of Parks and Recreation. NYC Open Data (qualifying factual records)
+- [Paul Lafond and Alphonse Cherfils Examining a Painting (Cleveland Museum of Art 1958.25)](<https://openaccess-api.clevelandart.org/api/artworks/135238>), de Edgar Degas (French, 1834–1917). CC0-1.0
+- [Pedestrian Plazas](<https://data.cityofnewyork.us/d/k5k6-6jex>), de NYC Department of Transportation. NYC Open Data (qualifying factual records)
+- [Pedestrian Ramp Locations](<https://data.cityofnewyork.us/d/ufzp-rrqu>), de NYC Department of Transportation. NYC Open Data (qualifying factual records)
+- [Piazza San Marco (The Met 435839, 1988.162, DP-14286-009.jpg)](<https://www.metmuseum.org/art/collection/search/435839>), de Canaletto (Giovanni Antonio Canal). CC0-1.0
+- [Plaque with Scenes at Emmaus (The Met 471970, 1970.324.1, DT11265.jpg)](<https://www.metmuseum.org/art/collection/search/471970>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [Playgrounds with Dedicated Children’s Areas](<https://data.cityofnewyork.us/d/j55h-3upk>), de NYC Department of Parks and Recreation. NYC Open Data (qualifying factual records)
+- [Po Wing Hong (node 2563985420 via Mapcarta)](<https://mapcarta.com/N2563985420>), de © OpenStreetMap contributors. ODbL 1.0
+- [Portrait (Smithsonian American Art Museum, SAAM-1967.59.596_1)](<https://americanart.si.edu/artwork/portrait-12634>), de William H. Johnson. Unrestricted (Public Domain) per SAAM record
+- [Portrait of Dora Wheeler (Cleveland Museum of Art 1921.1239)](<https://openaccess-api.clevelandart.org/api/artworks/102578>), de William Merritt Chase (American, 1849–1916). CC0-1.0
+- [Portrait of Joseph Roulin](<https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Bildnis_Joseph_Roulin3.jpeg>), de Vincent van Gogh. Public domain per Commons file page
+- [Portrait of Lisa Colt Curtis (Cleveland Museum of Art 1998.168)](<https://openaccess-api.clevelandart.org/api/artworks/160289>), de John Singer Sargent (American, born Italy, 1856–1925). CC0-1.0
+- [Portrait of My Daughter Alice (Cleveland Museum of Art 1920.254)](<https://openaccess-api.clevelandart.org/api/artworks/101461>), de William Merritt Chase (American, 1849–1916). CC0-1.0
+- [Portrait of a Lady (Smithsonian American Art Museum, SAAM-1977.121_2)](<https://americanart.si.edu/artwork/portrait-lady-26719>), de Laura Wheeler Waring. Unrestricted (Public Domain) per SAAM record
+- [Portrait of a Man (Cleveland Museum of Art 2009.157)](<https://openaccess-api.clevelandart.org/api/artworks/167142>), de Gustave Caillebotte (French, 1848–1894). CC0-1.0
+- [Portrait of a Woman (Cleveland Museum of Art 1944.90)](<https://openaccess-api.clevelandart.org/api/artworks/124089>), de Rembrandt van Rijn (Dutch, 1606–1669), Studio. CC0-1.0
+- [Portrait of a Woman (Cleveland Museum of Art 1951.358)](<https://openaccess-api.clevelandart.org/api/artworks/128394>), de Amedeo Modigliani (Italian, 1884–1920). CC0-1.0
+- [Portrait of the Artist's Wife (Smithsonian American Art Museum, SAAM-1983.95.211_1)](<https://americanart.si.edu/artwork/portrait-artists-wife-23639>), de Henry Ossawa Tanner. Unrestricted (Public Domain) per SAAM record
+- [Primary Land Use Tax Lot Output (PLUTO)](<https://data.cityofnewyork.us/d/64uk-42ks>), de NYC Department of City Planning. NYC Open Data (qualifying factual records)
+- [Prophet Isaiah (The Met 471029, 28.107.1, cdi28-107-1.jpg)](<https://www.metmuseum.org/art/collection/search/471029>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [Public Plazas](<https://data.cityofnewyork.us/d/ue2e-9jm2>), de NYC Office of Technology and Innovation. NYC Open Data (qualifying factual records)
+- [Queen Charlotte (The Met 436432, 49.7.55, DP162155.jpg)](<https://www.metmuseum.org/art/collection/search/436432>), de Thomas Gainsborough. CC0-1.0
+- [Railroad Structure](<https://data.cityofnewyork.us/d/dwer-xbgx>), de NYC Office of Technology and Innovation. NYC Open Data (qualifying factual records)
+- [Reading (Cleveland Museum of Art 1950.89)](<https://openaccess-api.clevelandart.org/api/artworks/128072>), de Berthe Morisot (French, 1841–1895). CC0-1.0
+- [Red Brick](<https://polyhaven.com/a/red_brick>), de Rob Tuytel. CC0-1.0
+- [Reflections of Clouds on the Water-Lily Pond / Water Lilies, MoMA 666.1959.a–c](<https://commons.wikimedia.org/wiki/File:WLA_moma_Monet_Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg>), de Stephen Sandoval (Wikipedia Loves Art, photograph of Claude Monet’s painting). CC-BY-2.5
+- [Restaurant Inspection Results](<https://data.cityofnewyork.us/d/43nn-pn8j>), de NYC Department of Health and Mental Hygiene. NYC Open Data (qualifying factual records)
+- [Roadbed](<https://data.cityofnewyork.us/d/i36f-5ih7>), de NYC Office of Technology and Innovation. NYC Open Data (qualifying factual records)
+- [Rock at Sea (Cleveland Museum of Art 2009.269)](<https://openaccess-api.clevelandart.org/api/artworks/167456>), de Raymond Jonson (American, 1891–1982). CC0-1.0
+- [Romaine Lacaux (Cleveland Museum of Art 1942.1065)](<https://openaccess-api.clevelandart.org/api/artworks/121188>), de Pierre-Auguste Renoir (French, 1841–1919). CC0-1.0
+- [Romeo and Juliet (node 4290878204 via Mapcarta)](<https://mapcarta.com/N4290878204>), de © OpenStreetMap contributors. ODbL 1.0
+- [Saint Mary Magdalene (The Met 471030, 28.107.2, cdi28-107-2.jpg)](<https://www.metmuseum.org/art/collection/search/471030>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [Sandstone Blocks 08](<https://polyhaven.com/a/sandstone_blocks_08>), de Rob Tuytel. CC0-1.0
+- [Sanitation workers (descriptive label), LC-DIG-fsa-8d28508](<https://www.loc.gov/item/2017851514/>), de Gordon Parks, Library of Congress Prints and Photographs Division, FSA/OWI black-and-white negatives. US federal FSA/OWI photographs, public domain per Library of Congress
+- [Scene of Algiers (Smithsonian American Art Museum, SAAM-1983.95.210_2)](<https://americanart.si.edu/artwork/scene-algiers-23679>), de Henry Ossawa Tanner. Unrestricted (Public Domain) per SAAM record
+- [Scenes from the Life of Saint Andrew (The Met 472322, 25.120.257, DP212504.jpg)](<https://www.metmuseum.org/art/collection/search/472322>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [School crossing (descriptive label), LC-DIG-fsa-8d28510](<https://www.loc.gov/item/2017851516/>), de Gordon Parks, Library of Congress Prints and Photographs Division, FSA/OWI black-and-white negatives. US federal FSA/OWI photographs, public domain per Library of Congress
+- [Seating Locations](<https://data.cityofnewyork.us/d/esmy-s8q5>), de NYC Department of Transportation. NYC Open Data (qualifying factual records)
+- [Self-Portrait (Smithsonian American Art Museum, SAAM-1967.57.30_1)](<https://americanart.si.edu/artwork/self-portrait-11519>), de Malvin Gray Johnson. Unrestricted (Public Domain) per SAAM record
+- [Self-Portrait (The Met 437397, 14.40.618, DP-16323-001.jpg)](<https://www.metmuseum.org/art/collection/search/437397>), de Rembrandt (Rembrandt van Rijn). CC0-1.0
+- [Sidewalk](<https://data.cityofnewyork.us/d/52n9-sdep>), de NYC Office of Technology and Innovation. NYC Open Data (qualifying factual records)
+- [Sketch for a Ceiling (Cleveland Museum of Art 1916.780)](<https://openaccess-api.clevelandart.org/api/artworks/97141>), de Giovanni Battista Tiepolo (Italian, 1696–1770). CC0-1.0
+- [Spring Flowers (Cleveland Museum of Art 1953.155)](<https://openaccess-api.clevelandart.org/api/artworks/130391>), de Claude Monet (French, 1840–1926). CC0-1.0
+- [Stag at Sharkey's (Cleveland Museum of Art 1922.1133)](<https://openaccess-api.clevelandart.org/api/artworks/92937>), de George Bellows (American, 1882–1925). CC0-1.0
+- [Storefronts Reported Vacant or Not](<https://data.cityofnewyork.us/d/92iy-9c3n>), de NYC Department of Finance. NYC Open Data (qualifying factual records)
+- [Storm in the Mountains (Cleveland Museum of Art 1969.52)](<https://openaccess-api.clevelandart.org/api/artworks/144732>), de Frederic Edwin Church (American, 1826–1900). CC0-1.0
+- [Street Centerline](<https://data.cityofnewyork.us/d/inkn-q76z>), de NYC Office of Technology and Innovation. NYC Open Data (qualifying factual records)
+- [Street Life, Harlem (Smithsonian American Art Museum, SAAM-1967.59.149_1)](<https://americanart.si.edu/artwork/street-life-harlem-12219>), de William H. Johnson. Unrestricted (Public Domain) per SAAM record
+- [Street Life, Harlem (Smithsonian American Art Museum, SAAM-1967.59.674_2)](<https://americanart.si.edu/artwork/street-life-harlem-11857>), de William H. Johnson. Unrestricted (Public Domain) per SAAM record
+- [Street Pavement Ratings](<https://data.cityofnewyork.us/d/6yyb-pb25>), de NYC Department of Transportation. NYC Open Data (qualifying factual records)
+- [Street Scene, Tangier (Man Leading Calf) (Smithsonian American Art Museum, SAAM-1983.95.196A_2)](<https://americanart.si.edu/artwork/street-scene-tangier-man-leading-calf-23683>), de Henry Ossawa Tanner. Unrestricted (Public Domain) per SAAM record
+- [Street Sign Work Orders](<https://data.cityofnewyork.us/d/qt6m-xctn>), de NYC Department of Transportation. NYC Open Data (qualifying factual records)
+- [Street in Tangier (Smithsonian American Art Museum, SAAM-1983.95.209_2)](<https://americanart.si.edu/artwork/street-tangier-23681>), de Henry Ossawa Tanner. Unrestricted (Public Domain) per SAAM record
+- [Study of a Young Woman (The Met 437879, 1979.396.1, DP353256.jpg)](<https://www.metmuseum.org/art/collection/search/437879>), de Johannes Vermeer. CC0-1.0
+- [Sweeping Snow (Cleveland Museum of Art 1938.42)](<https://openaccess-api.clevelandart.org/api/artworks/117805>), de Childe Hassam (American, 1859–1935). CC0-1.0
+- [Synthetic Turf Fields](<https://data.cityofnewyork.us/d/weh8-3ujf>), de NYC Department of Parks and Recreation. NYC Open Data (qualifying factual records)
+- [Tax Lot Polygon](<https://data.cityofnewyork.us/d/i38t-6if2>), de NYC Department of Finance. NYC Open Data (qualifying factual records)
+- [The 100STYLE Dataset](<https://www.ianxmason.com/100style/>), de Ian Mason. CC BY 4.0
+- [The Adoration of the Shepherds (The Met 470600, 25.120.288, DP270224.jpg)](<https://www.metmuseum.org/art/collection/search/470600>), de Bartolo di Fredi. CC0-1.0
+- [The Apple Seller (Cleveland Museum of Art 1958.47)](<https://openaccess-api.clevelandart.org/api/artworks/135480>), de Pierre-Auguste Renoir (French, 1841–1919). CC0-1.0
+- [The Baker's Cart (The Met 437082, 27.59, DP366472.jpg)](<https://www.metmuseum.org/art/collection/search/437082>), de Jean Michelin. CC0-1.0
+- [The Belles Heures of Jean de France, duc de Berry (The Met 470306, 54.1.1a, b, DP313153.jpg)](<https://www.metmuseum.org/art/collection/search/470306>), de The Limbourg Brothers. CC0-1.0
+- [The Biglin Brothers Turning the Stake (Cleveland Museum of Art 1927.1984)](<https://openaccess-api.clevelandart.org/api/artworks/151904>), de Thomas Eakins (American, 1844–1916). CC0-1.0
+- [The Brook (Cleveland Museum of Art 1958.20)](<https://openaccess-api.clevelandart.org/api/artworks/135173>), de Paul Cezanne (French, 1839–1906). CC0-1.0
+- [The Chess Players (The Met 436884, 43.98.8, DT226950.jpg)](<https://www.metmuseum.org/art/collection/search/436884>), de Liberale da Verona. CC0-1.0
+- [The Cossack (Cleveland Museum of Art 1927.397)](<https://openaccess-api.clevelandart.org/api/artworks/109250>), de John Singer Sargent (American, born Italy, 1856–1925). CC0-1.0
+- [The Death of Socrates (The Met 436105, 31.45, DP-13139-001.jpg)](<https://www.metmuseum.org/art/collection/search/436105>), de Jacques Louis David. CC0-1.0
+- [The Fisherman's Return (Smithsonian American Art Museum, SAAM-1983.95.212_1)](<https://americanart.si.edu/artwork/fishermans-return-23650>), de Henry Ossawa Tanner. Unrestricted (Public Domain) per SAAM record
+- [The Harvesters (The Met 435809, 19.164, DP119115.jpg)](<https://www.metmuseum.org/art/collection/search/435809>), de Pieter Bruegel the Elder. CC0-1.0
+- [The Hours of Jeanne d'Evreux, Queen of France (The Met 470309, 54.1.2, DP233162.jpg)](<https://www.metmuseum.org/art/collection/search/470309>), de Jean Pucelle. CC0-1.0
+- [The Hunters Enter the Woods (from the Unicorn Tapestries) (The Met 467637, 37.80.1, DP118981.jpg)](<https://www.metmuseum.org/art/collection/search/467637>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [The Hunters Return to the Castle (from the Unicorn Tapestries) (The Met 467641, 37.80.5, DP118989.jpg)](<https://www.metmuseum.org/art/collection/search/467641>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [The Janitor Who Paints (Smithsonian American Art Museum, SAAM-1967.57.28_1)](<https://americanart.si.edu/artwork/janitor-who-paints-10126>), de Palmer Hayden. Unrestricted (Public Domain) per SAAM record
+- [The Japanese Footbridge](<https://commons.wikimedia.org/wiki/File:1920-22_Claude_Monet_The_Japanese_Footbridge_MOMA_NY_anagoria.JPG>), de Claude Monet. Public domain per Commons file page
+- [The Large Plane Trees (Road Menders at Saint-Rémy) (Cleveland Museum of Art 1947.209)](<https://openaccess-api.clevelandart.org/api/artworks/125249>), de Vincent van Gogh (Dutch, 1853–1890). CC0-1.0
+- [The Large Tree (Cleveland Museum of Art 1975.263)](<https://openaccess-api.clevelandart.org/api/artworks/148297>), de Paul Gauguin (French, 1848–1903). CC0-1.0
+- [The Lock at Pontoise (Cleveland Museum of Art 1990.7)](<https://openaccess-api.clevelandart.org/api/artworks/155626>), de Camille Pissarro (French, 1830–1903). CC0-1.0
+- [The Old Road to the Sea (Cleveland Museum of Art 1938.333)](<https://openaccess-api.clevelandart.org/api/artworks/117715>), de William Merritt Chase (American, 1849–1916). CC0-1.0
+- [The Park](<https://commons.wikimedia.org/wiki/File:Klimt_-_Park.jpg>), de Gustav Klimt. Public domain per Commons file page
+- [The Pigeon Tower at Bellevue (Cleveland Museum of Art 1936.19)](<https://openaccess-api.clevelandart.org/api/artworks/115405>), de Paul Cezanne (French, 1839–1906). CC0-1.0
+- [The Prayer Book of Bonne of Luxembourg, Duchess of Normandy (The Met 471883, 69.86, DP227315.jpg)](<https://www.metmuseum.org/art/collection/search/471883>), de Jean Le Noir. CC0-1.0
+- [The Rathskeller (Cleveland Museum of Art 1946.164)](<https://openaccess-api.clevelandart.org/api/artworks/124679>), de John Sloan (American, 1871–1951). CC0-1.0
+- [The Red Kerchief (Cleveland Museum of Art 1958.39)](<https://openaccess-api.clevelandart.org/api/artworks/135382>), de Claude Monet (French, 1840–1926). CC0-1.0
+- [The Savior (Smithsonian American Art Museum, SAAM-1983.95.191_1)](<https://americanart.si.edu/artwork/savior-23678>), de Henry Ossawa Tanner. Unrestricted (Public Domain) per SAAM record
+- [The Sleeping Gypsy](<https://commons.wikimedia.org/wiki/File:La_Boh%C3%A9mienne_endormie.jpg>), de Henri Rousseau. Public domain per Commons file page
+- [The Starry Night](<https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_Starry_Night.jpg>), de Vincent van Gogh. Public domain per Commons file page
+- [The Tempest (node 4290878205 via Mapcarta)](<https://mapcarta.com/N4290878205>), de © OpenStreetMap contributors. ODbL 1.0
+- [The Temple of Dendur (The Met 547802, 68.154, 68.154_EGDP016821.jpg, LC-68_154_EGDP025607.jpg, DP-39095-014.jpg, LC-68_154_EGDP025609.jpg, DP258100.jpg, DP-39095-007.jpg, DP-39095-008.jpg, DP343278.jpg, 68.154_EGDP020164.jpg, LC-Dendur_Brothers_EGDP025509.jpg, DP-41554-002.jpg, DP246637.jpg)](<https://www.metmuseum.org/art/collection/search/547802>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [The Temptation of Christ by the Devil (The Met 471907, 61.248, DP-21361-001.jpg)](<https://www.metmuseum.org/art/collection/search/471907>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [The Triumph of Marius (The Met 437788, 65.183.1, DT9353.jpg)](<https://www.metmuseum.org/art/collection/search/437788>), de Giovanni Battista Tiepolo. CC0-1.0
+- [The Unicorn Crosses a Stream (from the Unicorn Tapestries) (The Met 467639, 37.80.3, DP118985.jpg)](<https://www.metmuseum.org/art/collection/search/467639>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [The Unicorn Defends Himself (from the Unicorn Tapestries) (The Met 467640, 37.80.4, DP118987.jpg)](<https://www.metmuseum.org/art/collection/search/467640>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [The Unicorn Purifies Water (from the Unicorn Tapestries) (The Met 467638, 37.80.2, DP118983.jpg)](<https://www.metmuseum.org/art/collection/search/467638>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [The Unicorn Rests in a Garden (from the Unicorn Tapestries) (The Met 467642, 37.80.6, DP118991.jpg)](<https://www.metmuseum.org/art/collection/search/467642>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [The Unicorn Surrenders to a Maiden (from the Unicorn Tapestries) (The Met 467653, 38.51.1, DP155501.jpg)](<https://www.metmuseum.org/art/collection/search/467653>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [The Virgin Mary and Five Standing Saints above Predella Panels (The Met 473007, 37.52.1–.6, h1_37.52.1-6.jpg)](<https://www.metmuseum.org/art/collection/search/473007>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [The Virgin and Child in Majesty and the Adoration of the Magi (The Met 472381, 50.180a-l, DP102886.jpg)](<https://www.metmuseum.org/art/collection/search/472381>), de Master of Pedret. CC0-1.0
+- [Three.js r160](<https://github.com/mrdoob/three.js/tree/r160>), de © 2010–2023 three.js authors. MIT
+- [Times Square](<https://www.openstreetmap.org/copyright>), de © OpenStreetMap contributors. ODbL 1.0
+- [Topobathymetric LiDAR Data](<https://data.cityofnewyork.us/d/7sc8-jtbz>), de NYC Office of Technology and Innovation. NYC Open Data (qualifying factual records)
+- [Trees in New York City](<https://doi.org/10.6084/m9.figshare.20522895.v2>), de Qin Ma. CC BY 4.0
+- [TreesCount! Street Tree Census](<https://data.cityofnewyork.us/d/uvpi-gqnh>), de NYC Department of Parks and Recreation. NYC Open Data (qualifying factual records)
+- [Twilight in the Wilderness (Cleveland Museum of Art 1965.233)](<https://openaccess-api.clevelandart.org/api/artworks/141639>), de Frederic Edwin Church (American, 1826–1900). CC0-1.0
+- [Two Poplars in the Alpilles near Saint-Rémy (Cleveland Museum of Art 1958.32)](<https://openaccess-api.clevelandart.org/api/artworks/135310>), de Vincent van Gogh (Dutch, 1853–1890). CC0-1.0
+- [Two Seated Apostles from a Pentecost Scene (The Met 471220, 37.173.5, cdi37-173-5.jpg)](<https://www.metmuseum.org/art/collection/search/471220>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [USA Structures](<https://www.arcgis.com/sharing/rest/content/items/0ec8512ad21e4bb987d7e848d14e7e24?f=json>), de Oak Ridge National Laboratory and FEMA Geospatial Response Office. CC BY 4.0
+- [Under the Trees (from "The Public Gardens") (Cleveland Museum of Art 1953.212)](<https://openaccess-api.clevelandart.org/api/artworks/130457>), de Édouard Vuillard (French, 1868–1940). CC0-1.0
+- [Underground Railroad (Smithsonian American Art Museum, SAAM-1967.59.645_2)](<https://americanart.si.edu/artwork/underground-railroad-12024>), de William H. Johnson. Unrestricted (Public Domain) per SAAM record
+- [Untitled (Smithsonian American Art Museum, SAAM-1983.95.188B_1)](<https://americanart.si.edu/artwork/untitled-23698>), de Henry Ossawa Tanner. Unrestricted (Public Domain) per SAAM record
+- [Untitled (landscape, fields with rocks and trees) (Smithsonian American Art Museum, SAAM-1983.95.115_1)](<https://americanart.si.edu/artwork/untitled-landscape-fields-rocks-and-trees-1019>), de Edward Mitchell Bannister. Unrestricted (Public Domain) per SAAM record
+- [Vale of Kashmir (Cleveland Museum of Art 2014.12)](<https://openaccess-api.clevelandart.org/api/artworks/171296>), de Robert S. Duncanson (American, 1821–1872). CC0-1.0
+- [Vase of Flowers (Cleveland Museum of Art 1935.233)](<https://openaccess-api.clevelandart.org/api/artworks/115067>), de Odilon Redon (French, 1840–1916). CC0-1.0
+- [View of Florence (Cleveland Museum of Art 1961.39)](<https://openaccess-api.clevelandart.org/api/artworks/136911>), de Thomas Cole (American, born England,1801–1848). CC0-1.0
+- [View of Lake Pepin, Minnesota (Cleveland Museum of Art 1947.198)](<https://openaccess-api.clevelandart.org/api/artworks/125236>), de Robert S. Duncanson (American, 1821–1872). CC0-1.0
+- [View of Schroon Mountain, Essex County, New York, After a Storm (Cleveland Museum of Art 1917.1335)](<https://openaccess-api.clevelandart.org/api/artworks/93014>), de Thomas Cole (American, born England,1801–1848). CC0-1.0
+- [View of Toledo (The Met 436575, 29.100.6, DP349564.jpg)](<https://www.metmuseum.org/art/collection/search/436575>), de El Greco (Domenikos Theotokopoulos). CC0-1.0
+- [WalkNYC Sign Locations](<https://data.cityofnewyork.us/d/ns8x-qshd>), de NYC Department of Transportation. NYC Open Data (qualifying factual records)
+- [Water Lilies (Agapanthus) (Cleveland Museum of Art 1960.81)](<https://openaccess-api.clevelandart.org/api/artworks/136510>), de Claude Monet (French, 1840–1926). CC0-1.0
+- [White Flower (Cleveland Museum of Art 1930.2162)](<https://openaccess-api.clevelandart.org/api/artworks/172784>), de Georgia O'Keeffe (American, 1887–1986). CC0-1.0
+- [White on White](<https://commons.wikimedia.org/wiki/File:White_on_White_(Malevich,_1918).png>), de Kazimir Malevich. Public domain per Commons file page
+- [Wilson Cary Nicholas (Cleveland Museum of Art 1992.305)](<https://openaccess-api.clevelandart.org/api/artworks/156604>), de Gilbert Stuart (American, born the thirteen colonies, 1755–1828). CC0-1.0
+- [Window with Grisaille Decoration (The Met 470299, 48.183.2, cdi48-183-2v2.jpg)](<https://www.metmuseum.org/art/collection/search/470299>), de The Metropolitan Museum of Art (source, maker unlisted). CC0-1.0
+- [Wrestlers in a Circus (Cleveland Museum of Art 1966.49)](<https://openaccess-api.clevelandart.org/api/artworks/142792>), de Ernst Ludwig Kirchner (German, 1880–1938). CC0-1.0
+- [Young Woman with a Lute (The Met 437880, 25.110.24, DP354965.jpg)](<https://www.metmuseum.org/art/collection/search/437880>), de Johannes Vermeer. CC0-1.0
+- [flag-icons 4×3 SVGs](<https://github.com/lipis/flag-icons/tree/v7.9.0/flags/4x3>), de Panayiotis Lipiridis and flag-icons contributors. MIT
+- [three.js shader sources](<https://github.com/mrdoob/three.js/tree/r160/src/renderers/shaders>), de © 2010–2023 three.js authors. MIT

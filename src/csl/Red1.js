@@ -1,3 +1,4 @@
+/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 import{VT,AR,ARI,TIP,MODS,COL}from'./Datos.js';
 import{CL,AN}from'./Fisica.js';
 const{sin,cos,PI,abs,min,max,hypot,exp,random:RN}=Math,RS=36,fin=Number.isFinite;
