@@ -14,11 +14,11 @@ vec3 c=vC*vC*t.rgb;c=mix(c,c*uPi,pi);c=mix(c,vec3(.03,.027,.025),clamp(uDa*(.35+
       .replace('#include <emissivemap_fragment>','totalEmissiveRadiance+=c*em*max(0.,.35+uK*1.6+uLu);');};
   if(!o.vidrio)window.walk.k.inMotion?.(m);return m;
 }
-export async function PK1(url,{lado=512,ani=4,gl,av}={}){
-  const r=await fetch(new URL(url+'.bin?v=1',import.meta.url));if(!r.ok)throw Error(url);const b=await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer(),n=new DataView(b).getUint32(0,true),j=JSON.parse(new TextDecoder().decode(new Uint8Array(b,4,n))),o0=4+n,L=Math.min(lado,j.L),D=j.ly.length||1,px=new Uint8Array(L*L*4*D);
+export async function PK1(url,{lado=512,ani=4,gl}={}){
+  const r=await fetch(new URL(url+'.bin',import.meta.url));if(!r.ok)throw Error(url);const b=await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer(),n=new DataView(b).getUint32(0,true),j=JSON.parse(new TextDecoder().decode(new Uint8Array(b,4,n))),o0=4+n,L=Math.min(lado,j.L),D=j.ly.length||1,px=new Uint8Array(L*L*4*D);
   const c=document.createElement('canvas');c.width=c.height=L;const x=c.getContext('2d',{willReadFrequently:true});
-  for(let i=0;i<j.ly.length;i++){const[o,l]=j.ly[i],im=await createImageBitmap(new Blob([new Uint8Array(b,o0+o,l)],{type:'image/webp'}),{resizeWidth:L,resizeHeight:L,premultiplyAlpha:'none'});x.clearRect(0,0,L,L);x.drawImage(im,0,0);im.close();px.set(x.getImageData(0,0,L,L).data,i*L*L*4);if(i%8===7)await new Promise(r=>setTimeout(r));av&&av(i/j.ly.length);}
-  const tx=new T.DataArrayTexture(px,L,L,D);tx.colorSpace=T.SRGBColorSpace;tx.wrapS=tx.wrapT=T.RepeatWrapping;tx.minFilter=T.LinearMipmapLinearFilter;tx.magFilter=T.LinearFilter;tx.generateMipmaps=true;tx.anisotropy=ani;tx.needsUpdate=true;if(gl)gl.initTexture(tx);
+  for(let i=0;i<j.ly.length;i++){const[o,l]=j.ly[i],im=await createImageBitmap(new Blob([new Uint8Array(b,o0+o,l)],{type:'image/webp'}),{resizeWidth:L,resizeHeight:L,premultiplyAlpha:'none'});x.clearRect(0,0,L,L);x.drawImage(im,0,0);im.close();px.set(x.getImageData(0,0,L,L).data,i*L*L*4);}
+  const tx=new T.DataArrayTexture(px,L,L,D);tx.colorSpace=T.SRGBColorSpace;tx.wrapS=tx.wrapT=T.RepeatWrapping;tx.minFilter=T.LinearMipmapLinearFilter;tx.magFilter=T.LinearFilter;tx.generateMipmaps=true;tx.anisotropy=ani;tx.onUpdate=()=>{tx.image.data=tx.onUpdate=null;};tx.needsUpdate=true;if(gl)gl.initTexture(tx);
   const GE=new Map(),de=(q,C,o,n)=>new C(b,o0+o,n);
   const geo=q=>{let g=GE.get(q);if(g)return g;g=new T.BufferGeometry();const p=de(q,Uint16Array,q.p,q.c*3),P=new Float32Array(q.c*3),u=q.u!=null?de(q,Uint16Array,q.u,q.c*2):new Uint16Array(q.c*2),U=new Float32Array(q.c*2);for(let i=0;i<q.c*3;i++)P[i]=q.m[i%3]+p[i]/65535*q.s[i%3];for(let i=0;i<q.c*2;i++)U[i]=q.um[i%2]+u[i]/65535*q.us[i%2];
     g.setAttribute('position',new T.BufferAttribute(P,3));g.setAttribute('normal',new T.BufferAttribute(de(q,Int8Array,q.n,q.c*3),3,true));g.setAttribute('uv',new T.BufferAttribute(U,2));g.setAttribute('color',new T.BufferAttribute(de(q,Uint8Array,q.k,q.c*3),3,true));g.setAttribute('x',new T.BufferAttribute(de(q,Uint8Array,q.x,q.c*(q.xn||2)),q.xn||2));
