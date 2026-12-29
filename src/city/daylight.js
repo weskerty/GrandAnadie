@@ -288,7 +288,7 @@
      const low=smooth(alt,-1.2,3.2)
      const air=1-.91*cloud*cloud-.07*cloud
      const direct=low*air*(1-.29*haze)*(.68+.32*smooth(alt,0,29))
-     const silver=.149*smooth(-alt,1,9)*(1-.78*cloud)
+     const silver=.46*smooth(-alt,1,9)*(1-.78*cloud)
      // A very shallow key produces unstable page-long shadows. Fade to a
      // dim moon key only after the last direct sunlight has disappeared.
      sunDir.copy(alt< -1.2?moon:solar)
@@ -343,6 +343,7 @@
          density=mix(density,Math.min(density,coast),channel)
        }
        f.density=priorDensity=Math.hypot(density*(.94-.146*aerial-.12*night),humidity)
+       if(k.renderer)k.renderer.toneMappingExposure=1.1+.62*night*(1-interior)
        if(k.eco&&k.renderer?.toneMapping===T.ACESFilmicToneMapping)displayFog(f.color,fog,k.renderer.toneMappingExposure)
        else f.color.copy(fog)
      }
@@ -384,9 +385,9 @@
      // Open the street shadows after sunset. A gentler response aloft
      // preserves separation between dark roofs and illuminated windows.
      const nightFill=night*(1-interior)*(1-.61*aerial)
-     hemi.intensity=(k.eco?1.184:.922)*(1-.169*aerial+.57*weather+.08*interior+.79*nightFill)
+     hemi.intensity=(k.eco?1.184:.922)*(1-.169*aerial+.57*weather+.08*interior+3.3*nightFill)
      if(state.tintProbe){
-       const spec=.818-.143*aerial+.11*weather+.37*nightFill
+       const spec=.818-.143*aerial+.11*weather+2.1*nightFill
        state.tintProbe(skyLight.r*spec+interior*.33*night,skyLight.g*spec+interior*.29*night,skyLight.b*spec+interior*.23*night)
      }
    }

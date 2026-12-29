@@ -11,7 +11,7 @@ export function material(tx,o={}){
 vec3 c=vC*vC*t.rgb;c=mix(c,c*uPi,pi);c=mix(c,vec3(.03,.027,.025),clamp(uDa*(.35+.65*step(.45,hz(vO*9.))),0.,.97));if(vi>.5)c*=.25;diffuseColor.rgb=c;${o.vidrio?'diffuseColor.a=.62;':''}`)
       .replace('#include <roughnessmap_fragment>','float roughnessFactor=vX.z>.5?vX.z/255.:mix(.8,.38,br);if(pi>.5)roughnessFactor=clamp(roughnessFactor,.2,.34);if(vi>.5)roughnessFactor=.07;roughnessFactor=mix(roughnessFactor,.9,min(1.,uDa));')
       .replace('#include <metalnessmap_fragment>','float metalnessFactor=vX.z>.5?vX.w/255.:0.;if(pi>.5)metalnessFactor=max(metalnessFactor,.12);if(vi>.5)metalnessFactor=0.;')
-      .replace('#include <emissivemap_fragment>','totalEmissiveRadiance+=c*em*max(0.,.35+uK*1.6+uLu);');};
+      .replace('#include <emissivemap_fragment>','totalEmissiveRadiance+=c*em*max(0.,.35+uK*1.6+uLu);');window.walk.k.night?.ground?.(s);};
   if(!o.vidrio)window.walk.k.inMotion?.(m);return m;
 }
 export async function PK1(url,{lado=512,ani=4,gl}={}){
