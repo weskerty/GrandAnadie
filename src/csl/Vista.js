@@ -13,7 +13,7 @@ export async function VI1(w,M,nivel,av=()=>{}){
   const mR=new Map(),MR=P=>{if(!mR.has(P))mR.set(P,material(P.tx,{doble:1}));return mR.get(P);};
   const q0=new T.Quaternion(),eu=new T.Euler(0,0,0,'YXZ'),v1=new T.Vector3(),v2=new T.Vector3(),v3=new T.Vector3(),mx=new T.Matrix4(),z1=new T.Vector3(0,0,1);const GI={...MO.gente,...MO.vecinos},IA=MO.armas;
 
-  const RO=Array.from({length:NH},()=>[0,0,0]),MZ=Array.from({length:NH},()=>new T.Matrix4()),mt=new T.Matrix4();
+  const RO=Array.from({length:NH},()=>[0,0,0]),mt=new T.Matrix4();
   const OY=[0,0],PS=[];const arma=(j,U)=>{for(let i=0;i<NH;i++){const[a,b,c]=RO[i],p=j[i];mt.makeRotationFromEuler(eu.set(a,b,c));const e=mt.elements;e[12]=p[0]-e[0]*p[0]-e[4]*p[1]-e[8]*p[2];e[13]=p[1]-e[1]*p[0]-e[5]*p[1]-e[9]*p[2];e[14]=p[2]-e[2]*p[0]-e[6]*p[1]-e[10]*p[2];if(PADRE[i]<0){e[12]+=OY[0];e[13]+=OY[1];U[i].copy(mt);}else U[i].multiplyMatrices(U[PADRE[i]],mt);}};
   const P0=(i,a,b=0,c=0)=>{const r=RO[i];r[0]=a;r[1]=b;r[2]=c;};
   const SI=(mo,mi)=>[[0,0],[1,0],[2,mo?.42:-.06],[3,mo?-.3:0,mi],[4,-1.05,-.12],[5,-.35],[7,-1.05,.12],[8,-.35],[10,mo?-1.15:-1.45,.14],[11,mo?1.5:.55],[12,0],[13,mo?-1.15:-1.45,-.14],[14,mo?1.5:.6],[15,0]],sm=x=>x*x*(3-2*x),sienta=(mo,mi,f)=>{OY[0]*=1-f;OY[1]*=1-f;for(const[i,a,b=0]of SI(mo,mi)){const r=RO[i];r[0]+=(a-r[0])*f;r[1]+=(b-r[1])*f;r[2]*=1-f;}};
@@ -98,8 +98,8 @@ export async function VI1(w,M,nivel,av=()=>{}){
   X.dibuja=(dt,P,V)=>{uK.value=k0.daylight?.night||0;pm.uniforms.b.value=1-uK.value*.86;pm.uniforms.h.value=R.domElement.height*.8;fru.setFromProjectionMatrix(mx.multiplyMatrices(CA.projectionMatrix,CA.matrixWorldInverse));
     for(const g of LGR)g.visible=hypot(g.position.x-CA.position.x,g.position.z-CA.position.z)<140;if(X.tl)X.tl.value+=dt;
     for(const p of P)X.persona(p,dt);for(const v of V)X.auto(v,dt);barre();
-    let n=0;for(let i=TZ.length-1;i>=0;i--){const q=TZ[i];q.t+=dt*260;if(q.t>q.d){TZ.splice(i,1);continue;}const f=q.t/q.d,l=min(7,q.d*.5);v1.set(q.b[0]-q.a[0],q.b[1]-q.a[1],q.b[2]-q.a[2]).normalize();q0.setFromUnitVectors(z1,v1);bm.setMatrixAt(n++,mx.compose(v2.set(q.a[0]+(q.b[0]-q.a[0])*f,q.a[1]+(q.b[1]-q.a[1])*f,q.a[2]+(q.b[2]-q.a[2])*f),q0,v3.set(.028,.028,l)));}bm.count=n;bm.instanceMatrix.needsUpdate=true;
-    for(let i=0;i<N;i++){const q=PT[i];if(!q)continue;q.t-=dt;if(q.t<=0){PT[i]=null;pp[i*3]=pp[i*3+1]=pp[i*3+2]=1e9;continue;}const f=Math.exp(-q.fr*dt);q.s+=q.cr*dt;q.v[1]-=q.gv*dt;for(let k=0;k<3;k++){q.v[k]*=f;q.p[k]+=q.v[k]*dt;pp[i*3+k]=q.p[k];pc[i*4+k]=q.c[k];}pc[i*4+3]=q.a*min(1,q.t/q.T*1.5);ps[i]=q.s;}for(const k in pg.attributes)pg.attributes[k].needsUpdate=true;
+    let n=0;for(let i=TZ.length-1;i>=0;i--){const q=TZ[i];q.t+=dt*260;if(q.t>q.d){TZ.splice(i,1);continue;}const f=q.t/q.d,l=min(7,q.d*.5);v1.set(q.b[0]-q.a[0],q.b[1]-q.a[1],q.b[2]-q.a[2]).normalize();q0.setFromUnitVectors(z1,v1);bm.setMatrixAt(n++,mx.compose(v2.set(q.a[0]+(q.b[0]-q.a[0])*f,q.a[1]+(q.b[1]-q.a[1])*f,q.a[2]+(q.b[2]-q.a[2])*f),q0,v3.set(.028,.028,l)));}if(bm.visible=!!(bm.count=n))bm.instanceMatrix.needsUpdate=true;pt.visible=false;
+    for(let i=0;i<N;i++){const q=PT[i];if(!q)continue;pt.visible=true;q.t-=dt;if(q.t<=0){PT[i]=null;pp[i*3]=pp[i*3+1]=pp[i*3+2]=1e9;continue;}const f=Math.exp(-q.fr*dt);q.s+=q.cr*dt;q.v[1]-=q.gv*dt;for(let k=0;k<3;k++){q.v[k]*=f;q.p[k]+=q.v[k]*dt;pp[i*3+k]=q.p[k];pc[i*4+k]=q.c[k];}pc[i*4+3]=q.a*min(1,q.t/q.T*1.5);ps[i]=q.s;}if(pt.visible)for(const k in pg.attributes)pg.attributes[k].needsUpdate=true;
   };
   X.pantalla=(p,s)=>{v1.set(...p).project(CA);v2.set(...p).sub(CA.position);s.a=v2.dot(CA.getWorldDirection(v3))>0;s.x=(v1.x*.5+.5)*innerWidth;s.y=(.5-v1.y*.5)*innerHeight;s.v=s.a&&abs(v1.x)<1&&abs(v1.y)<1;return s;};
   return X;

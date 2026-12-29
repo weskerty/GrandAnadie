@@ -35,11 +35,11 @@ const rueda=(o,m,h)=>{
     const zf=R[0][2],zr=R[nr-1][2],ba=zf-zr,am=.62/(1+au*au/(mo?260:420));let di=ta?0:am*v.s;
     if(!ta&&!mo&&au>3.5&&!m.f){const e=CL(atan2(l+zf*w,au),-.55,.55)*sg;di=CL(di-CL(atan2(l,au),-.5,.5)*(abs(m.s||0)>.2&&m.s*l>0?0:.5),e-.15,e+.15);}
     if(mo&&au>3){const q=mu*.95*ba/(u*u);di=CL(di,-q,q);}
-    const ce=CL(g*(fr?.25:A/mu),-.6,.6),rt=m.f?.42:sqrt(1-ce*ce)*1.13,cd=cos(di*sg),sd=sin(di*sg),my=F.cy,pl=mo?1:.3;let X=0,Y=0,Z=0;
+    const ce=CL(g*(fr?.25:A/mu),-.6,.6),rt=m.f?.42:sqrt(1-ce*ce)*1.13,cd=cos(di*sg),sd=sin(di*sg),my=F.cy,pl=mo?1:.3;
     for(let i=0;i<nr;i++){const n=o.n[i];if(!n)continue;const z=R[i][2],de=z>0&&!ta,la=l+(ta?0:w*z),k=ma/nr,pe=n/N*ca,c=vc.wheelContactPoint(i);let fy;
       if(ta)fy=-CL(la*k*min(1,h*9)/h,-mu*n/GV*.75,mu*n/GV*.75);else{const al=de?la*cd-abs(u)*sd:la,fm=mu*n/GV*(de?1:rt);fy=-sign(al)*min(abs(fm*(mo?min(1,abs(al)*7):ft(atan2(la,max(au,.01))-(de?di*sg:0)))),abs(al)*k*(mo?.7:.62)/h);}
       const fx=ma*ax*pe-(de?sd*fy:0),cx=de?fy*cd:fy,nn=vc.wheelContactNormal(i)||UY,j=s[0]*nn.x+s[1]*nn.y+s[2]*nn.z,e=1/sqrt(max(.2,1-j*j)),B=[f[0]*fx+(s[0]-nn.x*j)*e*cx,f[1]*fx+(s[1]-nn.y*j)*e*cx,f[2]*fx+(s[2]-nn.z*j)*e*cx];
-      rb.applyImpulseAtPoint(v3(B[0]*h,B[1]*h,B[2]*h),p3(c.x+U[0]*my*pl,c.y+U[1]*my*pl,c.z+U[2]*my*pl),true);Y+=fy;}
+      rb.applyImpulseAtPoint(v3(B[0]*h,B[1]*h,B[2]*h),p3(c.x+U[0]*my*pl,c.y+U[1]*my*pl,c.z+U[2]*my*pl),true);}
     const q3=rb.angvel(),wu=mo?q3.y:q3.x*U[0]+q3.y*U[1]+q3.z*U[2];let t=0;if(ta)t=((abs(g)<.1&&au<.3&&!m.s?0:v.s*1.15*(u<-1?-1:1))-wu)*min(1,h*8)*min(1,ca);else t=-wu*(au<2&&!mo?min(1,h*3):CL(au*.05-.2,.2,1.1)*h);
     if(mo){const co=v.oc[0]&&!v.oc[0].muerto&&!v.roto,ob=co?-CL(atan2(w*u,9.8)*.8,-.6,.6):!v.cd&&au<1.5?.2:null,wf=q3.x*f[0]+q3.y*f[1]+q3.z*f[2];if(co)v.cd=0;if(ob!=null){const e=CL((v.ro-ob)*(co?9:4),-5,5)-wf,ws=q3.x*s[0]+q3.z*s[2];q3.x+=f[0]*e-s[0]*ws*h*3;q3.z+=f[2]*e-s[2]*ws*h*3;}else v.cd=1;}
     if(mo)q3.y+=t;else{q3.x+=U[0]*t;q3.y+=U[1]*t;q3.z+=U[2]*t;}rb.setAngvel(q3,true);
@@ -69,7 +69,7 @@ const heli=(o,m,h)=>{
 const avion=(o,m,h)=>{
   const{v,T,rb,f,u:U}=o,kv=T.kv,V=rb.linvel();
   if(v.roto){if(v.q){v.o=null;v.q=null;}V.y-=GV*h;v.v=0;if(v.y<M.agua(v.x,v.z)){V.x*=.96;V.y*=.95;V.z*=.96;}rb.setLinvel(V,true);return;}
-  if(!v.o){const wa=M.agua(v.x,v.z),pi=v.piso=M.piso(v.x,v.y,v.z,.9);let u=V.x*f[0]+V.y*f[1]+V.z*f[2];let to=0;o.vc.updateVehicle(h,undefined,0xffff0001);for(let i=0;i<3;i++)to+=o.vc.wheelIsInContact(i)?1:0;v.aire=!to;V.y=rb.linvel().y;v.hun=wa>v.y+2;v.s=m.s||0;v.mo=CL(u/60+(m.g>0?.4:.15),0,1);v.q=null;V.y-=GV*h;v.v=u;
+  if(!v.o){const wa=M.agua(v.x,v.z);v.piso=M.piso(v.x,v.y,v.z,.9);let u=V.x*f[0]+V.y*f[1]+V.z*f[2];let to=0;o.vc.updateVehicle(h,undefined,0xffff0001);for(let i=0;i<3;i++)to+=o.vc.wheelIsInContact(i)?1:0;v.aire=!to;V.y=rb.linvel().y;v.hun=wa>v.y+2;v.s=m.s||0;v.mo=CL(u/60+(m.g>0?.4:.15),0,1);v.q=null;V.y-=GV*h;v.v=u;
     if(!v.aire){let n=u+((m.g>0?17*m.g*(kv<1?.8:1):0)-(m.g<0?24:1.2)*sign(u)*(abs(u)>.2))*h;if(m.g<0&&n<.4)n=max(-4,n-6*h);if(m.f&&!m.g&&abs(n)<1)n=0;const w=v.w=v.s*CL(abs(n)/4,0,1)*.7/(1+abs(n)/38)*sign(n||1),l=V.x*o.s[0]+V.z*o.s[2],k=1-exp(-6*h),q=rb.angvel();V.x+=f[0]*(n-u)-o.s[0]*l*k;V.y+=f[1]*(n-u);V.z+=f[2]*(n-u)-o.s[2]*l*k;q.y+=(w-q.y)*min(1,h*12);rb.setAngvel(q,true);u=v.v=n;}
     rb.setLinvel(V,true);const vd=kv<1?52:78,D=m.D;if(u>vd&&(D&&D[1]>-.06||u>vd*1.35)){v.o=nuevo(v.x,v.y+.4,v.z,v.yaw,u/kv);v.o.v[1]=7;const a=-.09;v.o.q=[sin(a/2)*cos(v.yaw/2),cos(a/2)*sin(v.yaw/2),-sin(a/2)*sin(v.yaw/2),cos(a/2)*cos(v.yaw/2)];v.o.mo=1;v.te=1.6;rb.setLinvel(v3(V.x,7*kv,V.z),true);}return;}
   const O=v.o,D=m.D,e=v.e||(v.e={x:0,y:0,z:0}),q=o.q;O.p[0]=v.x;O.p[1]=v.y;O.p[2]=v.z;O.v[0]=V.x/kv;O.v[1]=V.y/kv;O.v[2]=V.z/kv;if(!(v.te>1.5))O.q=[q.x,q.y,q.z,q.w];

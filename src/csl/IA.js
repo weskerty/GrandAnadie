@@ -1,5 +1,5 @@
 /*! GrandAnadie - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
-import{VT,AR,POL,ROB,MAS,TRA,COL}from'./Datos.js';
+import{VT,AR,POL,ROB,MAS}from'./Datos.js';
 import{anda,mueve,CL,AN}from'./Fisica.js';
 const PEA=['furra','eric','v0a','v2b','v4a','v6a','v8b','furra','hueso'];
 const{sin,cos,PI,abs,min,max,hypot,atan2,random:RN}=Math,EL=a=>a[RN()*a.length|0],MV={x:0,z:0},CT={g:0,s:0};
@@ -14,10 +14,9 @@ export function IA1(J){
   const borde=(d0,d1,ve)=>{const y=J.yo;for(let i=0;i<9;i++){const a=RN()*2*PI,d=d0+RN()*(d1-d0),x=y.x+sin(a)*d,z=y.z+cos(a)*d;if(!ve&&d<120&&vis(x,z))continue;const c=K.calle(x,z);if(!c||hypot(c.x-y.x,c.z-y.z)<d0*.7||!ve&&vis(c.x,c.z)&&hypot(c.x-y.x,c.z-y.z)<120)continue;return c;}return null;};
   I.borde=borde;
   const peaton=()=>{const c=borde(26,105);if(!c)return;let[a,b]=c.s;if(RN()<.5)[a,b]=[b,a];const l=RN()<.5?1:-1,o=c.w/2+1.25,[ox,oz]=lad(a,b,o*l),pe=RN()<.4;const x=c.x+ox,z=c.z+oz,p=J.nuevoP(pe?EL(MAS):EL(PEA),x,0,z);p.y=M.piso(x,M.C.alto(x,z)+3,z,.7);p.ia={k:'c',a,b,l,o,v:pe?1.8:1.15+RN()*.55,br:RN()<.3,ar:pe?0:RN()<.1?EL(['m9','cuchi1','bate','m1917','uzi','machete']):0,t:0};p.yaw=atan2(NX[b]-NX[a],NZ[b]-NZ[a]);p.pes=pe;p.hp=p.hm=pe?25:70;p.din=pe?0:5+RN()*90|0;};
-  const transito=()=>{const c=borde(70,170);if(!c)return;let[a,b]=c.s;if(RN()<.5)[a,b]=[b,a];const w=c.w,[ox,oz]=lad(a,b,-(w>7?w/4:1.6)),x=c.x+ox,z=c.z+oz;for(const v of V.values())if(hypot(v.x-x,v.z-z)<16)return;const t=RN()<.05?'patrulla':EL(TRA);if((t==='bus'||t==='camion')&&w<8)return;const v=J.nuevoV(t,x,M.piso(x,M.C.alto(x,z)+4,z,.8),z,atan2(NX[b]-NX[a],NZ[b]-NZ[a]));v.vx=sin(v.yaw)*7;v.vz=cos(v.yaw)*7;const q=J.nuevoP(t==='patrulla'?EL(POL):EL(PEA),x,v.y,z);q.din=10+RN()*120|0;q.ia={k:'c',a,b,l:1,o:w/2+1.2,v:1.4,br:RN()<.35,ar:t==='patrulla'?'m9':RN()<.12?EL(['m9','uzi','bate']):0,t:0};if(t==='patrulla'){q.po=1;q.ia.k='p';}J.sube(q,v,0);v.ia={a,b,mv:8+RN()*5+(w>8?3:0),t:0};if(t==='bus')for(let i=1;i<4;i++){const e=J.nuevoP(EL(PEA),x,v.y,z);e.ia={k:'c',a,b,l:1,o:w/2+1.2,v:1.3,t:0};J.sube(e,v,i*2);}};
   const parado=()=>{const c=borde(60,140);if(!c||c.w<5.5||c.w>14)return;const[a,b]=c.s,s=RN()<.5?1:-1,[ox,oz]=lad(a,b,s*(c.w/2+.2)),x=c.x+ox,z=c.z+oz;if(hypot(NX[a]-x,NZ[a]-z)<14||hypot(NX[b]-x,NZ[b]-z)<14)return;for(const v of V.values())if(hypot(v.x-x,v.z-z)<9)return;const y=atan2(NX[b]-NX[a],NZ[b]-NZ[a]),v=J.nuevoV(EL(['sedan','hatch','suv','moto','sedan','van','camioneta','super']),x,M.piso(x,M.C.alto(x,z)+4,z,.8),z,s>0?y+PI:y);v.par=1;};
-  let ts=0;I.puebla=dt=>{if((ts-=dt)>0||!J.yo)return;ts=.22;const y=J.yo;if(y.y>260||y.y<-60)return;const n=J.nivel,ce=1+J.cerca(260),TP=[4,7,9][n]/ce,TV=0;let a=0,b=0,c=0;
-    for(const p of P.values())if(p.mio&&p.ia&&!p.po&&!p.sen)a++;for(const v of V.values())if(v.mio){if(v.ia)b++;else if(v.par)c++;}if(a<TP)peaton();if(!c&&RN()<.02)parado();
+  let ts=0;I.puebla=dt=>{if((ts-=dt)>0||!J.yo)return;ts=.22;const y=J.yo;if(y.y>260||y.y<-60)return;const n=J.nivel,ce=1+J.cerca(260),TP=[4,7,9][n]/ce;let a=0,c=0;
+    for(const p of P.values())if(p.mio&&p.ia&&!p.po&&!p.sen)a++;for(const v of V.values())if(v.mio&&!v.ia&&v.par)c++;if(a<TP)peaton();if(!c&&RN()<.02)parado();
     for(const p of[...P.values()]){if(!p.mio||!p.ia||p.sen)continue;const d=hypot(p.x-y.x,p.z-y.z);if(d>(p.po?230:135)||p.muerto&&performance.now()-p.muerto>(d>30&&!vis(p.x,p.z)?6000:25000))J.quitaP(p);}
     for(const v of[...V.values()]){if(!v.mio||v.fijo&&!v.roto)continue;const d=hypot(v.x-y.x,v.z-y.z),oc=v.oc.some(o=>o&&!o.ia);if(oc)continue;if(d>(v.ia?210:v.usado?420:260)&&J.lejos(v,170)||v.roto&&performance.now()-v.roto>24000&&(d>45||!vis(v.x,v.z)))J.quitaV(v);}
   };
@@ -28,11 +27,11 @@ export function IA1(J){
   const objetivo=p=>{const y=J.yo;return y&&!y.muerto&&!y.det?y:null;};
   I.asusta=(x,z,r,de)=>{for(const p of P.values()){if(!p.mio||!p.ia||p.po||p.muerto)continue;const d=hypot(p.x-x,p.z-z);if(d>r||p.sen)continue;if(p.ia.k==='a')continue;p.ia.k=p.pes||RN()<.82||d>14?'h':'x';p.ia.t=8+RN()*9;p.ia.x=x;p.ia.z=z;}for(const v of V.values())if(v.mio&&v.ia&&hypot(v.x-x,v.z-z)<r*.8&&!v.po)v.ia.hu=7+RN()*6;};
   I.herido=(p,a)=>{if(p.muerto||!p.ia||p.po)return;const y=J.yo;if(a===y&&p.ia.br&&!p.pes){p.ia.k='a';p.ia.t=25;if(p.ia.ar)p.ar=p.ia.ar;if(p.sen)J.baja(p);}else{p.ia.k='h';p.ia.t=14;p.ia.x=a?a.x:p.x;p.ia.z=a?a.z:p.z;}};
-  const pie=(p,dt)=>{const i=p.ia,y=objetivo(p);i.t-=dt;p.ap=0;p.manos=0;
+  const pie=(p,dt)=>{const i=p.ia,y=objetivo(p);i.t-=dt;p.ap=p.manos=p.aga=p.bai=0;
     if(i.k==='a'){if(!y||i.t<0||hypot(y.x-p.x,y.z-p.z)>90){i.k='c';p.ar='punos';return;}const d=hypot(y.x-p.x,y.z-p.z),A=AR[p.ar]||AR.punos;if(A.g>1){mira(p,y,dt);if(d>26)hacia(p,y.x,y.z,4,dt,1);else quieto(p,dt);if(d<60&&J.ve(p,y))tira(p,y,dt,.09);}else if(d>1.5)hacia(p,y.x,y.z,5.2,dt,1);else{mira(p,y,dt);quieto(p,dt);if((p.ce=(p.ce||0)-dt)<0){p.ce=.75+RN()*.4;J.pega(p,y,A);}}return;}
     if(i.k==='h'){const a=atan2(p.x-i.x,p.z-i.z)+sin(p.ra*9+performance.now()/1900)*.7+(p.atas>.4?1.6:0);hacia(p,p.x+sin(a)*9,p.z+cos(a)*9,p.pes?6.5:5.4,dt);if(i.t<0){i.k='c';const c=K.calle(p.x,p.z);if(c)[i.a,i.b]=c.s;}return;}
-    if(i.k==='x'){p.aga=1;p.manos=1;quieto(p,dt);if(i.t<0){i.k='c';p.aga=0;}return;}
-    if(i.k==='b'){p.bai=1;quieto(p,dt);if(i.t<0){p.bai=0;i.k='c';}return;}
+    if(i.k==='x'){p.aga=1;p.manos=1;quieto(p,dt);if(i.t<0)i.k='c';return;}
+    if(i.k==='b'){p.bai=1;quieto(p,dt);if(i.t<0)i.k='c';return;}
     if(i.k==='q'){quieto(p,dt);if(i.t<0)i.k='c';return;}
     const c=J.yo;if(c&&!c.sen&&c.ap&&c.ap>.5&&!p.pes&&p.dc<14&&hypot(c.x-p.x,c.z-p.z)<11&&abs(AN(atan2(p.x-c.x,p.z-c.z)-c.yaw))<.16){i.k=i.br&&i.ar?'a':'x';i.t=i.k==='a'?20:6;if(i.k==='a')p.ar=i.ar;return;}
     let[ox,oz]=lad(i.a,i.b,i.o*i.l),tx=NX[i.b]+ox,tz=NZ[i.b]+oz;if(hypot(tx-p.x,tz-p.z)<2.4||p.atas>2.5){const n=p.atas>2.5?i.a:sig(i.a,i.b);if(p.atas>2.5)i.l*=-1;p.atas=0;i.a=i.b;i.b=n;i.o=an(i.a,n)/2+1.25;if(RN()<.12){i.k=RN()<.3?'b':'q';i.t=3+RN()*6;}}
@@ -63,7 +62,7 @@ export function IA1(J){
     const lj=A.g===4?13:p.rob?20:24;if(i.ve&&d<A.al*.8){mira(p,y,dt);if(d>lj)hacia(p,y.x,y.z,4.4,dt,1);else if(d<6&&!p.rob&&!y.sen&&e<3&&y.vel<.5){hacia(p,y.x,y.z,2.5,dt,1);if(d<1.8)J.arresta(dt);}else{const q=sin(performance.now()/1300+p.ra*7);if(abs(q)>.55){const a=p.yaw+PI/2*Math.sign(q),w=p.yaw;hacia(p,p.x+sin(a)*3,p.z+cos(a)*3,2.4,dt,1);p.yaw=w;}else quieto(p,dt);}mira(p,y,dt,9);tira(p,y,dt,(p.rob?.05:.085)+min(.08,y.vel*.006)+(y.sen?.03:0));}
     else hacia(p,(i.ux??y.x)+(p.atas>.6?sin(p.ra*40+performance.now()/900)*14:0),(i.uz??y.z)+(p.atas>.6?cos(p.ra*40+performance.now()/900)*14:0),5.4,dt,1);
   };
-  const patrulla=(v,dt)=>{const y=objetivo(),T=VT[v.t],p=v.oc[0],e=J.est;if(!y||!e){if(!v.lib){v.lib=1;v.sir=0;const c=K.calle(v.x,v.z);if(c&&(T.k==='c'||T.k==='m')){v.ia={a:c.s[0],b:c.s[1],mv:10};v.pol=0;return;}}if(T.k==='h'){mueve(M,v,{on:1,y:.8,u:.4,s:0},dt);if(hypot(v.x-J.yo.x,v.z-J.yo.z)>260)J.quitaV(v);}else mueve(M,v,{g:0,s:0,f:1},dt);if(T.k==='t'||T.k==='r')if(v.dc>90)J.quitaV(v);return;}
+  const patrulla=(v,dt)=>{const y=objetivo(),T=VT[v.t],e=J.est;if(!y||!e){if(!v.lib){v.lib=1;v.sir=0;const c=K.calle(v.x,v.z);if(c&&(T.k==='c'||T.k==='m')){v.ia={a:c.s[0],b:c.s[1],mv:10};v.pol=0;return;}}if(T.k==='h'){mueve(M,v,{on:1,y:.8,u:.4,s:0},dt);if(hypot(v.x-J.yo.x,v.z-J.yo.z)>260)J.quitaV(v);}else mueve(M,v,{g:0,s:0,f:1},dt);if(T.k==='t'||T.k==='r')if(v.dc>90)J.quitaV(v);return;}
     const dx=y.x-v.x,dz=y.z-v.z,d=hypot(dx,dz);if((v.vt=(v.vt||0)-dt)<0){v.vt=.4;v.ve=d<170&&M.ve({x:v.x,y:v.y+1.4,z:v.z},{x:y.x,y:y.y+.6,z:y.z},.6);if(v.ve)J.visto();}
     if(T.k==='h'){const a=performance.now()/7000+v.ra*6,ox=y.x+sin(a)*38,oz=y.z+cos(a)*38,ex=ox-v.x,ez=oz-v.z,s=sin(v.yaw),c=cos(v.yaw),af=ex*s+ez*c,al=ex*c-ez*s,ht=max(y.y+26,M.C.alto(v.x,v.z)+30);const gi=AN(atan2(dx,dz)-v.yaw);mueve(M,v,{on:1,s:CL(gi*2,-1,1),y:CL(af*.05-(v.v||0)*.04,-1,1),x:CL(al*.05,-1,1),u:CL((ht-v.y)*.16,-1,1)},dt);if(M.C.alto(v.x,v.z)+14>v.y)v.vy=max(v.vy,5);if(v.ve&&abs(gi)<.3){v.ce=(v.ce??1.5)-dt;if(v.ce<0){v.rf=(v.rf||0)+1;v.ce=v.rf%9===0?1.6:.12;J.canon(v,0,y);}if((v.cm=(v.cm??7)-dt)<0){v.cm=9+RN()*5;if(e>4)J.canon(v,1,y);}}return;}
     if(T.k==='r'||T.k==='t'){const gi=AN(atan2(dx,dz)-v.yaw),r=T.k==='r';v.ty=AN((v.ty||0)+CL(AN(gi-(v.ty||0)),-dt*1.1,dt*1.1));mueve(M,v,{g:d>(r?9:26)?1:0,s:CL(gi*2+(v.im>1?1:0),-1,1),t:d>25},dt);if(v.im>2)v.re=1;if(v.ve){if(r){if(abs(gi)<.35&&(v.ce=(v.ce??1)-dt)<0){v.rf=(v.rf||0)+1;v.ce=v.rf%16===0?1.5:.075;J.canon(v,0,y);}}else if(abs(AN(gi-v.ty))<.12&&(v.ce=(v.ce??3)-dt)<0){v.ce=4.2+RN()*2;J.canon(v,1,y);}}return;}

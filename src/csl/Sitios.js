@@ -1,5 +1,5 @@
 /*! GrandAnadie - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
-const{hypot,abs,atan2,PI}=Math;
+const{hypot,atan2,PI}=Math;
 const TB=[
   ['hogar','o','🏠','Tu casa',-376,-3828],['hogar2','o','🏠','Tu casa',30,-60],
   ['arma0','a','🔫','Tienda de armas',-640,-4840],['arma1','a','🔫','Tienda de armas',60,150],['arma2','a','🔫','Tienda de armas',-900,-7800],['arma3','a','🔫','Tienda de armas',300,-2300],['arma4','a','🔫','Tienda de armas',-500,1500],

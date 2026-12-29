@@ -61,8 +61,8 @@ export function SL_R1(o){
       const m=JSON.stringify(['EVENT',v]);
       if(f){
         let n=u.length,k=0;
-        const t=setTimeout(()=>{if(!k)f(2);},12000);
-        EO.set(v.id,a=>{if(a){if(!k++){clearTimeout(t);f(1);}}else if(!--n&&!k){clearTimeout(t);f(2);}});
+        setTimeout(()=>{EO.delete(v.id);if(!k)f(2);},12000);
+        EO.set(v.id,a=>{if(a){if(!k++)f(1);}else if(!--n&&!k)k=f(2)||1;});
       }
       u.forEach(x=>{const r=f?P.c(x):RL.get(x);if(!r)return;if(r.o)r.w.send(m);else if(f)r.q.push(m);});
     },

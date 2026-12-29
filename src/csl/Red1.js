@@ -1,7 +1,7 @@
 /*! GrandAnadie - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 import{VT,AR,ARI,TIP,MODS,COL}from'./Datos.js';
 import{CL,AN}from'./Fisica.js';
-const{sin,cos,PI,abs,min,max,hypot,exp,random:RN}=Math,RS=36,fin=Number.isFinite;
+const{sin,cos,abs,min,max,hypot,exp}=Math,RS=36,fin=Number.isFinite;
 export function NT1(J){
   const{P,V,GE}=J,X=J.X,M=J.M,N={},B=new DataView(new ArrayBuffer(9+RS*30));let n0=0;
   const esc=(e,o)=>{const p=!e.t,i16=(k,v)=>B.setInt16(o+k,CL(v,-32767,32767));B.setUint32(o,e.id);B.setUint8(o+4,p?0:1);B.setUint8(o+5,p?MODS.indexOf(e.m):TIP.indexOf(e.t));B.setFloat32(o+6,e.x);B.setFloat32(o+10,e.y);B.setFloat32(o+14,e.z);i16(18,AN(e.yaw)*1e4);i16(20,(p?e.pit||0:e.pi||0)*1e4);i16(22,p?0:AN(e.q?Math.atan2(2*(e.q[3]*e.q[2]+e.q[0]*e.q[1]),1-2*(e.q[0]**2+e.q[2]**2)):e.ro||0)*1e4);const n=performance.now();

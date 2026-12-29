@@ -32,6 +32,6 @@ export class Trapo{
     const gi=(i,a,c,P)=>{const A=v[5].set(b[c][0]-b[a][0],b[c][1]-b[a][1],b[c][2]-b[a][2]).transformDirection(P),B=v[6].set(p[c].x-p[a].x,p[c].y-p[a].y,p[c].z-p[a].z).normalize();U[i].makeRotationFromQuaternion(this.k.setFromUnitVectors(A,B)).multiply(this.M[1].extractRotation(P));fija(U[i],b[a],p[a]);};
     const n=this.it.j[3];{const A=v[5].set(b[4][0]-n[0],b[4][1]-n[1],b[4][2]-n[2]).transformDirection(U[2]),N=v[7].set(...n).applyMatrix4(U[2]),B=v[6].set(p[4].x-G.x-N.x,p[4].y-G.y-N.y,p[4].z-G.z-N.z).normalize();U[3].makeRotationFromQuaternion(this.k.setFromUnitVectors(A,B)).multiply(this.M[1].extractRotation(U[2]));fija(U[3],n,{x:N.x+G.x,y:N.y+G.y,z:N.z+G.z});}
     gi(4,2,5,U[2]);gi(5,5,7,U[4]);gi(7,3,6,U[2]);gi(8,6,8,U[7]);gi(10,0,9,U[0]);gi(11,9,11,U[10]);gi(13,1,10,U[0]);gi(14,10,12,U[13]);
-    for(const[i,k,q]of[[6,5,7],[9,8,8],[12,11,11],[15,14,12]]){U[i].copy(U[k]);}
+    for(const[i,k]of[[6,5],[9,8],[12,11],[15,14]]){U[i].copy(U[k]);}
   }
 }
