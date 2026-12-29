@@ -1889,6 +1889,10 @@ window.CityTraffic=function CityTraffic(k){
   const a=q.r.vehicles,i=a.indexOf(q)
   if(i>=0)a.splice(i,1)
  }
+ function quita(q){
+  if(drivers.has(q))remove(q)
+  parked.delete(q);deckLots.delete(q)
+ }
  function clear(group){
   const list=owners.get(group)
   if(!list)return
@@ -3359,16 +3363,26 @@ window.CityTraffic=function CityTraffic(k){
     }
    }
    // The pedestrian can walk through a stopped queue or cross a live lane.
-   const ex=eye.x-q.x,ez=eye.z-q.z,s=ex*q.dx+ez*q.dz
+   const yo=window.__CS?.yo||eye,ex=yo.x-q.x,ez=yo.z-q.z,s=ex*q.dx+ez*q.dz
    const walkerAhead=!k.playerCar?.active&&!k.flying&&k.rider!==q&&s>0&&s<23&&abs(q.dx*ez-q.dz*ex)<q.width*.5+1.08&&
-      abs(eye.y-(q.r.deck?q.roadY:q.dirty?ground(q.x,q.z):q.y))<3.45
+      abs(yo.y-(q.r.deck?q.roadY:q.dirty?ground(q.x,q.z):q.y))<3.45
    if(approach&&!q.elevated&&abs(ex)<49&&abs(ez)<49){
     const crossing=approach(q)
     if(crossing<room){room=crossing;q.waitCause='crossing';v=min(v,sqrt(7*room))}
    }
    if(walkerAhead){
-    room=min(room,s-.5*q.len-1.25)
-    v=min(v,sqrt(7*max(0,room)))
+    const libre=s-.5*q.len-1.25
+    q.mira=(q.mira||0)+dt
+    if(window.__CS&&q.speed>.6){if(q.mira>.45)v=min(v,max(.02,sqrt(7*max(0,libre))))}
+    else{room=min(room,libre);v=min(v,sqrt(7*max(0,room)))}
+   }else q.mira=0
+   if(window.__CS?.obs&&!q.elevated)for(const o of __CS.obs){
+    const x=o.x-q.x,z=o.z-q.z,a=x*q.dx+z*q.dz
+    const c=abs(q.dx*o.fx+q.dz*o.fz),e=sqrt(max(0,1-c*c))
+    if(a<=0||a>40||abs(q.dx*z-q.dz*x)>q.width*.5+e*o.l+c*o.r)continue
+    const libre=a-q.len*.5-c*o.l-e*o.r-1,w=max(0,o.vx*q.dx+o.vz*q.dz)
+    if(q.speed>.6)v=min(v,max(.02,sqrt(w*w+7*max(0,libre))))
+    else if(libre<1){room=min(room,max(0,libre));v=min(v,sqrt(7*room))}
    }
    // A rider already across the line may be held in the junction by
    // a queue in another lane. Protect that rider through a phase change.
@@ -3808,7 +3822,7 @@ window.CityTraffic=function CityTraffic(k){
      const fade=max(0,min(1,(reach-sqrt(d2))/(eco?32:52)))
      if(!q.active&&q.reaction?.alarm&&d2<=fullRange*fullRange&&
         repeaters(q,fade*q.reaction.alarm.intensity))return
-     const pt=!q.bus&&q.shell===0&&q.package<0?sweptLenses:lensCenters[q.bus?16:q.shell??q.model]||lensCenters[1]
+     const pt=q.pt||!q.bus&&q.shell===0&&q.package<0?sweptLenses:lensCenters[q.bus?16:q.shell??q.model]||lensCenters[1]
      const l=q.len*.5,b=q.bus?.long?q.bus.rear:q
      const d=l-pt[2]*.001,r=(b===q?l:6.08)-pt[5]*.001
      const m=q.matrix.elements,pitch=m[9]+(q.dive||0)
@@ -4046,7 +4060,7 @@ window.CityTraffic=function CityTraffic(k){
     const dist=(q.x-eye.x)**2+(q.z-eye.z)**2
     if(dist>range*range)return
     const deck=q.r?.deck,h=deck?q.roadY:q.dirty?ground(q.x,q.z):q.y
-    const length=q.len*.5,beam=min(q.bus?15.5:13.65,max(.55,q.gap+1.69))
+    const length=q.len*.5,beam=min(q.lar||(q.bus?15.5:13.65),max(.55,q.gap+1.69))
     sph.center.set(q.x+q.dx*(beam-2.76)*.5,h,q.z+q.dz*(beam-2.76)*.5)
     sph.radius=length+beam*.5+3.61
     if(!fr.intersectsSphere(sph)&&!k.playerCar?.mirror?.intersectsSphere(sph))return
@@ -4074,7 +4088,7 @@ window.CityTraffic=function CityTraffic(k){
   }
   return {update(power){
     count=0;intensity.value=power
-    if(power>.003)drivers.forEach(put)
+    if(power>.003){window.__CS?.faros?.(put);drivers.forEach(put)}
     mesh.visible=count>0
     if(count){
       geo.setDrawRange(0,count*(rows.length-2)*12)
@@ -4334,6 +4348,7 @@ window.CityTraffic=function CityTraffic(k){
   drivers.forEach(draw)
   parked.forEach(drawParked)
   deckLots.forEach(draw)
+  if(lit)window.__CS?.faros?.(q=>lenses.put(q,(q.x-eye.x)**2+(q.z-eye.z)**2))
   if(k.camera&&k.scene&&window.parts.taxiSigns)for(const p of taxiPoles){
    if((eye.x-p.x)**2+(eye.z-p.z)**2>(eco?66:117)**2)continue
    const h=ground(p.x,p.z)
@@ -4512,7 +4527,7 @@ window.CityTraffic=function CityTraffic(k){
  const ready=k.curbData!==undefined||!window.CityParking||!window.document?lanesReady:
    Promise.all([lanesReady,CityParking.load()]).then(([,rows])=>installCurbs(rows))
      .catch(error=>console.warn('Supplemental curb survey unavailable',error))
- return {tile,rebind,dispose:clear,update,collide,nearCars,approach,contact,impact,alarm,collisionHistory,playerDistance,loaders,lot,drivers,parked,roads,buses,ready,taxiPoles,get clock(){return current},
+ return {tile,rebind,dispose:clear,quita,update,collide,nearCars,approach,contact,impact,alarm,collisionHistory,playerDistance,loaders,lot,drivers,parked,roads,buses,ready,taxiPoles,get clock(){return current},
   get surveyedGreene(){return !!soho&&!!curbData?.has(93402)},
   warmImpact(){fleet?.warmImpact?.(k)},
   get viaduct(){return park},

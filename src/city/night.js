@@ -383,7 +383,7 @@ function halos(k){
 
 const kinds={
  // kind, influence radius, incident power, signed halo half-width
- lamp:[3,22.4,36.,3.23],globe:[2,16.2,13.6,-2.53],lantern:[2,8.2,3.37,-1.47],
+ lamp:[3,29.,62.,4.4],globe:[2,16.2,13.6,-2.53],lantern:[2,8.2,3.37,-1.47],
  beacon:[4,0,0,5.],strand:[4,0,0,-5.],deck:[4,0,0,-5.5],torch:[4,0,0,-6.],panel:[-8,30.4,38.2,0],
  signal:[-8,11.18,2.64,0],festoon:[2,13.7,12.1,-1.47],
  bridge:[2,17.9,13.64,-2.55,4.37],bridgeWash:[2,18.77,13.62,0,4.037],
