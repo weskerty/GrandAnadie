@@ -185,7 +185,7 @@ async function start(){
    cam.aspect=w/h;cam.updateProjectionMatrix()
  }
  el.addEventListener('webglcontextlost',()=>{
-   window.CityHome.error(Error('The browser lost the graphics device. Close other 3D tabs and retry on Low.'))
+   window.CityHome.error(Error('Error de placa de video: cerra otras pestanas 3D y proba en calidad baja'))
  })
  resize();addEventListener('resize',resize)
  renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=true
@@ -505,7 +505,7 @@ async function start(){
      if(booting)throw error
    })
  }
- progress('Tracing the avenues')
+ progress('Trazando avenidas')
  const [portalBytes,terrain,signs,rows,horizon,bin,canopy,plantHeights,treeCare,crowns,playTrees,treeSeason,curbSurvey]=await loadContext
  k.curbSurvey=curbSurvey
  k.treeCare=treeCare
@@ -558,7 +558,7 @@ async function start(){
  // Build the street map in parallel with the first blocks. This starts
  // the atlas worker, canvas and compass while the loader still owns
  // input. Stop this small paint loop before the regular HUD warms up.
- const needsMap=window.CityMinimap&&k.directory?.preload&&!params.has('noMinimap')
+ const needsMap=params.has('minimapa')&&window.CityMinimap&&k.directory?.preload
  function mapStart(){
    k.minimap=window.CityMinimap(k,nav)
    const loading=k.directory.preload()

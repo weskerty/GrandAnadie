@@ -5,5 +5,4 @@ for(let i=0;i<400&&!window.CityHome;i++)await new Promise(r=>setTimeout(r,25));
 window.CityHome.start('fifth');
 while(!window.walk)await new Promise(r=>setTimeout(r,120));
 const J=document.createElement('div');J.id='CL_J';document.body.append(J);
-const{CS1}=await L;
-try{window.__CSF=await CS1(J,window.walk);}finally{document.getElementById('load')?.remove();}
+try{const{CS1}=await L;window.__CSF=await CS1(J,window.walk);document.getElementById('load')?.remove();}catch(e){console.error(e);window.CityHome.error(e);}

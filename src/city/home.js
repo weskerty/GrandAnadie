@@ -502,9 +502,9 @@
    load.classList.remove('preview')
    mix()
    by('mn-area').textContent='Manhattan'
-   by('mn-stop').textContent='Unable to start'
+   by('mn-stop').textContent='Error al iniciar'
    by('status').textContent=err?.message||String(err)
-   one(load,'.mn-tip').textContent='Check your browser and graphics settings, then try again.'
+   one(load,'.mn-tip').textContent='Actualiza el navegador o usa calidad baja'
    one(load,'.mn-rescue').hidden=false
    by('meter').hidden=true
    by('mn-percent').hidden=true

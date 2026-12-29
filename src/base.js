@@ -116,7 +116,7 @@ async function streetscape(k,map,progress,step){
  // arriving on foot, keep the same order, roof cache and material bins.
  const phases=(jobs)=>{if(step.batch)k.phases(...jobs);else for(const fn of jobs)fn()}
  if(!k.done.materials)call('materials')
- progress('Laying stone and pavement')
+ progress('Colocando veredas')
  const pavement=()=>phases(roads.map(road=>()=>{
    k.buildings=road.zone?byZone[road.zone]:lots.filter(b=>b.street===road.street)
    call('street',road)
@@ -149,7 +149,7 @@ async function streetscape(k,map,progress,step){
  await step('roads')
  k.regions=[]
  for(const z of zones){
-  progress(z==='core'?'Opening Greene Street':z==='north'?'Building toward Prince Street':'Turning the corner at Broome')
+  progress('Levantando fachadas')
   const list=k.buildings=byZone[z]
   const upper=()=>phases(z==='core'?
    ['king','west','east','iron'].map(id=>()=>call(id)):
@@ -171,7 +171,7 @@ async function streetscape(k,map,progress,step){
   await step(z+' gallery')
  }
  k.buildings=hero
- progress('Opening the side streets')
+ progress('Abriendo calles')
  const massing=()=>phases([...lots.map(b=>()=>mass(k,b)),()=>window.parts.lofts?.roof?.finish?.(k)])
  if(step.batch)await step.batch('SoHo · lofts',massing)
  else massing()
@@ -179,7 +179,7 @@ async function streetscape(k,map,progress,step){
  k.secondary=sideBlocks(k,map)
  if(!k.deferInitialRows)k.secondary.update(k.eye.x,k.eye.z,true)
  await step('lofts')
- progress('Planting and lighting the streets')
+ progress('Plantando y encendiendo luces')
  for(let id of ['props','plants','cars']){
   if(step.batch)await step.batch('SoHo · '+id,()=>call(id))
   else call(id)

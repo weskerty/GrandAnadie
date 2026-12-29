@@ -6,7 +6,7 @@ Repo PUBLICO: nada de rutas, IP, usuarios ni claves. Textos del codigo sin tilde
 - `src/csl/sw.js` sale a la raiz de `web/`. `armar.sh` compacta el JS con terser (sin renombrar, ascii: V8 gasta la mitad) y escribe `lista.js` (ruta -> hash). `.js` va a Cache API tal cual llega (con `new Response` Chromium no guarda lo compilado); lo demas a OPFS con el hash de nombre. Version nueva: se baja solo lo cambiado y entra en la siguiente apertura.
 - `city.places` se compacta en `Mapa.js` (`PO`); `.p` sigue andando pero se arma en cada lectura.
 - `districts/` va todo al inicio: solo 30 de 336 archivos (7 %) se separan por zona sin romper la ciudad.
-- `src/lib/` = copia de cheagana.com; solo cambia `SL_U1` (enlace `?sala=`).
+- `src/lib/` = copia de cheagana.com; solo cambia `SL_U1` (enlace `?sala=`) y `EO` en `SL_R1` (se limpia a los 12 s).
 - Archivo nuevo en `src/city/` = sumarlo en `src/tools/assets.json` e `index.html`.
 - NO recortar modelos. Optimizar codigo, memoria y dibujo.
 - `city/depth.js` (profundidad invertida), `city/oculta.js` (oclusion) y `warm=near` son nuestros. `three.js` es r160 modificada: no reemplazar.
@@ -19,7 +19,7 @@ Repo PUBLICO: nada de rutas, IP, usuarios ni claves. Textos del codigo sin tilde
 - Atropello: `J.vuela` tira a la persona (`p.tu` = hasta cuando queda en el piso, `p.tk` = cuanto esta acostada). El transito frena por `__CS.yo` (el jugador; `eye` es la camara) y por `__CS.obs` (nuestros vehiculos).
 - Subir: `monta` lleva a la puerta, saca al que este (`echa`) y sube; solo autos y motos. `Vista.js` mezcla parado y sentado solo (`p.mv`) cada vez que alguien sube o baja, tambien en los demas jugadores. Los modelos no tienen puertas sueltas. `city/boarding.js` es solo del auto original.
 - Luces: la noche es `k.daylight.night` (`lens.day` no sirve). `v.lz` es automatica con conductor; `v.luz` es la mano (tecla L) y dura hasta que cambia el dia. `__CS.faros` mete nuestros vehiculos en los pases de luz del transito.
-- Red: sala `ciudad3`, cada jugador simula lo que crea, lo que llega se valida en `Red1.js`.
+- Red: sala `ciudad3`, cada jugador simula lo que crea, lo que llega se valida en `Red1.js` y en `dato` (`Ley.js`): toda posicion pasa por `PT`, porque un numero enorme cuelga el suelo de Rapier.
 - Licencias (dueno, 29/12/2026): se respeta la de Blendi (MIT) y la de cada autor; lo nuestro es MIT. NO usar la licencia de cheagana.com aca. Un `.js` traido de alla = cambiarle la primera linea.
 - Creditos: fuente unica `src/csl/cred.json` (nombre, autor, enlace, licencia). Modelo, sonido o codigo nuevo = sumarlo ahi; `armar.sh` corre `menciones.py`, que rehace la lista del `README.md` y de `LICENCIAS.txt`. No escribir la version de three.js. Commit despues de armar.
 - `NOTICES.md`, `ASSET_NOTICES.json`, `MISSING_ASSETS.md`, `docs/` y las licencias viajan con la web. `credits.html` no se toca.
@@ -27,8 +27,12 @@ Repo PUBLICO: nada de rutas, IP, usuarios ni claves. Textos del codigo sin tilde
 - Dia 40 min, noche 8, sale del reloj. Busqueda: 1 arresto, 2 tiros, 3 robots, 4 helicoptero, 5 blindados.
 - Datos en `localStorage`: `CL_D` (dinero y armas), `mhn.quality` (calidad).
 - Medido 28/12/2026, GTX 1060, 1280x720: alta 10 a 19 ms por cuadro; primera visita ~75 s, despues ~40. Memoria: ~1,4 GB de JS y ~0,8 GB de texturas. Antes de medir reiniciar el navegador.
-- `city/memoria.js` (29/12/2026): recorre la escena de a poco. `CityDuerme` pasa a PNG sin perdida el canvas de cada cartel o fachada y suelta sus pixeles; si algo lo vuelve a pintar o leer se despierta solo (2 veces y queda despierto). `CityMemoria` baja a 1/4 (270 m) y 1/8 (700 m) la textura en la placa y la devuelve completa a 210 m. `?sinMemoria` lo apaga para comparar; `__ME` = estado.
+- `city/memoria.js` (29/12/2026): recorre la escena de a poco. `CityDuerme` pasa a PNG sin perdida el canvas de cada cartel o fachada y suelta sus pixeles; si algo lo vuelve a pintar o leer se despierta solo y espera 16 s, 64 s... para volver a dormir. Duerme tambien los que no estan en la escena y los que todavia no subieron si estan lejos; esos suben directo en version chica. Pone todo canvas 2D en RAM (`willReadFrequently`): antes ocupaban placa. `CityMemoria` baja la textura en la placa a 1/2 (140 m), 1/4 (270 m) y 1/8 (700 m), hasta 6 cambios por pasada, y la devuelve completa a 110 m. `k.dormidas(grupo)` hace esperar a `prepare.js` hasta que el PNG este listo. `?sinMemoria` lo apaga para comparar; `__ME` = estado.
 - Medido 29/12/2026, GTX 1060, Chrome, mismo recorrido (inicio, SoHo, Times Square) sin y con `memoria.js`: pestana 2119 -> 1502 MB, placa 2711 -> 2461 MB. Carga ~60 s, tambien en la segunda visita (no es la red). La placa crece al viajar: las texturas son ~290 MB, el resto sin identificar.
+- RAM (29/12/2026): `kit.js` suelta la copia de la geometria apenas sube (`release`): no leer `.array` de una malla de `flush` ya dibujada, la caja y la esfera quedan calculadas. Los mapas del cielo sueltan sus pixeles (`dropPixels`). Los edificios guardados se descartan antes (`limits` en `landmarks.js`). Sombra de 4096 con profundidad de 16 bits (`depth.js`); el color queda en RGBA: `light.bias` es 1,5e-5 y con 16 bits mancharia paredes.
+- El mapa y el minimapa originales estan ocultos y ya no se cargan; `?minimapa` los vuelve a cargar.
+- El banco de shaders de Blendi (`*-programs.bin`) esta apagado: pide `logarithmicDepthBuffer`, que `depth.js` reemplazo.
+- Simulado en Node, alta, 1280x720, inicio + SoHo + Times Square, antes (14a2b7d) y despues: arreglos 875 -> 451 MB, texturas 813 -> 686, sombras y destinos 111 -> 77, lienzos en placa 249 -> 14. SIN medir en navegador.
 - Una sola pantalla de carga, la original (`#load`): la saca `Entra.js` cuando nuestro menu esta listo, no `main.js`. Sin boton de sonido en el inicio (dueno; la tecla M y las opciones siguen). Consejos en `hints` de `city/home.js`.
 - Moto: inclinacion maxima .6 rad (`rueda`). ✈️ de la base: siempre en el borde del minimapa; el mapa grande abre con zoom para incluirla.
 - Prioridad (dueno): Chromium. iPhone se ignora.
