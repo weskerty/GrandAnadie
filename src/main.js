@@ -50,6 +50,7 @@ async function start(){
    link.rel='preload';link.as='script';link.href='./'+file
    document.head.append(link)
  }
+ const dropPixels=tex=>{tex.image.data=null}
  const airDb=!eco&&!params.has('nobounce')?fetch('data/airmap.bin').then(async r=>{
    if(!r.ok)return null
    const blob=await r.blob(),info=new DataView(await blob.slice(0,24).arrayBuffer())
@@ -60,7 +61,7 @@ async function start(){
    const tex=new T.DataTexture(bytes,width,height,T.RedFormat)
    tex.name='Manhattan · sky exposure';tex.magFilter=T.LinearFilter
    tex.wrapS=tex.wrapT=T.ClampToEdgeWrapping;tex.minFilter=T.LinearMipmapLinearFilter
-   tex.generateMipmaps=true;tex.needsUpdate=true
+   tex.generateMipmaps=true;tex.needsUpdate=true;tex.onUpdate=dropPixels
    return {tex,grid:new T.Vector4(info.getFloat32(12,true),info.getFloat32(16,true),1/(width*d),1/(height*d))}
  }).catch(e=>{console.warn('Could not decode roof field',e);return null}):null
  const farSun=airDb&&!params.has('nosolar')?fetch('data/sun.bin').then(async r=>{
@@ -72,7 +73,7 @@ async function start(){
    if(w*h!==bytes.length)return null
    const tex=new T.DataTexture(bytes,w,h,T.RedFormat)
    tex.name='Manhattan · afternoon shadows'
-   tex.magFilter=tex.minFilter=T.NearestFilter;tex.needsUpdate=true
+   tex.magFilter=tex.minFilter=T.NearestFilter;tex.needsUpdate=true;tex.onUpdate=dropPixels
    return tex
  }).catch(()=>null):null
  // Low-frequency, world-locked colour reflected from sunlit facades.
@@ -86,7 +87,7 @@ async function start(){
    if(width*height*4!==bytes.length||width%3||pitch<=0)return null
    const tex=new T.DataTexture(bytes,width,height,T.RGBAFormat)
    tex.name='Manhattan · reflected daylight';tex.magFilter=tex.minFilter=T.LinearFilter
-   tex.needsUpdate=true
+   tex.needsUpdate=true;tex.onUpdate=dropPixels
    return {tex,scale:head.getFloat32(24,true),grid:new T.Vector4(head.getFloat32(12,true),head.getFloat32(16,true),1/(width*pitch),1/(height*pitch))}
  }).catch(()=>null):null
  const streetDb=baking||params.has('noprobe')?null:Promise.all([0,1].map(i=>fetch('data/greene-'+i+'.webp')

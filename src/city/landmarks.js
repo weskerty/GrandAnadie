@@ -80,7 +80,7 @@ function pageStore(k,images,owner){
    try{
      if(!valid()||!eligible(tex))return
      const t=performance.now()
-     const pending=new Promise(resolve=>canvas.toBlob(resolve,'image/png'))
+     const pending=window.CityDuerme?.blob(canvas)||new Promise(resolve=>canvas.toBlob(resolve,'image/png'))
      stats.peak=Math.max(stats.peak,Math.round((performance.now()-t)*10)/10)
      const blob=await pending
      const raw=canvas.width*canvas.height*4
@@ -562,7 +562,7 @@ window.CityLandmarks=function(k,manifest){
  }
  // A long jump can end on a stationary frame. Release old heavy detail
  // after an actual handoff, even if plan() never runs for that block again.
- const limits=[425,1100,4510]
+ const limits=[300,850,2600]
  function prune(o){
    if(!o.cache.size)return
    // A skipped block should not leave a new heavy interior in the normal

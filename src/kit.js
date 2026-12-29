@@ -323,7 +323,7 @@ function makeKit(T,scene,buildings){
  }
  // Keep these hot loops independent of material types and the upload
  // path. Use the final Float32 positions, before any local translation.
- function meshCenter(p){
+ function meshCenter(p,box){
   let x0=Infinity,y0=Infinity,z0=Infinity,x1=-Infinity,y1=-Infinity,z1=-Infinity
   for(let i=0;i<p.length;i+=3){
     const x=p[i],y=p[i+1],z=p[i+2]
@@ -331,6 +331,7 @@ function makeKit(T,scene,buildings){
     y0=Math.min(y0,y);y1=Math.max(y1,y)
     z0=Math.min(z0,z);z1=Math.max(z1,z)
   }
+  box.min.set(x0,y0,z0);box.max.set(x1,y1,z1)
   return new V((x0+x1)*.5,(y0+y1)*.5,(z0+z1)*.5)
  }
  function meshRadiusSq(p,x,y,z){
@@ -346,6 +347,7 @@ function makeKit(T,scene,buildings){
     p[i]-=x;p[i+1]-=y;p[i+2]-=z
   }
  }
+ function release(){this.array=new this.array.constructor()}
  function flush(b){
   const g=new T.BufferGeometry()
   const n=b.nv
@@ -360,7 +362,7 @@ function makeKit(T,scene,buildings){
   // Tight sphere computed with the final rounded positions. Avoid making
   // temporary vector objects in the twice-per-vertex bounds traversal.
   const p=g.getAttribute('position').array
-  const center=meshCenter(p),{x,y,z}=center
+  const center=meshCenter(p,g.boundingBox=new T.Box3()),{x,y,z}=center
   const r2=meshRadiusSq(p,x,y,z)
   // Close inlay work benefits from a small camera-relative modelView
   // transform. Only opt in with materials that accept object-space
@@ -370,10 +372,12 @@ function makeKit(T,scene,buildings){
   if(local){
     rebase(p,qx,qy,qz)
     center.set(x-qx,y-qy,z-qz)
+    g.boundingBox.min.sub(vec.set(qx,qy,qz));g.boundingBox.max.sub(vec)
   }
   g.boundingSphere=new T.Sphere(center,Math.sqrt(r2))
   put(b.u);put(b.i);put(b.p);put(b.n);put(b.c)
   if(!Number.isFinite(g.boundingSphere.radius)) throw Error('Non-finite mesh in '+(k.parent?.name||k.task||'scene'))
+  for(const a of [...Object.values(g.attributes),g.index])if(a.isBufferAttribute&&!a.isInterleavedBufferAttribute)a.onUpload(release)
   const o=new T.Mesh(g,b.m)
   if(local){o.position.set(qx,qy,qz);o.updateMatrix();o.userData.localOrigin=true}
   o.castShadow=!(b.m.userData.noShadow||b.m.transparent&&b.m.alphaTest===0);o.receiveShadow=true;o.matrixAutoUpdate=false;k.parent.add(o)

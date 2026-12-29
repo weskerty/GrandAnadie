@@ -14,6 +14,7 @@ window.CityDepth=(T,R)=>{
 #define RZ_F(a) (a)
 #define RZ_D(a,n,f) ((n)*(f)/((n)+((f)-(n))*(1.-(a))))
 `
+ const rs=g.renderbufferStorage.bind(g);g.renderbufferStorage=(t,i,w,h)=>rs(t,i===g.DEPTH_COMPONENT24&&w===h&&w>1024?g.DEPTH_COMPONENT16:i,w,h)
  R.setOpaqueSort((a,b)=>a.groupOrder-b.groupOrder||a.renderOrder-b.renderOrder||a.z-b.z||a.id-b.id)
  if(!x)return
  x.clipControlEXT(x.LOWER_LEFT_EXT,x.ZERO_TO_ONE_EXT)

@@ -115,7 +115,9 @@ window.CityPrepare=function(k,compile){
  function withPages(group,wait){
    const ticket=group.userData?.printTicket
    if(ticket&&!ticket.ready)(wait??=new Set()).add(ticket)
-   const pages=k.pageStore?.view(group)
+   let pages=k.pageStore?.view(group)
+   const asleep=k.dormidas?.(group)
+   if(asleep){if(pages)for(const p of pages)asleep.add(p);pages=asleep}
    if(!pages)return wait
    if(!wait)return pages
    for(const entry of pages)wait.add(entry)
@@ -522,7 +524,7 @@ window.CityPrepare=function(k,compile){
    if(!rowCopies||!pageSize||repainted.has(tex)||w*h<384*1024||(!canvas&&!raw&&!bitmap)||
       (!tex.flipY&&!bitmap)||tex.premultiplyAlpha||tex.version<1||tex.source.version!==tex.version||tex.onUpdate||
       tex.type!==T.UnsignedByteType||tex.format!==T.RGBAFormat||tex.mipmaps.length||
-      Math.max(w,h)>renderer.capabilities.maxTextureSize||renderer.properties.get(tex).__webglInit)return
+      window.CityDuerme?.blob(c)||Math.max(w,h)>renderer.capabilities.maxTextureSize||renderer.properties.get(tex).__webglInit)return
    const source=renderer.properties.get(tex.source)
    if(source.__version!==undefined)return
    const ctx=raw||bitmap?null:c.getContext('2d')
