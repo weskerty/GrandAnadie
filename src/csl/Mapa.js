@@ -1,4 +1,4 @@
-/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
+/*! GrandAnadie - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 const{abs,min,max,hypot,floor,ceil,sign}=Math,CH=160,CE=40,K2=(i,j)=>(i+600)*2000+j+600;
 export async function MP1(w){
   const k=w.k,S=k.survey,NX=[],NZ=[],AD=[],ID=new Map(),SG=new Map(),GR=new Map();

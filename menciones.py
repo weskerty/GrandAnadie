@@ -10,7 +10,7 @@ l=lambda x:'- [%s](<%s>), de %s. %s'%(e(x[0]),x[1+1],e(x[1]),e(x[3]))
 r=open('README.md').read().split('\n## Menciones\n')[0].rstrip()
 open('README.md','w').write(r+'\n\n## Menciones\nGracias a todos. Cada obra es de su autor y mantiene su licencia. Los modelos se usan adaptados: simplificados, con huesos y movimientos agregados o combinados entre si.\n\n### Juego, modelos y librerias\n'+'\n'.join(map(l,c))+'\n\n### Fuentes de la ciudad de Blendi\n'+'\n'.join(map(l,sorted(S)))+'\n')
 p='src/csl/LICENCIAS.txt';t=open(p).read();i=t.index('\nCC BY 4.0: https')
-open(p,'w').write('''Ciudad Sin Ley
+open(p,'w').write('''GrandAnadie
 
 Hecho sobre Manhattan, de Blendi. La licencia MIT cubre el codigo y el arte propios de Blendi; los mapas, fotos, movimientos y librerias de otros mantienen su propia licencia.
 Codigo nuestro: MIT, Copyright (c) 2026 Weskerty - LaWiskaPY.

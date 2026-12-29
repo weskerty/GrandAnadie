@@ -1,4 +1,4 @@
-/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
+/*! GrandAnadie - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 import{nuevo,sigue,paso as vuela,rota}from'./Vuelo.js';
 import{VT}from'./Datos.js';
 const{sin,cos,PI,abs,min,max,hypot,atan2,exp,tan}=Math;

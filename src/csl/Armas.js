@@ -1,4 +1,4 @@
-/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
+/*! GrandAnadie - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 import{AR,VT}from'./Datos.js';
 import{CL,AN,asiento}from'./Fisica.js';
 const{sin,cos,PI,abs,min,max,hypot,atan2,random:RN}=Math,D0=.36;

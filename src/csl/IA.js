@@ -1,4 +1,4 @@
-/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
+/*! GrandAnadie - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 import{VT,AR,POL,ROB,MAS,TRA,COL}from'./Datos.js';
 import{anda,mueve,CL,AN}from'./Fisica.js';
 const PEA=['furra','eric','v0a','v2b','v4a','v6a','v8b','furra','hueso'];

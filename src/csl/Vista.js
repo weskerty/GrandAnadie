@@ -1,4 +1,4 @@
-/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
+/*! GrandAnadie - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 import{PK1,material,NH,PADRE,uK}from'./Pack.js';
 import{AR,VT}from'./Datos.js';
 import{largo,paso,pierna,Trapo}from'./Paso.js';

@@ -1,4 +1,4 @@
-/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
+/*! GrandAnadie - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 export const CL=(x,a,b)=>x<a?a:x>b?b:x;
 const G=9.81,AM=.42,VS=50,GM=18,SU=.62,SG=.5;
 export const rota=(q,x,y,z)=>{const[a,b,c,w]=q,i=w*x+b*z-c*y,j=w*y+c*x-a*z,k=w*z+a*y-b*x,l=-a*x-b*y-c*z;return[i*w-l*a-j*c+k*b,j*w-l*b-k*a+i*c,k*w-l*c-i*b+j*a];};

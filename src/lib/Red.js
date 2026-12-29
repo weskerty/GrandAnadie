@@ -1,4 +1,4 @@
-/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
+/*! GrandAnadie - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 import * as SM from './Salas.js';
 const PA='ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 const HX=s=>Uint8Array.from(s.slice(0,16).match(/../g),x=>parseInt(x,16)),XH=b=>[...b].map(x=>x.toString(16).padStart(2,'0')).join('');

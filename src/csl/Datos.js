@@ -1,4 +1,4 @@
-/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
+/*! GrandAnadie - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 export const AR={
   punos:{n:'Punos',g:0,d:14,c:.42,al:1.7},
   cuchi1:{n:'Cuchillo',g:1,d:38,c:.4,al:1.8,p:150},cuchi2:{n:'Cuchillo tactico',g:1,d:44,c:.4,al:1.8,p:260},cuchi3:{n:'Navaja',g:1,d:40,c:.32,al:1.7,p:220},machete:{n:'Machete',g:1,d:58,c:.55,al:2.2,p:300},katana:{n:'Katana',g:1,d:80,c:.5,al:2.5,p:1200},hacha:{n:'Hacha',g:1,d:75,c:.8,al:2.2,p:350},martillo:{n:'Martillo',g:1,d:50,c:.6,al:1.8,p:120},pico:{n:'Pico',g:1,d:68,c:.85,al:2.3,p:200},pala:{n:'Pala',g:1,d:48,c:.7,al:2.3,p:110},bate:{n:'Bate',g:1,d:46,c:.6,al:2.2,p:140},porra:{n:'Porra',g:1,d:36,c:.45,al:1.9,p:130},sarten:{n:'Sarten',g:1,d:52,c:.6,al:1.8,p:90},

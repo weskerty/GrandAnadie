@@ -1,4 +1,4 @@
-Ciudad Sin Ley
+GrandAnadie
 
 Hecho sobre Manhattan, de Blendi. La licencia MIT cubre el codigo y el arte propios de Blendi; los mapas, fotos, movimientos y librerias de otros mantienen su propia licencia.
 Codigo nuestro: MIT, Copyright (c) 2026 Weskerty - LaWiskaPY.

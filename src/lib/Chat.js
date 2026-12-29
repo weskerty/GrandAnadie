@@ -1,4 +1,4 @@
-/*! Ciudad Sin Ley - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
+/*! GrandAnadie - Copyright (c) 2026 Weskerty - LaWiskaPY - MIT */
 import{SL_W1,SL_NW,SL_MS}from'./Salas.js';
 import{secp256k1,xchacha20poly1305,hkdf,sha256}from'./Noble/noble.mjs';
 export const NW=SL_NW,MS0=SL_MS,TE=s=>new TextEncoder().encode(s),TD=b=>new TextDecoder().decode(b),RB=n=>crypto.getRandomValues(new Uint8Array(n));
