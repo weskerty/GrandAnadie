@@ -43,3 +43,4 @@ Repo PUBLICO: nada de rutas, IP, usuarios ni claves. Textos del codigo sin tilde
 - Prioridad (dueno): Chromium. iPhone se ignora.
 - Probado 29/12/2026 en Chrome: `sw.js`, modelos por cercania (todos), JS compacto, `PO`.
 - Rapier probado en navegador por el dueno (29/12/2026). SIN probar: Rapier medido ahi (en Node: 0,3 ms a pie, ~1 ms en persecucion, ~2,5 ms con 40 autos amontonados), celular real, voz, sonido escuchado, mando, 3 a 8 jugadores. iPhone 12: no abre (dueno), sospecha memoria.
+- Probado 30/12/2026 en Chrome, GTX 1060, media: web publicada, menu, trabajos, moto, choque, revivir y noche, sin errores; ~5 ms de trabajo por cuadro.

@@ -20,7 +20,7 @@ async function start(){
  let loaded=0
  const progress=s=>phase(s,Math.min(.40,.16+loaded++*.032))
  const pause=()=>new Promise(resolve=>setTimeout(resolve,0))
- const gpuMessage='Manhattan needs WebGL 2. Enable graphics acceleration and restart your browser, or try a browser with WebGL 2 support.'
+ const gpuMessage='El juego necesita WebGL 2. Activa la aceleracion grafica y reinicia el navegador, o proba con otro.'
  if(!window.WebGL2RenderingContext)throw Error(gpuMessage)
  const json=u=>fetch(u).then(r=>r.ok?r.json():Promise.reject(Error(u+' '+r.status)))
  const guide='Start the game with node server.cjs 8875 and open http://127.0.0.1:8875/.'
