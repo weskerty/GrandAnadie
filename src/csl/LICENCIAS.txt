@@ -184,6 +184,18 @@ Cambios en la ciudad: profundidad y oclusion nuevas, logica de juego, policia, a
 - Rapier, motor de fisicas, de Dimforge
   https://github.com/dimforge/rapier
   Licencia: Apache-2.0
+- P2P: salas, voz, amigos e invitaciones, de Weskerty - LaWiskaPY
+  https://github.com/weskerty/P2P
+  Licencia: MIT
+- noble: firmas y cifrado, de Paul Miller
+  https://paulmillr.com/noble/
+  Licencia: MIT
+- nostr-tools, de fiatjaf y colaboradores
+  https://github.com/nbd-wtf/nostr-tools
+  Licencia: Unlicense, dominio publico
+- QR Creator, de Nimiq
+  https://github.com/nimiq/qr-creator
+  Licencia: MIT
 
 CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 

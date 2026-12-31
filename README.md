@@ -2,21 +2,22 @@
 
 Juego gratis de mundo abierto en 3D para el navegador, hasta 8 jugadores por sala, sin servidor propio.
 
-Jugar: https://weskerty.github.io/GrandAnadie/
+Jugar: https://git.cheagana.com/GrandAnadie/
 
 Basado en Manhattan, de Blendi: https://patch.gg/games/blendi/manhattan
 
 ## Carpetas
 - `src/`: la ciudad de Blendi (MIT), con cambios.
 - `src/csl/`: armas, policia, vehiculos, mapa, tienda, red y modelos.
-- `src/lib/`: salas P2P por Nostr y WebRTC, voz, mando, amigos y chat. Vienen de cheagana.com.
 - `armar.sh`: arma `web/`. `armar.sh subir` la publica en la rama `gh-pages`.
 
-Probar sin armar: `node src/server.cjs 8878`
+Salas, voz, amigos e invitaciones: [P2P](https://github.com/weskerty/P2P), se carga de `../P2P/1/p2p.js` del mismo dominio.
+
+Probar sin armar: clonar P2P al lado de este repo y `node src/server.cjs 8878`
 
 ## Licencias
 - Ciudad de Blendi: MIT lo propio (`src/LICENSE`). Mapas, fotos, movimientos y librerias de otros mantienen su licencia: `src/NOTICES.md`, `src/ASSET_NOTICES.json` y `src/credits.html`.
-- Lo construido encima (`src/csl/`, `src/lib/`): MIT (`LICENSE`), menos `Noble/` (su propia `LICENSE`).
+- Lo construido encima (`src/csl/`): MIT (`LICENSE`).
 - Modelos: la licencia de cada autor, `src/csl/LICENCIAS.txt`.
 
 ## Menciones
@@ -83,6 +84,10 @@ Gracias a todos. Cada obra es de su autor y mantiene su licencia. Los modelos se
 - [Hash without Sine](<https://www.shadertoy.com/view/4djSRW>), de David Hoskins. MIT
 - [Three.js, version modificada (mod de Blendi con cambios nuestros)](<https://threejs.org>), de autores de three.js. MIT
 - [Rapier, motor de fisicas](<https://github.com/dimforge/rapier>), de Dimforge. Apache-2.0
+- [P2P: salas, voz, amigos e invitaciones](<https://github.com/weskerty/P2P>), de Weskerty - LaWiskaPY. MIT
+- [noble: firmas y cifrado](<https://paulmillr.com/noble/>), de Paul Miller. MIT
+- [nostr-tools](<https://github.com/nbd-wtf/nostr-tools>), de fiatjaf y colaboradores. Unlicense, dominio publico
+- [QR Creator](<https://github.com/nimiq/qr-creator>), de Nimiq. MIT
 
 ### Fuentes de la ciudad de Blendi
 - [16 skin images from the MakeHuman system asset pack](<https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html>), de MakeHuman community. CC0-1.0

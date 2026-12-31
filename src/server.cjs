@@ -36,8 +36,9 @@ const server=http.createServer((req,res)=>{
  }
  const hit=key.match(/^tiles\/(-?\d+_-?\d+)\.json$/)
  if(hit)return tile(hit[1],res)
+ if(key==='P2P/1/p2p.js'){res.writeHead(200,{'Cache-Control':'no-store','Content-Type':types.js});return res.end(fs.readFileSync(__dirname+'/../../P2P/1/p2p.js'))}
  let name=path.join(__dirname,key)
- if(!/^(?:[\w-]+\.(?:html|css|js)|(?:parts|data|districts|city|csl|lib(?:\/Noble)?)\/[\w.-]+\.(?:m?js|css|jpg|json|png|webp|hdr|mp3|ogg|bin))$/.test(key)||!fs.existsSync(name)){res.writeHead(404);return res.end('Missing')}
+ if(!/^(?:[\w-]+\.(?:html|css|js)|(?:parts|data|districts|city|csl)\/[\w.-]+\.(?:m?js|css|jpg|json|png|webp|hdr|mp3|ogg|bin))$/.test(key)||!fs.existsSync(name)){res.writeHead(404);return res.end('Missing')}
  const vz=new URL(req.url,'http://localhost').search.slice(1);if(vz&&/^csl\/[\w]+\.js$/.test(key)){const b=Buffer.from(fs.readFileSync(name,'utf8').replace(/((?:from|import)\s*)'\.\/(\w+\.js)'/g,(m,a,f)=>a+"'./"+f+'?'+vz+"'"));res.writeHead(200,{'Content-Type':types.js,'Cache-Control':'no-store','Content-Length':b.length});return res.end(b)}
  const st=fs.statSync(name),etag='"'+st.size+'_'+st.mtimeMs+'"'
  if(req.headers['if-none-match']===etag){res.writeHead(304);return res.end()}
