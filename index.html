@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16211f"><title>GrandAnadie</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23ffc83b'/%3E%3Cpath fill='%23101517' d='M6 25V7h7l3 10 3-10h7v18h-5V13l-3 12h-4l-3-12v12Z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="play.css"><link rel="stylesheet" href="fares.css"><link rel="stylesheet" href="hoops.css"><link rel="stylesheet" href="rally.css"><link rel="stylesheet" href="scene.css"><link rel="stylesheet" href="photo.css"><link rel="stylesheet" href="minimap.css">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="padKeys.css"><link rel="stylesheet" href="padMap.css"><link rel="stylesheet" href="padHud.css">
+<link rel="stylesheet" href="csl/csl.css"></head><body>
+<div id="hud">
+ <header class="panel">
+  <button id="compass" aria-label="Explore Manhattan" title="Open the map (G)">
+   <svg id="north" viewBox="0 0 40 40" width="37" height="37" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" opacity=".45"/><g><path d="M20 5L14 23l6-3 6 3z" fill="currentColor"/><path d="M20 34l6-11-6-3-6 3z" fill="#fff" opacity=".36"/></g></svg>
+  </button>
+  <div><small id="area">Manhattan &nbsp;/&nbsp; New York</small><h1 id="name">Greene Street</h1><div id="loc">Broome to Spring</div></div>
+ </header>
+ <nav id="options" class="panel">
+  <button id="explore" type="button" title="Explore Manhattan (G)"><svg viewBox="0 0 20 20"><path d="m2 5 5-2 6 2 5-2v12l-5 2-6-2-5 2zM7 3v12m6-10v12"/></svg><span>Explore</span><kbd>G</kbd></button>
+  <button id="fly" type="button" title="Take off or land (F)"><svg viewBox="0 0 20 20"><path d="M2 17l8-15 8 15-8-4z"/></svg><span id="fly-name">Fly</span><kbd>F</kbd></button>
+  <button id="drive" type="button" aria-keyshortcuts="V" title="Drive nearby (V)" aria-pressed="false" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8 5.1 4.3A1.2 1.2 0 0 1 6.2 3.6h7.6a1.2 1.2 0 0 1 1.1.7L17 8l1.1 1.6V15H2V9.6L3 8Zm0 0h14M2.6 8 1.5 7m16 1 1-1M4 15v1.7M16 15v1.7M4.4 11l2 .5m9.2-.5-2 .5"/></svg><span id="drive-name">Drive</span><kbd>V</kbd></button>
+  <button id="play-toggle" type="button" aria-label="Activities" aria-haspopup="dialog" aria-expanded="false" aria-keyshortcuts="U" title="Activities · rides, jobs and games (U)" hidden><svg viewBox="0 0 24 24"><path d="M3 21V5m0 1c6-6 11 6 18 0v10c-7 6-12-6-18 0"/></svg><span>Activities</span><kbd>U</kbd></button>
+  <button id="scene-toggle" type="button" aria-label="Time and weather" aria-haspopup="dialog" aria-expanded="false" aria-keyshortcuts="N" title="Time and weather (N)" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2 2m11.6 11.6 2 2m0-15.6-2 2M6.2 17.8l-2 2"/></svg><span>Scene</span><kbd>N</kbd></button>
+  <button id="pause-toggle" type="button" aria-haspopup="dialog" aria-keyshortcuts="Escape" aria-label="Pause menu" title="Pause menu (Esc)" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.7 4v12M13.3 4v12" stroke-width="3.4"/></svg></button>
+  <button id="sound" type="button" aria-pressed="true" aria-keyshortcuts="M" title="Toggle city sound (M)" aria-label="Toggle city sound"><svg viewBox="0 0 20 20"><path d="M2 8v4m4-8v12m4-15v18m4-14v10m4-7v4"/></svg><span>Sonido</span><kbd>M</kbd></button>
+ </nav>
+ <div id="dock"><nav id="spots" hidden></nav><nav id="quick" class="panel" aria-label="Quick travel"></nav>
+ <footer id="help" class="panel"><span id="mouse-hint">Click to look</span><span id="release-hint">Esc for cursor</span><i></i> WASD to walk <i></i> Shift to run <i></i> Space to jump <i></i> C for camera <i></i> E to interact <i></i> U for activities <i></i> H for HUD</footer></div>
+</div>
+<div id="journey-pin" hidden aria-hidden="true"><svg viewBox="0 0 36 44"><path d="M18 42C14 36 2 26 2 18a16 16 0 1 1 32 0c0 8-12 18-16 24Z"/><circle cx="18" cy="18" r="5.6"/></svg></div>
+<aside id="turn-card" class="panel" aria-label="Directions" hidden>
+ <svg id="turn-symbol" viewBox="0 0 40 40" aria-hidden="true">
+  <path class="turn-straight" d="M20 34V6m-9 10 9-10 9 10"/>
+  <path class="turn-bend" d="M10 34V20a7 7 0 017-7h17m-8-8 8 8-8 8"/>
+  <path class="turn-back" d="M30 34V16a10 10 0 00-20 0v11m-7-7 7 7 7-7"/>
+  <path class="turn-end" d="M9 35V6h22l-4 6 4 6H9"/>
+  <path class="turn-done" d="m6 21 9 9L34 9"/>
+ </svg>
+ <div><b id="turn-distance"></b><strong id="turn-street"></strong><span id="turn-destination"></span></div>
+ <button type="button" id="end-route" title="End directions" aria-label="End directions">×</button>
+</aside>
+<aside id="motor" class="panel" aria-label="Driving controls" hidden>
+ <div id="motor-cluster"><b id="motor-gear">P</b><strong id="motor-speed">0</strong><span>mph</span></div>
+ <span id="motor-note" role="status" hidden></span>
+ <button id="motor-controls" type="button" title="Driving controls (?)" aria-label="Driving controls" aria-keyshortcuts="Shift+/ I" aria-haspopup="dialog" aria-controls="drive-help">
+  <span id="motor-keys"><kbd>WASD</kbd> Drive <kbd>Space</kbd> Brake <kbd>X</kbd> Rear <kbd>R</kbd> Reset <kbd>H</kbd> HUD</span>
+  <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M7.5 7.7a2.5 2.5 0 0 1 5 .1c0 2-2.5 2-2.5 3.6M10 14h.01"/></svg>
+ </button>
+ <button id="motor-camera" type="button" aria-keyshortcuts="C" title="Cycle chase, driver's seat and hood cameras (C)"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6.8h4l1.6-2.6h4.8L15 6.8h4a1 1 0 0 1 1 1v9.1a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7.8a1 1 0 0 1 1-1z"/><circle cx="11" cy="12" r="3.2"/></svg><span id="motor-view">Chase</span><kbd>C</kbd></button>
+ <button id="motor-lights" type="button" aria-keyshortcuts="L" title="Headlights (L)" aria-label="Headlights" aria-pressed="false"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M10 4Q20 4 20 11T10 18Q8 11 10 4ZM6 6 1 8M6 10l-5 2M6 14l-5 2"/></svg><kbd>L</kbd></button>
+ <button id="motor-exit" type="button" aria-keyshortcuts="V" title="Stop and get out (V)">Exit <kbd>V</kbd></button>
+</aside>
+<dialog id="drive-help" aria-labelledby="driving-title">
+ <div class="manual-heading">
+  <div><small>Grand touring &middot; Paused</small><h2 id="driving-title">Driving controls</h2></div>
+  <button id="manual-x" type="button" autofocus title="Close (Esc)" aria-label="Close driving controls">
+   <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 4.5l11 11m-11 0 11-11"/></svg>
+  </button>
+ </div>
+ <dl>
+  <dt>Accelerate and steer</dt><dd><kbd>W</kbd> <kbd>A</kbd> <kbd>D</kbd></dd>
+  <dt>Slow down, hold to reverse</dt><dd><kbd>S</kbd></dd>
+  <dt>Brake</dt><dd><kbd>Space</kbd></dd>
+  <dt>Traffic and crossing assist</dt><dd>Hold <kbd>Z</kbd></dd>
+  <dt>Repair and reset to a lane</dt><dd><kbd>R</kbd></dd>
+  <dt>Park and get out</dt><dd><kbd>V</kbd></dd>
+ </dl>
+ <dl>
+  <dt>Chase, cockpit or hood</dt><dd><kbd>C</kbd></dd>
+  <dt>Look behind</dt><dd>Hold <kbd>X</kbd></dd>
+  <dt>Look around and zoom</dt><dd>Click &amp; scroll</dd>
+  <dt>Hide the display</dt><dd><kbd>H</kbd></dd>
+ </dl>
+ <dl>
+  <dt>Headlights</dt><dd><kbd>L</kbd></dd>
+  <dt>Left, right and hazard lights</dt><dd><kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd></dd>
+  <dt>Sound and horn</dt><dd><kbd>M</kbd> <kbd>B</kbd></dd>
+ </dl>
+ <p>Press <kbd>G</kbd> to open the map. Choose <b>Directions</b> and pick a destination to get turn-by-turn guidance.</p>
+ <div class="manual-actions">
+  <button id="manual-route" type="button">Directions</button>
+  <button id="manual-resume" type="button">Resume drive</button>
+ </div>
+</dialog>
+<div id="alt" class="panel" hidden><span id="height"></span><span id="alt-help">Space ↑ &nbsp; Q ↓ &nbsp; Shift boost &nbsp; F land</span></div>
+<div id="deck-hint" class="panel"><kbd>WASD</kbd> Walk on deck</div>
+<div id="river-cut" aria-hidden="true"></div>
+<section id="river-deck" class="panel" aria-label="Ferry journey">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 13l10-4 10 4-3 6-7-2-7 2zm10-4v8m-7-5V6h14v6M9 6V3h6v3M2 21l5-1 5 1 5-1 5 1"/></svg>
+ <div><small id="river-remaining"></small><strong id="river-next"></strong></div>
+ <button type="button" id="river-seat" aria-pressed="false" aria-keyshortcuts="C"><kbd>C</kbd><span id="river-seat-label">Sit</span></button>
+ <button type="button" id="river-side" aria-keyshortcuts="X"><kbd>X</kbd>Other side</button>
+ <button type="button" id="river-shore" aria-keyshortcuts="E" title="Step off at the nearest Manhattan pier"><kbd>E</kbd>Nearest pier</button>
+</section>
+<button id="ride" hidden class="panel"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="m2 4 18-2M11 3v4M5 8h12l2 6-1 5H4l-1-5zM4 14h14M8 8v6m6-6v6"/></svg><span id="ride-name">Ride the tram</span><kbd>T</kbd></button>
+<button id="elevator" type="button" hidden class="panel" aria-keyshortcuts="E">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 22V8h16v14H4m8-14v14M6 5l3-3 3 3m2-3 3 3 3-3"/></svg>
+ <span id="elevator-name"></span><kbd>E</kbd>
+</button>
+<button id="bike-offer" type="button" hidden class="panel" aria-keyshortcuts="E">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="16.5" r="4"/><circle cx="19" cy="16.5" r="4"/><path d="m5 16.5 4-8h7l-5 8H5m6 0L8 6H6m13 10.5-4-12h4M8 6h2"/></svg>
+ <span>Ride a shared bike</span><kbd>E</kbd>
+</button>
+<div id="cycling" class="panel"><kbd>W</kbd> Pedal <kbd>S</kbd> Brake <kbd>A</kbd><kbd>D</kbd> Steer <kbd>Shift</kbd> Sprint <kbd>B</kbd> Bell <kbd>C</kbd> Camera</div>
+<div id="bus-panel" class="panel" hidden>
+<button id="bus-offer" hidden type="button" aria-keyshortcuts="E">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V5q0-3 7-3t7 3v14H5m0-13h14m0 7H5m3 3h1m6 0h1M7 19v2m10-2v2M3 8v3m18-3v3"/></svg>
+ <span></span><kbd>E</kbd>
+</button>
+<button id="bus-seat" type="button" aria-keyshortcuts="C" hidden title="Change seat">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5q1-3 4-1l1 8h9q4 0 3 4H8q-2 0-2-2L4 5m5 11-1 5m10-5 1 5M13 7h7m-2-2 2 2-2 2"/></svg>
+ <span>Change seat</span><kbd>C</kbd>
+</button>
+</div>
+<button id="market-offer" class="panel" hidden type="button" aria-keyshortcuts="E">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 2 10h14l2-10zM2 10h20M6 10l4-7m8 7-4-7m-5 11v2m6-2v2"/></svg>
+ <span></span><kbd>E</kbd>
+</button>
+<button id="climb" class="panel" hidden type="button" aria-keyshortcuts="E">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21h5v-5h5v-5h5V6h5M3 13l8-8M5 5h6v6"/></svg>
+ <span></span><kbd>E</kbd>
+</button>
+<button id="karaoke" class="panel" hidden type="button" aria-keyshortcuts="E">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg>
+ <span id="karaoke-name"></span><kbd>E</kbd>
+</button>
+<button id="viewfinder" class="panel" hidden type="button" aria-keyshortcuts="E">
+ <svg viewBox="0 0 26 23" aria-hidden="true"><circle cx="6.8" cy="15.5" r="5.2"/><circle cx="19.2" cy="15.5" r="5.2"/><path d="M1.9 13.9 5.7 4Q6.3 2 9 2q3 0 3 3v10M24.1 13.9 20.3 4Q19.7 2 17 2q-3 0-3 3v10M12 7h2"/></svg>
+ <span id="scope-name"></span><kbd>E</kbd>
+</button>
+<div id="lens-hood"></div>
+<div id="scope-guide" class="panel">
+ <button type="button" id="scope-out" aria-label="Zoom out">−</button>
+ <div><small id="scope-power"></small><span id="scope-landmark"></span></div>
+ <button type="button" id="scope-in" aria-label="Zoom in">+</button>
+</div>
+<dialog id="lift-menu" aria-labelledby="lift-bank" aria-describedby="lift-floor">
+ <small id="lift-floor"></small>
+ <h2 id="lift-bank"></h2>
+ <div id="lift-choices"></div>
+ <div class="directions"><span>↑ ↓ &nbsp; Select &nbsp; · &nbsp; E &nbsp; Ride</span><button type="button" id="lift-cancel">Cancel</button></div>
+</dialog>
+<div id="dot"></div><div id="edge" hidden></div>
+<nav id="reading" class="panel" aria-label="Library book" hidden>
+ <div><strong id="book-title"></strong><span id="book-author"></span></div>
+ <button id="back-page" type="button" title="Previous page" aria-label="Previous page" aria-keyshortcuts="ArrowLeft">←</button>
+ <span id="book-page" aria-live="polite"></span>
+ <button id="next-page" type="button" title="Next page" aria-label="Next page" aria-keyshortcuts="ArrowRight">→</button>
+ <button id="new-book" type="button" aria-keyshortcuts="B">Next book <kbd>B</kbd></button>
+ <button id="shelve" type="button" aria-keyshortcuts="E">Stand up <kbd>E</kbd></button>
+</nav>
+<div id="carriage-controls" class="panel" role="group" aria-label="Horse carriage">
+ <button type="button" id="carriage-view" aria-keyshortcuts="C"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="15" rx="3"/><path d="m7 6 2-3h6l2 3"/><circle cx="12" cy="13" r="4"/></svg><span>Passenger seat</span><kbd>C</kbd></button>
+ <button type="button" id="carriage-trot" aria-pressed="false" aria-keyshortcuts="Shift" title="Hold Shift or tap to trot"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 5 7 7-7 7m9-14 7 7-7 7"/></svg>Trot <kbd>Shift</kbd></button>
+</div>
+<div id="regatta" class="panel"><span><kbd>A D</kbd> Steer &nbsp; <kbd>W S</kbd> Trim</span><button type="button" id="yacht-view" title="Change model yacht camera (C)"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="15" rx="3"/><path d="m7 6 2-3h6l2 3"/><circle cx="12" cy="13" r="4"/></svg>View <kbd>C</kbd></button></div>
+<div id="pad"><button class="pedal" data-key="KeyA" aria-label="Steer left">←</button><button data-key="KeyW">↑</button><button data-key="KeyS">↓</button><button class="pedal" data-key="KeyD" aria-label="Steer right">→</button><button class="lift" data-key="Space">+</button><button class="lift" data-key="KeyQ">−</button>
+ <button id="bike-bell" type="button" aria-label="Ring bicycle bell" aria-keyshortcuts="B" title="Ring bell (B)">
+  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 16h18M5 16v-2a7 7 0 0 1 14 0v2M12 7V4M10.6 4h2.8M8 20h8M5.5 6 4 4.5M18.5 6 20 4.5"/></svg>
+ </button>
+</div>
+<div id="load" class="mn-shell">
+ <div class="mn-plate" aria-hidden="true"></div>
+ <div class="mn-head"><span class="mn-city"><span class="mn-roundel">🚔</span> GrandAnadie</span>
+ </div>
+ <div class="mn-wait">
+  <div class="mn-destination"><div class="mn-kicker" id="mn-area">SoHo</div><h2 id="mn-stop">Greene Street</h2></div>
+  <div class="mn-tip"></div>
+  <div class="mn-progress">
+   <div id="meter" role="progressbar" aria-label="Loading Manhattan" aria-valuemin="0" aria-valuemax="100"><div></div></div>
+   <div class="mn-loading"><span id="status" role="status">Leyendo el mapa…</span><span id="mn-percent"></span></div>
+  </div>
+  <div class="mn-rescue" hidden><button type="button" data-retry>Reintentar</button><button type="button" data-safe>Usar calidad baja</button></div>
+ </div>
+</div>
+<dialog id="home" class="mn-shell" aria-label="Manhattan main menu">
+ <div class="mn-plate" aria-hidden="true"></div>
+ <div class="mn-head">
+  <span class="mn-city"><span class="mn-roundel">🚔</span> GrandAnadie</span>
+ </div>
+ <p id="mn-audio-hint" hidden>For sound, click once or press a keyboard key.</p>
+ <div class="mn-main">
+  <div class="mn-page" data-page="main">
+   <h1><svg class="mn-sign" role="img" aria-label="Manhattan" viewBox="0 0 575 100" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+ <path d="M0 100V0h25l11 59L48 0h24v100H55V34l-12 66H29L17 34v66Z"/>
+ <g fill-rule="evenodd">
+  <path id="mn-a" d="M76 100L96 0h23l20 100h-20l-3-20H98l-3 20Zm24.5-36H113l-6.3-39Z"/>
+  <path id="mn-n" d="M143 100V0h20l21 59V0h18v100h-19l-22-60v60Z"/>
+  <path d="M211 100V0h20v40h18V0h20v100h-20V58h-18v42Z"/>
+  <use href="#mn-a" x="197"/><path id="mn-t" d="M330 0h57v18h-18.5v82h-20V18H330Z"/>
+  <use href="#mn-t" x="61"/><use href="#mn-a" x="371"/><use href="#mn-n" x="371"/>
+ </g>
+</svg></h1>
+   <div class="mn-nav" id="mn-start" role="group" aria-label="Start game">
+    <button class="mn-play" id="mn-begin" type="button" autofocus data-go="1">Start exploring</button>
+    <button type="button" data-to="places">Choose a start</button>
+    <button type="button" data-to="options">Settings</button>
+    <button type="button" data-to="controls">Controls</button>
+    <button type="button" data-to="about">Credits</button>
+   </div>
+   <div class="mn-nav" id="mn-paused" role="group" aria-label="Pause menu" hidden>
+    <button class="mn-play" data-back type="button">Resume</button>
+    <button type="button" data-overlay="activities">Activities <kbd data-pad-label="12" data-pc="U">U</kbd></button>
+    <button type="button" data-overlay="map">Map <kbd data-pad-label="8" data-pc="G">G</kbd></button>
+    <button type="button" data-overlay="scene">Time &amp; weather <kbd>N</kbd></button>
+    <button type="button" data-overlay="photo">Photo mode <kbd>P</kbd></button>
+    <button type="button" data-overlay="help" hidden>Driving controls <kbd>I</kbd></button>
+    <button type="button" data-to="options">Settings</button>
+    <button type="button" data-to="controls">Controls</button>
+    <button type="button" data-to="exit">Return to title</button>
+   </div>
+  </div>
+  <div class="mn-page" data-page="places" hidden>
+   <button type="button" class="mn-back" data-back>Back</button>
+   <h2>Choose a start</h2>
+   <div class="mn-list" id="mn-places" role="group" aria-label="Places and rides"></div>
+  </div>
+  <div class="mn-page" data-page="options" hidden>
+   <button type="button" class="mn-back" data-back>Back</button>
+   <h2>Settings</h2>
+   <div class="mn-setting" id="mn-graphics">
+    <div class="mn-kicker">Graphics quality</div>
+    <div id="mn-tiers" role="group" aria-label="Graphics quality">
+     <button type="button" data-tier="auto">Auto</button>
+     <button type="button" data-tier="high">High</button>
+     <button type="button" data-tier="balanced">Balanced</button>
+     <button type="button" data-tier="low">Low</button>
+    </div>
+    <p id="mn-detail" aria-live="polite"></p>
+   </div>
+   <div class="mn-toggles">
+    <button type="button" data-to="pad">Controller <span aria-hidden="true">›</span></button>
+    <button type="button" id="mn-hud-button" data-toggle="hud" hidden aria-pressed="true">Show HUD <span></span></button>
+    <button type="button" data-toggle="fps" aria-pressed="false">Show frame rate <span></span></button>
+    <button type="button" data-to="audio">Audio <span aria-hidden="true">›</span></button>
+   </div>
+   <button type="button" class="mn-play" data-to="apply" hidden>Apply &amp; restart</button>
+  </div>
+  <div class="mn-page" data-page="audio" hidden>
+   <button type="button" class="mn-back" data-back>Settings</button>
+   <h2>Audio</h2>
+   <div id="mn-levels">
+    <label><span>City &amp; voices</span><output for="mn-city-gain"></output><input type="range" id="mn-city-gain" min="0" max="100" step="5" data-gain="city"></label>
+    <label><span>Menu music</span><output for="mn-music-gain"></output><input type="range" id="mn-music-gain" min="0" max="100" step="5" data-gain="music"></label>
+    <label><span>Menu effects</span><output for="mn-effects-gain"></output><input type="range" id="mn-effects-gain" min="0" max="100" step="5" data-gain="effects"></label>
+   </div>
+   <div class="mn-toggles">
+    <button type="button" data-toggle="music" aria-pressed="true">Menu music <span></span></button>
+    <button type="button" data-toggle="master" aria-pressed="true">All sound <span></span></button>
+   </div>
+  </div>
+  <div class="mn-page" data-page="pad" hidden>
+   <button type="button" class="mn-back" data-back>Settings</button>
+   <h2>Controller</h2>
+   <p id="mn-connected"></p>
+   <div id="mn-pad-settings"></div>
+   <div class="mn-pad-links"><button type="button" data-to="controls">View controls</button><button id="mn-defaults" type="button">Restore defaults</button></div>
+  </div>
+  <div class="mn-page" data-page="controls" hidden>
+   <button type="button" class="mn-back" data-back>Back</button>
+   <h2>Controls</h2>
+   <div id="mn-sections" role="group" aria-label="Control guide"></div>
+   <div id="mn-inputs" aria-live="polite"></div>
+  </div>
+  <div class="mn-page" data-page="about" hidden>
+   <button type="button" class="mn-back" data-back>Back</button>
+   <h2>Credits</h2>
+   <p class="mn-note">Manhattan is a playable portrait of New York, built from public city data, hand-crafted street scenes and a little imagination.</p>
+   <div class="mn-kicker">Graphics</div><p>Three.js &amp; WebGL</p>
+   
+   <a href="credits.html" data-open-credits>Full credits &amp; sources</a>
+  </div>
+  <div class="mn-page" data-page="confirm" hidden>
+   <h2></h2><p class="mn-note">This ends your current ride or job.</p>
+   <div class="mn-nav"><button class="mn-play" type="button" data-back>Cancel</button><button type="button" data-confirm></button></div>
+  </div>
+ </div>
+ <div class="mn-foot">
+  <div class="mn-control-tips"><kbd>↑</kbd><kbd>↓</kbd> Navigate <kbd>Enter</kbd> Select <kbd>Esc</kbd> <span>Back</span></div>
+  <div id="mn-pad-hints" hidden></div>
+  <div id="mn-scenes" role="group" aria-label="City views">
+   <button type="button" data-skip="-1" aria-label="Previous city view"></button>
+   <span id="mn-place-title">Midtown</span>
+   <button type="button" data-skip="1" aria-label="Next city view"></button>
+  </div>
+ </div>
+</dialog>
+<div id="mn-fps" hidden></div>
+<noscript><div style="position:fixed;inset:0;background:#111;color:white;padding:10%;z-index:10001">Enable JavaScript to play Manhattan.</div></noscript>
+<dialog id="guide" aria-label="Explore Manhattan">
+ <div id="side"><div id="caption"><small>New York City</small><h1>Manhattan</h1></div>
+ <label id="search"><svg viewBox="0 0 20 20"><circle cx="8.7" cy="8.7" r="6.2"/><path d="m13.6 13.6 4.4 4.4"/></svg><input id="query" type="search" placeholder="Search places or addresses" autocomplete="off" spellcheck="false" aria-label="Search places or addresses"></label>
+ <div id="route-tools" hidden>
+  <button type="button" id="jump-mode" aria-pressed="true" title="Go to a place instantly">Jump</button>
+  <button type="button" id="route-mode" aria-pressed="false" title="Plan a drive from here">
+  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 13V9h6m-2-2 2 2-2 2M2 10l8-8 8 8-8 8Z"/></svg>Directions</button>
+  <span id="route-info">Pick a destination</span>
+  <button type="button" id="route-stop" title="End directions" hidden>End</button></div>
+ <nav id="filters"><button class="on" data-cat="all">All</button><button data-cat="streets">Streets</button><button data-cat="inside">Inside</button><button data-cat="shops">Shops</button><button data-cat="air">Fly</button></nav>
+ <div id="shopInfo" hidden>Walk-in shops near the map center · Interior layouts are approximate.</div>
+ <div id="results"></div>
+ <div id="credit"><a href="credits.html" data-open-credits>Sources &amp; credits</a><button id="copy-view" title="Copy a link with the current camera position">Copy view link</button></div>
+ </div>
+ <div id="chart"><canvas id="paper"></canvas>
+ <div id="atlasTools">
+  <button id="coverage" aria-pressed="false" title="Highlight buildings with custom models" hidden><svg aria-hidden="true" viewBox="0 0 20 20"><path d="m2 7 8-4 8 4-8 4zM2 10l8 4 8-4M2 13l8 4 8-4"/></svg>Custom detail</button>
+  <button id="whole" title="Fit all of Manhattan" aria-label="Fit all of Manhattan"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M3 7V3h4m6 0h4v4M3 13v4h4m6 0h4v-4"/></svg></button>
+ </div>
+ <button id="close" aria-label="Close map" title="Close (Esc)">×</button>
+ <div id="zoom"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="findme" title="Your position" aria-label="Your position">◎</button></div>
+ <div id="placepin" hidden><strong id="address"></strong><div><button id="route-here" hidden>Directions</button><button id="visit">Jump on foot</button><button id="drive-here">Jump by car</button><button id="over">Fly above</button></div></div>
+ <div id="detailKey" role="status" hidden></div>
+ <div id="hint">Drag the map &nbsp;·&nbsp; Scroll to zoom &nbsp;·&nbsp; Click to visit</div>
+ </div>
+</dialog>
+<script>window.__AN1='';(()=>{const c=()=>{const h=location.hash.slice(1);return/^[A-Z0-9]{4,8}$/.test(h)?h:'';},h=c();if(h){window.__AN1=h;history.replaceState(history.state,'',location.pathname+location.search);}addEventListener('hashchange',e=>{if(c()){e.stopImmediatePropagation();location.reload();}});})()</script>
+<script>navigator.serviceWorker?.register("sw.js",{updateViaCache:"none"}).catch(()=>{})</script>
+<script src="reader.js"></script>
+<script src="map-pages.js"></script>
+<script src="edition.js"></script>
+<script src="city-pack-0.js"></script>
+<script src="three.js"></script>
+<script src="city-pack-1.js"></script>
+<script src="kit.js"></script>
+<script src="base.js"></script>
+<script src="crossing.js"></script>
+<script src="city/roadActors.js"></script>
+<script src="city/rinkRide.js"></script>
+<script src="city/rinkHud.js"></script>
+<script src="city-pack-2.js"></script>
+<script src="city/hoopHud.js"></script>
+<script src="city-pack-3.js"></script>
+<script src="city/rallyHud.js"></script>
+<script src="city-pack-4.js"></script>
+<script src="city/recordings.js"></script>
+<script src="sound.js"></script>
+<script src="lens.js"></script>
+<script src="walk.js"></script>
+<script src="city-pack-5.js"></script>
+<script src="city/fareVoice.js"></script>
+<script src="city-pack-6.js"></script>
+<script src="city/cabView.js"></script>
+<script src="city-pack-7.js"></script>
+<script src="city/miniAtlas.js"></script>
+<script src="city/minimap.js"></script>
+<script src="city/arrival.js"></script>
+<script src="city/pipeline.js"></script>
+<script src="city/activities.js"></script>
+<script src="city-pack-8.js"></script>
+<script src="main.js"></script>
+<script type="module" src="csl/Entra.js"></script></body></html>

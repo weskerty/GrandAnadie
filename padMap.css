@@ -1,0 +1,63 @@
+/* Match the dim layer in the second, inert atlas sample. Keep the
+   real dialog closed and preserve the exact map canvas size. */
+body:has(#guide.preparing[data-pad-map])::before{
+ content:'';position:fixed;inset:0;z-index:101;pointer-events:none;background:#0b1211c5
+}
+#guide.preparing[data-pad-map]{z-index:102}
+body:has(#guide.preparing[data-pad-map],#home.preparing) #minimap{visibility:hidden;opacity:0}
+#mapPadAim,#mapPadBar,#guide[data-pad-map] :is(#hint,#zoom){display:none}
+#guide[data-pad-map] [data-map-focus]{
+ outline:2px solid #915509;outline-offset:-2px;
+ box-shadow:inset 0 0 0 4px #ffd571;border-radius:6px
+}
+#guide[data-pad-map] #results button[data-map-focus]{
+ background:#20312e;color:#fff9e8;padding-inline-start:10px
+}
+#guide[data-pad-map] #results button[data-map-focus] :is(em,.arrow){color:#d9e4db}
+#guide[data-pad-map] #placepin button[data-map-focus],
+#guide[data-pad-map] #route-tools button[data-map-focus],
+#guide[data-pad-map] #atlasTools button[data-map-focus]{background:#ffc83b;color:#211c11}
+#guide[data-pad-map=map] #mapPadAim{
+ display:block;position:absolute;left:50%;top:50%;width:0;height:0;pointer-events:none;z-index:2
+}
+#mapPadAim::before{
+ content:"";position:absolute;left:-12px;top:-12px;width:20px;height:20px;border:2px solid #ffcb44;
+ border-radius:100%;box-shadow:0 0 0 2px #1b2825,inset 0 0 0 1px #1b2825,0 2px 6px #0004
+}
+#mapPadAim:has(span:empty)::after{
+ content:"";position:absolute;left:-2px;top:-2px;width:4px;height:4px;background:#1a2826;border-radius:100%
+}
+#mapPadAim span:not(:empty){
+ position:absolute;bottom:22px;left:0;transform:translateX(-50%);
+ background:#1b2825;color:white;font-weight:600;line-height:1.35;
+ padding:6px 11px;border-radius:6px;box-shadow:0 4px 14px #13251733;
+ white-space:nowrap;max-width:min(330px,58vw);overflow:hidden;text-overflow:ellipsis
+}
+#guide[data-pad-map] #mapPadBar{
+ display:grid;gap:6px;position:absolute;pointer-events:none;z-index:3;
+ bottom:15px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 24px);
+ padding:10px 14px;border:1px solid #fff2;border-radius:10px;background:#15211ff2;
+ box-shadow:0 4px 17px #0b151632;color:#f7f7f3;font-size:12px;font-weight:550;
+}
+#mapPadBar>div{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px 14px}
+#mapPadBar>div:empty{display:none}
+#mapPadBar>div+div{font-size:11px;color:#d7e3de}
+#mapPadBar span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+#mapPadBar kbd{
+ display:inline-block;text-align:center;min-width:18px;padding:1px 5px;line-height:16px;
+ font-family:inherit;font-weight:700;font-size:11px;letter-spacing:.15px;
+ background:#ffc83b;color:#15211f;border-radius:5px
+}
+#mapPadBar>div+div kbd{background:#ffffff19;color:#f9f7ed}
+#mapPadBar .mapCurrent{color:#ffc83b;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+#guide[data-pad-map] #detailKey{bottom:90px;max-width:calc(100% - 32px)}
+@media(max-width:1050px),(max-height:580px){
+ #guide[data-pad-map] #mapPadBar{bottom:8px;font-size:11px;padding:7px;gap:4px;max-width:calc(100% - 14px)}
+ #mapPadBar>div{gap:4px 8px}
+ #mapPadBar span{gap:4px}
+ #mapPadBar kbd{font-size:10px;min-width:15px;padding:0 4px}
+ #guide[data-pad-map] #detailKey{bottom:auto;top:60px;left:8px;max-width:calc(100% - 16px)}
+}
+@media(min-width:470px) and (max-width:740px) and (max-height:540px){
+ #mapPadAim span:not(:empty){max-width:calc(100vw - 290px)}
+}

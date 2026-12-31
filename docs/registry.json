@@ -1,0 +1,501 @@
+{
+  "snapshot": "2026-12-26",
+  "note": "Metadata checked on the date above. This register records the public catalog at review time. Data used to construct the game may come from older editions. Dates on these records describe the portals. See docs/city.md and docs/transit.md for changes, scope and omissions.",
+  "datasets": [
+    {
+      "id": "2w2g-fk3i",
+      "url": "https://data.cityofnewyork.us/api/views/2w2g-fk3i",
+      "title": "NYCDEP Citywide Catch Basins",
+      "agency": "Department of Environmental Protection (DEP)",
+      "portalDataUpdate": "2025-12-18",
+      "portalMetadataUpdate": "2025-12-18",
+      "metadataSha256": "4322115fb8d1ffa9c1b6e397cca26bfb9914a6f86f6882f5bf59246b3a46d6c4"
+    },
+    {
+      "id": "43nn-pn8j",
+      "url": "https://data.cityofnewyork.us/api/views/43nn-pn8j",
+      "title": "DOHMH New York City Restaurant Inspection Results",
+      "agency": "Department of Health and Mental Hygiene (DOHMH)",
+      "portalDataUpdate": "2026-12-25",
+      "portalMetadataUpdate": "2026-12-25",
+      "metadataSha256": "f3892636d3142c2ad167466b7a60694a9acbdafcc33596b34d1862591103b646"
+    },
+    {
+      "id": "52n9-sdep",
+      "url": "https://data.cityofnewyork.us/api/views/52n9-sdep",
+      "title": "NYC Planimetric Database: Sidewalk",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2024-04-24",
+      "portalMetadataUpdate": "2025-12-10",
+      "metadataSha256": "a6144ea18a0c6ed331f935afed8fe08c7536082991bff8fd7f19aa42e1a7d877"
+    },
+    {
+      "id": "592z-n7dk",
+      "url": "https://data.cityofnewyork.us/api/views/592z-n7dk",
+      "title": "Bicycle Parking",
+      "agency": "Department of Transportation (DOT)",
+      "portalDataUpdate": "2026-12-14",
+      "portalMetadataUpdate": "2026-12-14",
+      "metadataSha256": "89bc66551f7b2bd1ae694e50d7e5371643d0352b5b5931b657eb22167bc927d3"
+    },
+    {
+      "id": "5bgh-vtsn",
+      "url": "https://data.cityofnewyork.us/api/views/5bgh-vtsn",
+      "title": "Hydrants",
+      "agency": "Department of Environmental Protection (DEP)",
+      "portalDataUpdate": "2025-12-18",
+      "portalMetadataUpdate": "2025-12-18",
+      "metadataSha256": "23e1771a74a04462947bc576d8422a2508c680eeecbf745f254c633562139fee"
+    },
+    {
+      "id": "5zhs-2jue",
+      "url": "https://data.cityofnewyork.us/api/views/5zhs-2jue",
+      "title": "BUILDING",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2026-12-21",
+      "portalMetadataUpdate": "2026-07-08",
+      "metadataSha256": "066488a0dbc2a5d57ca71d9e0df19a097b695039dcb27c22c1e171f35af4b29c"
+    },
+    {
+      "id": "64uk-42ks",
+      "url": "https://data.cityofnewyork.us/api/views/64uk-42ks",
+      "title": "Primary Land Use Tax Lot Output (PLUTO)",
+      "agency": "Department of City Planning (DCP)",
+      "portalDataUpdate": "2026-11-23",
+      "portalMetadataUpdate": "2026-11-23",
+      "metadataSha256": "67b24ea5f42a76c9463765a88fa733b475389bbe430f756e986b4bb47b3625ff"
+    },
+    {
+      "id": "693u-uax6",
+      "url": "https://data.cityofnewyork.us/api/views/693u-uax6",
+      "title": "Parking Meters Locations and Status",
+      "agency": "Department of Transportation (DOT)",
+      "portalDataUpdate": "2026-12-21",
+      "portalMetadataUpdate": "2026-12-21",
+      "metadataSha256": "53fa9992a25468a846c9e267c10818bf536feb6829cc52295e679ca470662d6a"
+    },
+    {
+      "id": "6yyb-pb25",
+      "url": "https://data.cityofnewyork.us/api/views/6yyb-pb25",
+      "title": "Street Pavement Ratings",
+      "agency": "Department of Transportation (DOT)",
+      "portalDataUpdate": "2026-12-01",
+      "portalMetadataUpdate": "2026-12-01",
+      "metadataSha256": "275eae51308da9698603922c112218c9815bdb19345945e26d44d1305f1072f0"
+    },
+    {
+      "id": "7cgt-uhhz",
+      "url": "https://data.cityofnewyork.us/api/views/7cgt-uhhz",
+      "title": "NYC Planimetric Database: Parking Lot",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2024-04-25",
+      "portalMetadataUpdate": "2025-12-10",
+      "portalLicense": "PUBLIC_DOMAIN",
+      "metadataSha256": "a62d19bdc4e00003b7ca94ecf137f6d70d6f4898d4a47d050b6de4c446c41178"
+    },
+    {
+      "id": "7sc8-jtbz",
+      "url": "https://data.cityofnewyork.us/api/views/7sc8-jtbz",
+      "title": "Topobathymetric LiDAR Data (2017)",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2018-12-12",
+      "portalMetadataUpdate": "2025-09-11",
+      "metadataSha256": "9c5ce08038620635b052656a1ed898773d947c89d58acae62fd0eaca17b57024"
+    },
+    {
+      "id": "82zj-84is",
+      "url": "https://data.cityofnewyork.us/api/views/82zj-84is",
+      "title": "Forestry Planting Spaces",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "portalDataUpdate": "2026-12-24",
+      "portalMetadataUpdate": "2026-12-24",
+      "metadataSha256": "12080da88ba59449e36cca72f0be020fd5ac6b6188a05153b070bec8a8558850"
+    },
+    {
+      "id": "8znf-7b2c",
+      "url": "https://data.cityofnewyork.us/api/views/8znf-7b2c",
+      "title": "DSNY Litter Basket Inventory",
+      "agency": "NYC Department of Sanitation",
+      "portalDataUpdate": "2026-12-22",
+      "portalMetadataUpdate": "2026-12-22",
+      "metadataSha256": "8002e559f8fa931dc0fa41df4faeb1085e80d531ed6b09040ac07d3303bf7419"
+    },
+    {
+      "id": "92iy-9c3n",
+      "url": "https://data.cityofnewyork.us/api/views/92iy-9c3n",
+      "title": "Storefronts Reported Vacant or Not",
+      "agency": "Department of Finance (DOF)",
+      "portalDataUpdate": "2026-10-13",
+      "portalMetadataUpdate": "2026-10-13",
+      "metadataSha256": "85aeb75767e3d9326326295d9bb3d2d8dda09555f4b8b819adfcbc59800eb006"
+    },
+    {
+      "id": "9nt8-h7nd",
+      "url": "https://data.cityofnewyork.us/api/views/9nt8-h7nd",
+      "title": "2020 Neighborhood Tabulation Areas (NTAs)",
+      "agency": "Department of City Planning (DCP)",
+      "portalDataUpdate": "2026-11-02",
+      "portalMetadataUpdate": "2026-11-02",
+      "metadataSha256": "c1f03d68c03688f87092b0d4f43e6ad7f2c38ae57b3d2e9097cb1ec0e5998103"
+    },
+    {
+      "id": "anc7-97cy",
+      "url": "https://data.cityofnewyork.us/api/views/anc7-97cy",
+      "title": "NYC Planimetric Database: Railroad Line",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2024-04-25",
+      "portalMetadataUpdate": "2025-12-10",
+      "metadataSha256": "5bf6e161a84866b88d2b8f3868c64c6bf238f171c5b098cedb3e33f6d196ce68"
+    },
+    {
+      "id": "de3m-c5p4",
+      "url": "https://data.cityofnewyork.us/api/views/de3m-c5p4",
+      "title": "Accessible Pedestrian Signal Locations",
+      "agency": "Department of Transportation (DOT)",
+      "portalDataUpdate": "2026-12-18",
+      "portalMetadataUpdate": "2026-12-18",
+      "metadataSha256": "36d724e98c02d75f532784b84f047a890b40d80513f71bf7b7e3db64bd6fd23d"
+    },
+    {
+      "id": "dwer-xbgx",
+      "url": "https://data.cityofnewyork.us/api/views/dwer-xbgx",
+      "title": "NYC Planimetric Database: Railroad Structure",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2024-04-30",
+      "portalMetadataUpdate": "2025-12-10",
+      "metadataSha256": "8df0c600666cc765d61a68ecebc3277d5b642cb49703bb4892b3e493c8ab7c66"
+    },
+    {
+      "id": "ees7-4ufv",
+      "url": "https://data.cityofnewyork.us/api/views/ees7-4ufv",
+      "title": "NYC Planimetric Database: Median",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2024-04-24",
+      "portalMetadataUpdate": "2025-12-10",
+      "metadataSha256": "c14888ef88f95213ca507a929d972f0dfaacda3e9fa0fa0d796d9274bf236893"
+    },
+    {
+      "id": "esmy-s8q5",
+      "url": "https://data.cityofnewyork.us/api/views/esmy-s8q5",
+      "title": "Seating Locations",
+      "agency": "Department of Transportation (DOT)",
+      "portalDataUpdate": "2026-12-14",
+      "portalMetadataUpdate": "2026-12-14",
+      "metadataSha256": "12f396036fe613a34012919cfe279bb96862f6735ad9bf0ca79f0b85af925f77"
+    },
+    {
+      "id": "ffaf-8mrv",
+      "url": "https://data.cityofnewyork.us/api/views/ffaf-8mrv",
+      "title": "DOT In-house Street Resurfacing Projects",
+      "agency": "Department of Transportation (DOT)",
+      "portalDataUpdate": "2026-12-15",
+      "portalMetadataUpdate": "2026-12-15",
+      "metadataSha256": "0fe3a15ad222546040e5b8eedb8a2453547d2746696c5ced4d47a6507546a398"
+    },
+    {
+      "id": "gpmc-yuvp",
+      "url": "https://data.cityofnewyork.us/api/views/gpmc-yuvp",
+      "title": "Individual Landmark and Historic District Building Database",
+      "agency": "Landmarks Preservation Commission (LPC)",
+      "portalDataUpdate": "2026-12-03",
+      "portalMetadataUpdate": "2026-12-03",
+      "metadataSha256": "6ea6f6d03011d2bbf6ff8bfb8100f42a2e37474651166789f0a10bad7138146f"
+    },
+    {
+      "id": "gthc-hcne",
+      "url": "https://data.cityofnewyork.us/api/views/gthc-hcne",
+      "title": "Borough Boundaries",
+      "agency": "Department of City Planning (DCP)",
+      "portalDataUpdate": "2026-11-02",
+      "portalMetadataUpdate": "2026-11-02",
+      "metadataSha256": "f3bd799c65880efe331e440df5744d4fe2f5361290ac355915a0076d8f85ad98"
+    },
+    {
+      "id": "he6d-2qns",
+      "url": "https://data.cityofnewyork.us/api/views/he6d-2qns",
+      "title": "Land Cover Raster Data (2017) – 6in Resolution",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2018-12-07",
+      "portalMetadataUpdate": "2022-09-23",
+      "metadataSha256": "9cc0876090f0993e746f1ea7992f4e675b1b245edab4aba61ec8d222ee841f88"
+    },
+    {
+      "id": "hn5i-inap",
+      "url": "https://data.cityofnewyork.us/api/views/hn5i-inap",
+      "title": "Forestry Tree Points",
+      "agency": "Department of Parks and Recreation",
+      "portalDataUpdate": "2026-12-24",
+      "portalMetadataUpdate": "2026-12-24",
+      "metadataSha256": "7dd572bb9e78bae8981b37e8ae3b4fa1ccec70fc85bfa343c11464e14b107567"
+    },
+    {
+      "id": "i36f-5ih7",
+      "url": "https://data.cityofnewyork.us/api/views/i36f-5ih7",
+      "title": "NYC Planimetric Database: Roadbed",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2024-04-24",
+      "portalMetadataUpdate": "2025-12-10",
+      "metadataSha256": "29abba72527b8d631c004ce2bc506e15ff0d596d6207a8722174ab50c682b1c6"
+    },
+    {
+      "id": "i38t-6if2",
+      "url": "https://data.cityofnewyork.us/api/views/i38t-6if2",
+      "title": "TAX_LOT_POLYGON",
+      "agency": "Department of Finance (DOF)",
+      "portalDataUpdate": "2026-12-01",
+      "portalMetadataUpdate": "2026-07-06",
+      "metadataSha256": "e38d40dedde39b5c49b37eb91e750456c358328fb9ed6cda504a09e8d60ee592"
+    },
+    {
+      "id": "inkn-q76z",
+      "url": "https://data.cityofnewyork.us/api/views/inkn-q76z",
+      "title": "Centerline",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2026-12-20",
+      "portalMetadataUpdate": "2025-04-15",
+      "metadataSha256": "36961073789580acb868addb62b6bac3a566fe240a2fce1b5fddfbd68ccad6ad"
+    },
+    {
+      "id": "j55h-3upk",
+      "url": "https://data.cityofnewyork.us/api/views/j55h-3upk",
+      "title": "Playgrounds with Dedicated Children's Areas (DCAs)",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "portalDataUpdate": "2026-12-06",
+      "portalMetadataUpdate": "2026-12-06",
+      "metadataSha256": "da73f26a526213b4e65ab7637c9b291f4a3618c17079d679dd65c77b20baebad"
+    },
+    {
+      "id": "k5k6-6jex",
+      "url": "https://data.cityofnewyork.us/api/views/k5k6-6jex",
+      "title": "NYC DOT Pedestrian Plazas - Polygon",
+      "agency": "Department of Transportation (DOT)",
+      "portalDataUpdate": "2026-12-02",
+      "portalMetadataUpdate": "2026-12-02",
+      "metadataSha256": "77cc3e3d65f82e727bf7015e2c0c12509dcda822a1933e8c37106bca2c446f51"
+    },
+    {
+      "id": "kuxa-tauh",
+      "url": "https://data.cityofnewyork.us/api/views/kuxa-tauh",
+      "title": "City Bench Locations (Historical)",
+      "agency": "Department of Transportation (DOT)",
+      "portalDataUpdate": "2020-12-22",
+      "portalMetadataUpdate": "2024-08-28",
+      "metadataSha256": "34d33ecc1a71912ec0ead7c0e22cc0b3ea749279b79d01eb30a790de34a40d73"
+    },
+    {
+      "id": "mzxg-pwib",
+      "url": "https://data.cityofnewyork.us/api/views/mzxg-pwib",
+      "title": "New York City Bike Routes",
+      "agency": "Department of Transportation (DOT)",
+      "portalDataUpdate": "2026-07-24",
+      "portalMetadataUpdate": "2026-07-24",
+      "metadataSha256": "fc69bbf2358fd24b0a16b52ca982f00e082a5654f6438fbeb55b28a26dec7ff8"
+    },
+    {
+      "id": "ns8x-qshd",
+      "url": "https://data.cityofnewyork.us/api/views/ns8x-qshd",
+      "title": "WalkNYC Sign Locations",
+      "agency": "Department of Transportation (DOT)",
+      "portalDataUpdate": "2026-12-14",
+      "portalMetadataUpdate": "2026-12-14",
+      "metadataSha256": "66a2dd21946f53dc127dd10bb5e39a1789d4aed6f2a91c504d2dfc85681fc5d9"
+    },
+    {
+      "id": "pjs3-c3z5",
+      "url": "https://data.cityofnewyork.us/api/views/pjs3-c3z5",
+      "title": "NYC Planimetric Database: Hydrography",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2024-04-24",
+      "portalMetadataUpdate": "2025-12-10",
+      "metadataSha256": "c36f5aba7f37a0a79561c412c6aae356f1d9222048df57e55615027fa310a885"
+    },
+    {
+      "id": "qt6m-xctn",
+      "url": "https://data.cityofnewyork.us/api/views/qt6m-xctn",
+      "title": "Street Sign Work Orders",
+      "agency": "Department of Transportation (DOT)",
+      "portalDataUpdate": "2026-12-03",
+      "portalMetadataUpdate": "2026-12-03",
+      "metadataSha256": "6a6948987fd0d9747668954f746fd7ec9786972e75848e80813986826aad2e76"
+    },
+    {
+      "id": "s4kf-3yrf",
+      "url": "https://data.cityofnewyork.us/api/views/s4kf-3yrf",
+      "title": "LinkNYC Kiosk Locations",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2026-04-02",
+      "portalMetadataUpdate": "2026-04-02",
+      "metadataSha256": "90dcaec0da47fafd4e9cd5af38b234c724a78ef6dafc0726125288d28f24eb59"
+    },
+    {
+      "id": "skyk-mpzq",
+      "url": "https://data.cityofnewyork.us/api/views/skyk-mpzq",
+      "title": "Historic Districts",
+      "agency": "Landmarks Preservation Commission (LPC)",
+      "portalDataUpdate": "2026-12-03",
+      "portalMetadataUpdate": "2026-12-03",
+      "metadataSha256": "d5a3bb91e7c50451207647a3b701e15f2d72794e97c4260564e01dda23658e69"
+    },
+    {
+      "id": "t4f2-8md7",
+      "url": "https://data.cityofnewyork.us/api/views/t4f2-8md7",
+      "title": "Bus Stop Shelters",
+      "agency": "NYC Department of Transportation",
+      "portalDataUpdate": "2026-10-01",
+      "portalMetadataUpdate": "2026-10-01",
+      "metadataSha256": "30238ef8adf6a9c0d25f95dc6077f0ce97aa7c6c1a9a17c670f581c193eb9487"
+    },
+    {
+      "id": "tnru-abg2",
+      "url": "https://data.cityofnewyork.us/api/views/tnru-abg2",
+      "title": "3-D Building Model",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2016-04-18",
+      "portalMetadataUpdate": "2023-03-02",
+      "metadataSha256": "2ccdd56e1e62ef9e625db5aeda7eed42f7f804a9a5eeaf8605fb5be2813f70de"
+    },
+    {
+      "id": "ue2e-9jm2",
+      "url": "https://data.cityofnewyork.us/api/views/ue2e-9jm2",
+      "title": "NYC Planimetric Database: Public Plazas",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2024-04-24",
+      "portalMetadataUpdate": "2025-12-10",
+      "metadataSha256": "6363dd7854cc2768da9bfd067a26aed31b92dbfd193c7e65464c7b2d6a1e7a78"
+    },
+    {
+      "id": "uf93-f8nk",
+      "url": "https://data.cityofnewyork.us/api/views/uf93-f8nk",
+      "title": "AddressPoint",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2026-07-07",
+      "portalMetadataUpdate": "2026-07-10",
+      "metadataSha256": "10949f699449d6ec4a9eb75aba91f03e5d5a16ca55ead922cd6b6d9f988fdcb5"
+    },
+    {
+      "id": "ufzp-rrqu",
+      "url": "https://data.cityofnewyork.us/api/views/ufzp-rrqu",
+      "title": "Pedestrian Ramp Locations",
+      "agency": "Department of Transportation (DOT)",
+      "portalDataUpdate": "2021-10-27",
+      "portalMetadataUpdate": "2022-05-09",
+      "metadataSha256": "dd596dd8ca10af3945f903db68ce47581456ed42268c8b2b6358b09c5eab701d"
+    },
+    {
+      "id": "uvpi-gqnh",
+      "url": "https://data.cityofnewyork.us/api/views/uvpi-gqnh",
+      "title": "2015 Street Tree Census - Tree Data",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "portalDataUpdate": "2017-10-04",
+      "portalMetadataUpdate": "2024-11-12",
+      "metadataSha256": "f1c8291dad5e464728c91c143e9a84ec16ae9aa9891cbe3bfe203ae1ac1fcc6b"
+    },
+    {
+      "id": "vjbm-hsyr",
+      "url": "https://data.cityofnewyork.us/api/views/vjbm-hsyr",
+      "title": "Parks Trails",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "portalDataUpdate": "2026-12-15",
+      "portalMetadataUpdate": "2026-12-15",
+      "metadataSha256": "218dba1176e15ed7ce1f2c4cb57710444d3c8efdd06cbe1108685ee4a37b7257"
+    },
+    {
+      "id": "w7w3-xahh",
+      "url": "https://data.cityofnewyork.us/api/views/w7w3-xahh",
+      "title": "Issued Licenses",
+      "agency": "Department of Consumer and Worker Protection (DCWP)",
+      "portalDataUpdate": "2026-12-25",
+      "portalMetadataUpdate": "2026-12-25",
+      "metadataSha256": "739054bbc677c80f9c5b84a133016349345030ff805e1d548163d4fd11220b7e"
+    },
+    {
+      "id": "w9zq-xm8b",
+      "url": "https://data.cityofnewyork.us/api/views/w9zq-xm8b",
+      "title": "Newsstands",
+      "portalDataUpdate": "2026-03-02",
+      "portalMetadataUpdate": "2026-03-02",
+      "metadataSha256": "f01bcfa19687beaa6bac9cb2e04472cc1cd6f9c7f3bd1b919569f9ae817d5f97"
+    },
+    {
+      "id": "weh8-3ujf",
+      "url": "https://data.cityofnewyork.us/api/views/weh8-3ujf",
+      "title": "Synthetic Turf Fields",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "portalDataUpdate": "2026-12-25",
+      "portalMetadataUpdate": "2026-12-25",
+      "metadataSha256": "e5cb63418e68deabf5632e1d2fb60326137b53ade5c67781a5e556120812e7b0"
+    },
+    {
+      "id": "wh2p-dxnf",
+      "url": "https://data.cityofnewyork.us/api/views/wh2p-dxnf",
+      "title": "Borough Boundaries (water areas included)",
+      "agency": "Department of City Planning (DCP)",
+      "portalDataUpdate": "2026-11-02",
+      "portalMetadataUpdate": "2026-11-02",
+      "metadataSha256": "53d9f7e1408fb4a803e97a6320ad1b4bd6bcd2cefbb9a3b0aa071be1705dfdce"
+    },
+    {
+      "id": "y6ja-fw4f",
+      "url": "https://data.cityofnewyork.us/api/views/y6ja-fw4f",
+      "title": "NYC Planimetric Database: Open Space (Parks)",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "portalDataUpdate": "2024-04-25",
+      "portalMetadataUpdate": "2025-12-10",
+      "metadataSha256": "f090ef8ffc77e1e8c506f31c2afe0ba828c3da9bf68f6509b38399fb29086ab3"
+    },
+    {
+      "id": "ycrg-ses3",
+      "url": "https://data.cityofnewyork.us/api/views/ycrg-ses3",
+      "title": "Bus Lanes - Local Streets",
+      "agency": "Department of Transportation (DOT)",
+      "portalDataUpdate": "2026-04-06",
+      "portalMetadataUpdate": "2026-04-06",
+      "metadataSha256": "4f0e28df15a8a40699208f16bb409f17c562e35fe579c8888b41b15a71fe9c9b"
+    },
+    {
+      "id": "2vvn-pdyi",
+      "url": "https://data.ny.gov/api/views/2vvn-pdyi",
+      "title": "NYS Lottery Retailers",
+      "agency": "Gaming Commission",
+      "portalDataUpdate": "2026-12-25",
+      "portalMetadataUpdate": "2026-12-25",
+      "metadataSha256": "187ed2e2e29b8de161dcdcc5c49b1f4c13f80584122a2816b7d770b6816f0b72"
+    },
+    {
+      "id": "9s3h-dpkz",
+      "url": "https://data.ny.gov/api/views/9s3h-dpkz",
+      "title": "Current Liquor Authority Active Licenses",
+      "agency": "Alcoholic Beverage Control, Division of (State Liquor Authority)",
+      "portalDataUpdate": "2026-12-25",
+      "portalMetadataUpdate": "2026-12-25",
+      "metadataSha256": "35a87858bc7af8629c6e8a355c8c2443f9794f8be5922ce55d9e9a0ec8e7589d"
+    },
+    {
+      "id": "ai5j-txmn",
+      "url": "https://data.ny.gov/api/views/ai5j-txmn",
+      "title": "MTA Current Bus Stops",
+      "agency": "Metropolitan Transportation Authority",
+      "portalDataUpdate": "2026-12-02",
+      "portalMetadataUpdate": "2026-01-12",
+      "metadataSha256": "e8eb2a63274b0b239d87cade820c3f59e25da40f9b93acee5a293409ad3a1a39"
+    },
+    {
+      "id": "h2wf-afav",
+      "url": "https://data.ny.gov/api/views/h2wf-afav",
+      "title": "MTA Current Bus Routes",
+      "agency": "Metropolitan Transportation Authority",
+      "portalDataUpdate": "2026-12-02",
+      "portalMetadataUpdate": "2026-01-12",
+      "metadataSha256": "468cd06a8de49015174fa3169815c1c8b3e159d0bb7d07762e24cd381e7bb0d5"
+    },
+    {
+      "id": "i9wp-a4ja",
+      "url": "https://data.ny.gov/api/views/i9wp-a4ja",
+      "title": "MTA Subway Entrances and Exits: 2024",
+      "agency": "Metropolitan Transportation Authority",
+      "portalDataUpdate": "2025-12-05",
+      "portalMetadataUpdate": "2025-12-05",
+      "metadataSha256": "88cba462fb6f50288a629eea0f18b7c6c5e941551ca1181cee8dd53c75db42b9"
+    }
+  ]
+}

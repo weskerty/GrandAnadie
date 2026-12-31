@@ -1,0 +1,173 @@
+/* Controller labels replace the existing keyboard legends. Their host
+   panels still own visibility, progress, disabled state and safe areas. */
+body[data-pad-hud]{
+ --cp-ink:#101517;--cp-fog:#fcf8ed;--cp-sun:#ffc83b;--cp-paper:#e9ece9;
+ --cp-rule:#d3e0e02b;--cp-size:19px
+}
+body[data-pad-hud] .cp-muted,
+body[data-pad-hud] :is(#quick,#help,#alt-help,#motor-keys,#cycling,#pad),
+body[data-pad-hud] :is(#regatta>span,#rink-hud .rink-keys:not(.cp-strip)),
+body[data-pad-hud] :is(#hud,#motor,#river-deck,#reading,#ride,#deck-hint,#elevator,
+ #viewfinder,#bus-panel,#climb,#market-offer,#bike-offer,#karaoke,#carriage-controls,#regatta,
+ #rink-hud,#cage,#rally,#fare-panel,#city-menu) kbd:not(.cp-key),
+body[data-pad-hud] #ph-instructions>div:not(.cp-strip),
+body[data-pad-hud] :is(button:disabled,#ride.docking) .cp-key{display:none!important}
+:is(#hud,body[data-pad-hud]) kbd.cp-key{
+ display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;
+ height:var(--cp-size);min-width:var(--cp-size);width:max-content;padding:0 4px;
+ border:1px solid #ffffff42;border-radius:5px;box-shadow:0 1px 1px #0004;
+ font:700 10.5px/1 "Segoe UI Variable","Segoe UI",system-ui,sans-serif;
+ background:var(--cp-paper);color:var(--cp-ink);opacity:1;letter-spacing:0;
+ text-shadow:none;vertical-align:middle
+}
+:is(#hud,body[data-pad-hud]) kbd.cp-key:is(.cp-face,.cp-symbol,.cp-stick,.cp-press,.cp-system,.cp-direction,.cp-arrow){
+ border-radius:50%;width:var(--cp-size);padding:0;font-size:12px;font-weight:750
+}
+:is(#hud,body[data-pad-hud]) kbd.cp-key.cp-symbol{font:700 15px/1 Arial,"Segoe UI Symbol",sans-serif}
+:is(#hud,body[data-pad-hud]) kbd.cp-key.cp-trigger{border-radius:8px 8px 4px 4px}
+:is(#hud,body[data-pad-hud]) kbd.cp-key:is(.cp-stick,.cp-press){
+ color:var(--cp-fog);border-color:#dce3e2cc;box-shadow:inset 0 0 0 2px #e3f1ed18;
+ background:#2a3335;font-size:10.5px
+}
+:is(#hud,body[data-pad-hud]) kbd.cp-key.cp-press{font-size:9.5px}
+:is(#hud,body[data-pad-hud]) kbd.cp-key:is(.cp-arrow,.cp-direction,.cp-system){
+ font:700 14px/1 "Segoe UI Symbol","Segoe UI",system-ui,sans-serif
+}
+/* Keep the view switch and create button recognisable on systems
+   without the miscellaneous-symbols fonts. */
+body[data-pad-hud] #explore kbd.cp-key{position:relative;font-size:0}
+#explore .cp-view::before,#explore .cp-view::after{
+ content:"";position:absolute;width:7px;height:5px;left:4px;top:4px;
+ border:1px solid currentColor;border-radius:1px
+}
+#explore .cp-view::before{left:2px;top:3px}
+#explore .cp-view::after{left:6px;top:7px;background:inherit}
+#explore .cp-create::before{
+ content:"";width:2px;height:8px;background:currentColor;border-radius:1px;
+ box-shadow:-4px 1px currentColor,4px -1px currentColor;transform:rotate(-16deg)
+}
+:is(#hud,body[data-pad-hud]) kbd.cp-key:is(.cp-face,.cp-symbol){background:var(--cp-sun);border-color:#ffe38c}
+body[data-pad-hud] :is(#bike-offer,#viewfinder,#bus-panel,#climb,#market-offer,#karaoke,#shelve,
+ #ride,#elevator,#play-toggle,#fly[aria-pressed=true]) kbd.cp-key{
+ background:var(--cp-ink);color:var(--cp-fog);box-shadow:none;border-color:#dadcdb47
+}
+body[data-pad-hud] :is(#hud,#motor) button:is(:hover,:focus-visible) kbd.cp-key{
+ background:var(--cp-ink);color:var(--cp-fog)
+}
+.cp-strip,.cp-hint{display:flex;align-items:center;justify-content:center}
+.cp-strip{
+ color:var(--cp-paper);font:550 12px/1.3 "Segoe UI Variable","Segoe UI",system-ui,sans-serif;
+ gap:clamp(11px,1.1vw,20px);pointer-events:none
+}
+.cp-hint{gap:6px;white-space:nowrap;letter-spacing:.005em}
+.cp-hint .cp-key+.cp-key{margin-left:-3px}
+.cp-walk{border:1px solid var(--cp-rule);padding:8px 15px;background:#11191aee;border-radius:9px}
+#dock .cp-walk .cp-hint:last-child{border-left:1px solid var(--cp-rule);padding-left:13px}
+#alt .cp-walk{display:inline-flex;border-radius:0;border:0;border-left:1px solid var(--cp-rule);padding:0 0 0 13px;margin-left:14px;background:none}
+.cp-drive{gap:11px}
+#motor .cp-drive .cp-hint{gap:5px;font-size:11.5px}
+#regatta .cp-boat{padding-left:14px}
+body[data-pad-hud] #scope-guide button{
+ display:flex;gap:6px;align-items:center;justify-content:center;width:auto;min-width:52px
+}
+body[data-pad-hud] #reading :is(#back-page,#next-page){width:auto;padding:0 6px;display:flex;align-items:center;gap:4px}
+body[data-pad-hud] #reading #back-page{flex-direction:row-reverse}
+body[data-pad-hud] .cp-caption{font-variant-numeric:tabular-nums}
+body[data-pad-hud] #rally .cp-caption{white-space:normal}
+body[data-pad-hud] #rink-hud .cp-strip{padding-inline:15px}
+body[data-pad-hud] #rink-hud .cp-strip .cp-hint{font-size:12px;color:var(--cp-paper)}
+@media(max-width:1330px){
+ body[data-pad-hud] #minimap.big{--map-base:96px}
+ #motor .cp-drive .cp-hint:nth-child(n+5){display:none}
+}
+@media(max-width:1150px){
+ body[data-pad-hud] #options .cp-key{display:none}
+ .cp-walk .cp-hint:nth-child(n+7):not(:last-child){display:none}
+}
+@media(max-width:1040px){
+ body[data-pad-hud=play] #minimap:not(.big){--map-base:87px}
+ #motor .cp-drive .cp-hint:nth-child(n+4){display:none}
+ .cp-walk .cp-hint:nth-child(n+6):not(:last-child){display:none}
+}
+@media(max-width:840px){
+ .cp-drive .cp-hint:nth-child(n+3),body[data-pad-hud] #motor-controls>svg{display:none}
+ body[data-pad-hud] #motor-view{display:none}
+ .cp-walk .cp-hint:nth-child(n+5):not(:last-child){display:none}
+}
+@media(max-width:670px){
+ .cp-strip{gap:10px;font-size:11px}
+ .cp-hint{gap:4px}
+ body[data-pad-hud] #motor-controls .cp-drive,
+ body[data-pad-hud] :is(#motor,#river-deck,#reading) .cp-key,
+ .cp-walk .cp-hint:nth-child(n+4):not(:last-child){display:none}
+ body[data-pad-hud] #motor-controls>svg{display:block}
+ #alt .cp-walk{padding-left:8px;margin-left:8px}
+}
+@media(max-width:475px){
+ .cp-walk{gap:8px;padding:7px 10px}
+ .cp-walk .cp-hint:nth-child(n+3):not(:last-child),
+ body[data-pad-hud] #alt .cp-walk .cp-hint:last-child{display:none}
+ #dock .cp-walk .cp-hint:last-child{padding-left:9px}
+}
+@media(max-height:380px){
+ #dock .cp-walk{display:none}
+}
+/* Portrait reference, lift and scene picker. The game keeps ownership
+   of the focused element and all scroll operations. */
+body[data-pad-hud] :is(#drive-help,#lift-menu,#city-menu,#city-photo) :is(button,input):focus{
+ outline:2px solid var(--cp-sun);outline-offset:1px;scroll-margin-block:6px
+}
+#city-menu .cp-tabs,#lift-menu .cp-lift,#drive-help .cp-manual-nav,#city-photo .cp-camera-nav{
+ --cp-size:18px;gap:13px;flex:none;font-size:11.5px
+}
+#city-menu .cp-tabs{
+ position:sticky;bottom:0;z-index:2;background:#101a19;
+ border-top:1px solid var(--cp-rule);padding:12px 8px
+}
+#city-menu:not(.activities) .cp-tabs{gap:11px}
+#city-menu .cp-tabs .cp-hint{gap:5px}
+body[data-pad-hud] #city-menu #activity-results .cp-caption{display:flex;align-items:center;min-height:18px}
+body[data-pad-hud] #city-menu #activity-find .cp-key{margin-left:2px}
+body[data-pad-hud] #city-menu:not(.activities){scroll-padding-bottom:44px}
+body[data-pad-hud] #lift-menu .directions .cp-hint{display:flex;gap:6px;font:inherit;padding:0}
+body[data-pad-hud] #lift-cancel{display:inline-flex;align-items:center;justify-content:center;gap:6px;width:auto}
+body[data-pad-hud] #drive-help>:is(dl:not(.cp-manual),p){display:none!important}
+#drive-help .cp-manual,#drive-help .cp-manual-nav{grid-column:1/-1}
+#drive-help .cp-manual{
+ display:grid;grid-template-columns:1fr auto 1fr auto;grid-template-rows:repeat(8,minmax(21px,auto));
+ grid-auto-flow:row;align-items:center;gap:8px;line-height:1.16;font-size:12.5px
+}
+#drive-help .cp-manual dd{display:flex;justify-content:flex-end;align-items:center;gap:6px;font-size:11px}
+#drive-help .cp-manual dd:nth-of-type(odd){padding-right:13px}
+#drive-help .cp-signal{
+ grid-column:1/-1;margin-top:14px;padding-top:12px;border-top:1px solid var(--cp-rule);
+ color:#d0d9d6;font-size:12px;line-height:1.8
+}
+#drive-help .cp-signal .cp-key{margin-inline:2px}
+#drive-help .cp-manual-nav{margin:17px 0 11px;padding-top:13px;border-top:1px solid var(--cp-rule)}
+body[data-pad-hud] #drive-help{width:min(512px,calc(100vw - 24px))}
+@media(max-width:500px){
+ body[data-pad-hud] #drive-help{padding-inline:16px}
+ #drive-help .cp-manual{grid-auto-flow:row;grid-template-columns:1fr auto;gap:5px}
+ #drive-help .cp-manual dd:nth-of-type(odd){padding-right:0}
+}
+@media(max-width:365px){
+ #city-menu .cp-tabs .cp-hint:first-child{display:none}
+}
+@media(max-height:530px){
+ #city-menu .cp-tabs{padding-block:7px}
+ #drive-help .cp-manual{gap:4px}
+}
+#city-photo .cp-camera{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 14px;font-size:11.5px;
+ --cp-size:18px
+}
+#city-photo .cp-camera .cp-hint{justify-content:flex-start}
+#city-photo .cp-compact{display:none}
+#city-photo .cp-camera-nav{border-top:1px solid var(--cp-rule);padding:12px 6px}
+#ph-lens .cp-camera-nav{padding-bottom:2px;gap:9px}
+body[data-pad-hud] #ph-lens .cp-camera-nav .cp-hint{gap:4px}
+body[data-pad-hud] #ph-instructions:empty,body[data-pad-hud] .ph-tuning #ph-instructions{display:none}
+@media(max-width:960px),(max-height:460px){
+ #city-photo .cp-compact{display:flex;gap:12px;padding:7px 11px;border-radius:7px;background:#11191add}
+}
